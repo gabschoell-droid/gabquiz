@@ -20,6 +20,12 @@ input/cours/_reception/<matiere>/ma-photo.jpg
 | `BA/` | BA (à fournir) |
 | `BOM/` | BOM (à fournir) |
 
+## Appli mobile (sans APK, installable en 30 s)
+
+Sur le tel, même WiFi que le PC, ouvre dans Chrome : `http://192.168.1.222:8787`
+puis menu ⋮ → **« Ajouter à l'écran d'accueil »** → l'appli « CoursPhotos » s'installe avec son icône.
+Elle ouvre la caméra directement, choisit la matière, compresse et envoie la photo sur le PC.
+
 ## Ensuite
 
 Sur le PC : `git pull` → les photos sont dispatchées dans `input/cours/<matiere>/cours.md`
