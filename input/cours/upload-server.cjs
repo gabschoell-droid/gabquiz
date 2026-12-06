@@ -1,5 +1,5 @@
-// Serveur de réception des photos de cours (WiFi local) — version PWA installable.
-// - GET /                     -> appli photo (PWA : manifest + service worker + caméra directe)
+// Serveur de réception des photos de cours (WiFi local) — version PWA installable, multi-photos.
+// - GET /                     -> appli photo (file d'attente, envoi groupé)
 // - POST /upload?matiere=X   -> sauve dans input/cours/_reception/<matiere>/
 // - GET /list, /ping, /manifest.webmanifest, /sw.js, /icon-*.png
 // Lancer : node input/cours/upload-server.cjs   (port 8787)
@@ -67,7 +67,7 @@ const MANIFEST_WEB = JSON.stringify({
   ]
 });
 
-const SW = `const C='cours-v1';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['/','/manifest.webmanifest','/icon-192.png','/icon-512.png'])));self.skipWaiting()});self.addEventListener('activate',e=>{e.waitUntil(clients.claim())});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})`;
+const SW = `const C='cours-v2';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['/','/manifest.webmanifest','/icon-192.png','/icon-512.png'])));self.skipWaiting()});self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim()))});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})`;
 
 const PAGE = `<!doctype html><html lang="fr"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -80,37 +80,69 @@ h1{font-size:22px;color:#ff7000}
 select,button{width:100%;padding:14px;margin:10px 0;font-size:17px;border-radius:10px;border:0}
 select{background:#16213e;color:#eee}
 button{background:#ff7000;color:#fff;font-weight:700;cursor:pointer}
+button.ghost{background:#16213e;color:#eee}
 #msg{padding:10px;border-radius:8px;min-height:20px}
 .ok{background:#0f3d1e}.ko{background:#4d1212}
+#q{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+#q img{width:64px;height:64px;object-fit:cover;border-radius:6px}
+label.file{display:block;width:100%;padding:14px;margin:10px 0;font-size:16px;border-radius:10px;background:#16213e;color:#eee;text-align:center;cursor:pointer}
+input[type=file]{display:none}
 </style>
-<h1>Photo de cours</h1>
+<h1>Photos de cours</h1>
 <select id="m">${MATIERES.map(m => '<option>' + m + '</option>').join('')}</select>
-<input type="file" id="f" accept="image/*" capture="environment" style="width:100%;margin:10px 0;color:#eee">
-<button id="b" onclick="go()">Envoyer</button>
+<label class="file">Prendre une photo<input type="file" id="cam" accept="image/*" capture="environment"></label>
+<label class="file">Choisir dans la galerie (plusieurs)<input type="file" id="gal" accept="image/*" multiple></label>
+<div id="q"></div>
+<button id="b" onclick="sendAll()" disabled>Envoyer tout (0)</button>
+<button class="ghost" onclick="clearQ()">Vider la file</button>
 <div id="msg"></div>
 <script>
 if('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
-function msg(t,ok){var d=document.getElementById('msg');d.textContent=t;d.className=ok?'ok':'ko';}
-function go(){
-  var f=document.getElementById('f').files[0];
-  if(!f){msg('Prends ou choisis une photo',false);return;}
-  msg('Compression...',true);
-  var img=new Image();
-  img.onload=function(){
-    var c=document.createElement('canvas');
-    var max=1600, k=Math.min(1,max/img.width,max/img.height);
-    c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
-    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
-    c.toBlob(function(b){
-      msg('Envoi...',true);
-      var fd=new FormData(); fd.append('file',b,'photo.jpg');
-      fetch('/upload?matiere='+encodeURIComponent(document.getElementById('m').value),{method:'POST',body:fd})
-        .then(r=>r.json())
-        .then(j=>{ msg(j.ok?('OK : '+j.fichier):('Erreur : '+(j.error||'?')), !!j.ok); if(j.ok) document.getElementById('f').value=''; })
-        .catch(e=>msg('PC injoignable (meme WiFi ?)',false));
-    },'image/jpeg',0.85);
-  };
-  img.src=URL.createObjectURL(f);
+var queue=[];
+function msg(t,ok){var d=document.getElementById('msg');d.textContent=t;d.className=ok===true?'ok':(ok===false?'ko':'');}
+function addFiles(list){for(var i=0;i<list.length;i++)queue.push(list[i]);render();}
+function clearQ(){queue=[];render();msg('',null);}
+function render(){
+  var q=document.getElementById('q');var h='';
+  for(var i=0;i<queue.length;i++){h+='<img src="'+URL.createObjectURL(queue[i])+'">';}
+  q.innerHTML=h;
+  var b=document.getElementById('b');b.textContent='Envoyer tout ('+queue.length+')';b.disabled=queue.length===0;
+}
+document.getElementById('cam').addEventListener('change',function(e){addFiles(e.target.files);e.target.value='';});
+document.getElementById('gal').addEventListener('change',function(e){addFiles(e.target.files);e.target.value='';});
+function compress(file){
+  return new Promise(function(res,rej){
+    var img=new Image();
+    img.onload=function(){
+      var c=document.createElement('canvas');
+      var max=1600,k=Math.min(1,max/img.width,max/img.height);
+      c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+      c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      c.toBlob(function(b){b?res(b):rej(new Error('blob'));},'image/jpeg',0.85);
+    };
+    img.onerror=rej;
+    img.src=URL.createObjectURL(file);
+  });
+}
+async function sendAll(){
+  if(!queue.length)return;
+  var m=document.getElementById('m').value;
+  var b=document.getElementById('b');b.disabled=true;
+  try{
+    for(var i=0;i<queue.length;i++){
+      msg('Envoi '+(i+1)+'/'+queue.length+'...',null);
+      var blob=await compress(queue[i]);
+      var fd=new FormData();fd.append('file',blob,'photo'+(i+1)+'.jpg');
+      var r=await fetch('/upload?matiere='+encodeURIComponent(m),{method:'POST',body:fd});
+      var j=await r.json();
+      if(!j.ok)throw new Error(j.error||'HTTP '+r.status);
+    }
+    msg('OK : '+queue.length+' photo(s) envoyée(s) en '+m,true);
+    queue=[];render();
+  }catch(e){
+    msg('Erreur : '+e.message+' — réessaie (PC sur le même WiFi ?)',false);
+    b.disabled=false;
+  }
 }
 </script>`;
 
@@ -139,7 +171,7 @@ http.createServer((req, res) => {
     const lines = fs.existsSync(MANIFEST) ? fs.readFileSync(MANIFEST, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse) : [];
     return send(200, 'application/json', JSON.stringify(lines));
   }
-  if (u.pathname === '/ping') return send(200, 'application/json', JSON.stringify({ ok: true, serveur: 'upload-cours-pwa', port: PORT }));
+  if (u.pathname === '/ping') return send(200, 'application/json', JSON.stringify({ ok: true, serveur: 'upload-cours-pwa', port: PORT, multi: true }));
   if (u.pathname === '/manifest.webmanifest') return send(200, 'application/manifest+json', MANIFEST_WEB);
   if (u.pathname === '/sw.js') return send(200, 'application/javascript', SW);
   for (const ic of ['icon-192.png', 'icon-512.png']) {
@@ -149,5 +181,5 @@ http.createServer((req, res) => {
   }
   send(200, 'text/html; charset=utf-8', PAGE);
 }).listen(PORT, '0.0.0.0', () => {
-  console.log('Appli Cours Photos : http://0.0.0.0:' + PORT + '  (dossier : ' + RECEPTION + ')');
+  console.log('Appli Cours Photos (multi) : http://0.0.0.0:' + PORT + '  (dossier : ' + RECEPTION + ')');
 });
