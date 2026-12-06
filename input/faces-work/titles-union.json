@@ -1,0 +1,5090 @@
+[
+ {
+  "name": "Lino Souza",
+  "status": "nomatch"
+ },
+ {
+  "name": "Yarmoliuk",
+  "status": "nomatch"
+ },
+ {
+  "name": "Aarons",
+  "status": "ambiguous",
+  "cands": [
+   "Max Aarons () -> Max Aarons",
+   "Rolando Aarons () -> Rolando Aarons"
+  ]
+ },
+ {
+  "name": "Bera",
+  "title": "Lucas Beraldo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Rothwell",
+  "status": "ambiguous",
+  "cands": [
+   "Charles Rothwell () -> Charles Rothwell (footballer)",
+   "Herbert Rothwell () -> Herbert Rothwell"
+  ]
+ },
+ {
+  "name": "Piroe",
+  "status": "nomatch"
+ },
+ {
+  "name": "Schmidt",
+  "status": "ambiguous",
+  "cands": [
+   "João Schmidt () -> João Schmidt",
+   "Alexander Schmidt () -> Alexander Schmidt (football manager)",
+   "Julian Günther-Schmidt () -> Julian Günther-Schmidt",
+   "Niklas Schmidt () -> Niklas Schmidt"
+  ]
+ },
+ {
+  "name": "Brown",
+  "status": "ambiguous",
+  "cands": [
+   "William Brown () -> William Brown (footballer, born 1874)",
+   "William Brown () -> William Brown (footballer, born 1865)",
+   "Marcus Browne () -> Marcus Browne (footballer)",
+   "Ivor Brown () -> Ivor Brown (footballer)",
+   "Lola Brown () -> Lola Brown"
+  ]
+ },
+ {
+  "name": "Gyabbe",
+  "status": "nomatch"
+ },
+ {
+  "name": "Basin",
+  "status": "nomatch"
+ },
+ {
+  "name": "Beyer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hummels",
+  "title": "Mats Hummels",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cullen",
+  "status": "ambiguous",
+  "cands": [
+   "Liam Cullen () -> Liam Cullen",
+   "Tony Cullen () -> Tony Cullen"
+  ]
+ },
+ {
+  "name": "Brownhill",
+  "status": "nomatch"
+ },
+ {
+  "name": "Laurent",
+  "status": "ambiguous",
+  "cands": [
+   "Laurent Merlin () -> Laurent Merlin",
+   "Josh Laurent () -> Josh Laurent",
+   "Laurențiu Brănescu () -> Laurențiu Brănescu",
+   "Jean Laurent () -> Jean Laurent (footballer)",
+   "Laurent Mohellebi () -> Laurent Mohellebi"
+  ]
+ },
+ {
+  "name": "Zirkzee",
+  "title": "Joshua Zirkzee",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Foster",
+  "title": "Ben Foster (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Larsen",
+  "title": "Jørgen Strand Larsen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Anthony",
+  "title": "Anthony Gordon (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Tresoldi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hugill",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bashiru",
+  "title": "Fisayo Dele-Bashiru",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Worrall",
+  "status": "ambiguous",
+  "cands": [
+   "Bill Worrall () -> Bill Worrall",
+   "Andrea Worrall () -> Andrea Worrall",
+   "Arthur Worrall () -> Arthur Worrall"
+  ]
+ },
+ {
+  "name": "Cooney",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cooper",
+  "title": "Jack Cooper-Love",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kabayanga",
+  "status": "nomatch"
+ },
+ {
+  "name": "Osebor",
+  "status": "ambiguous",
+  "cands": [
+   "Juan José Borrelli () -> Juan José Borrelli",
+   "José Bordalás () -> José Bordalás"
+  ]
+ },
+ {
+  "name": "Placheta",
+  "status": "nomatch"
+ },
+ {
+  "name": "Olotu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bishop",
+  "status": "ambiguous",
+  "cands": [
+   "Nathan Bishop () -> Nathan Bishop",
+   "Ray Bishop () -> Ray Bishop",
+   "Syd Bishop () -> Sid Bishop (footballer, born 1900)"
+  ]
+ },
+ {
+  "name": "Voss",
+  "status": "nomatch"
+ },
+ {
+  "name": "Fry",
+  "status": "ambiguous",
+  "cands": [
+   "Roger Fry () -> Roger Fry (footballer)",
+   "Joel Fry () -> Joel Fry (actor)",
+   "Joe Fryer () -> Joe Fryer (footballer)"
+  ]
+ },
+ {
+  "name": "Lenihan",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dijksteel",
+  "title": "Anfernee Dijksteel",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Engel",
+  "status": "ambiguous",
+  "cands": [
+   "Tarik Bengelloun () -> Tarik Bengelloun",
+   "Nina Engel () -> Nina Engel",
+   "Gert Engels () -> Gert Engels"
+  ]
+ },
+ {
+  "name": "Barlaser",
+  "status": "nomatch"
+ },
+ {
+  "name": "Azaz",
+  "status": "nomatch"
+ },
+ {
+  "name": "Latte Lath",
+  "title": "Emmanuel Latte Lath",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Conway",
+  "status": "ambiguous",
+  "cands": [
+   "Micky Conway () -> Micky Conway",
+   "Arthur Conway () -> Arthur Conway (sportsman)"
+  ]
+ },
+ {
+  "name": "Forss",
+  "title": "Marcus Forss",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Iling-Junior",
+  "title": "Samuel Iling-Junior",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Howson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bengo",
+  "title": "Ben Godfrey",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bramall",
+  "title": "Dan Bramall (athlete)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Liddle",
+  "status": "nomatch"
+ },
+ {
+  "name": "Burstow",
+  "status": "nomatch"
+ },
+ {
+  "name": "Johansson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kiernan",
+  "title": "Kiernan Dewsbury-Hall",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ostigard",
+  "title": "Leo Østigård",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wilmot",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lyden Gassama",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bosun",
+  "status": "nomatch"
+ },
+ {
+  "name": "Thórhallsson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kalonjers",
+  "status": "nomatch"
+ },
+ {
+  "name": "Maneh",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gallagher",
+  "title": "Conor Gallagher",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kouassi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Smallbone",
+  "title": "Will Smallbone",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mawson",
+  "title": "Alfie Mawson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Doughty",
+  "status": "ambiguous",
+  "cands": [
+   "Roger Doughty () -> Roger Doughty",
+   "Alfie Doughty () -> Alfie Doughty"
+  ]
+ },
+ {
+  "name": "Tezgel",
+  "title": "Emre Tezgel",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wilson",
+  "title": "Wilson Odobert",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "van Eijk",
+  "status": "nomatch"
+ },
+ {
+  "name": "Thomas",
+  "title": "Thomas Lemar",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bidwell",
+  "title": "Jake Bidwell",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Torps",
+  "status": "nomatch"
+ },
+ {
+  "name": "Simms",
+  "title": "Jack Simms",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lati Lethiby",
+  "status": "nomatch"
+ },
+ {
+  "name": "Allen",
+  "title": "Joe Allen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Dasilva",
+  "status": "ambiguous",
+  "cands": [
+   "Jay Dasilva () -> Jay Dasilva",
+   "Gladestony Estevão Paulino da Silva () -> Gladestony",
+   "Ludmila da Silva () -> Ludmila (footballer)",
+   "Leonardo da Silva Lopes () -> Leonardo Lopes",
+   "Glasner da Silva Albuquerque () -> Esquerdinha (footballer, born 1980)"
+  ]
+ },
+ {
+  "name": "Kitching",
+  "status": "nomatch"
+ },
+ {
+  "name": "Burroughs",
+  "title": "Jack Burroughs",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ando Thompson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Roos",
+  "title": "Roosevelt Oyola",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nelson",
+  "title": "Reiss Nelson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bird",
+  "status": "ambiguous",
+  "cands": [
+   "Max Bird () -> Max Bird",
+   "Joseph Birds () -> Joseph Birds"
+  ]
+ },
+ {
+  "name": "Lacey",
+  "status": "nomatch"
+ },
+ {
+  "name": "Thompson",
+  "title": "Nathan Thompson (English footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Adams",
+  "title": "Akor Adams",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bialek",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gwilt",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bodin",
+  "title": "Paul Bodin",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nyarko",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sharman-Lowe",
+  "status": "nomatch"
+ },
+ {
+  "name": "Grudd",
+  "status": "nomatch"
+ },
+ {
+  "name": "Abbey",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cornet",
+  "title": "Maxwel Cornet",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bartlett",
+  "title": "Daniel Bartlett (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mowatt",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wentzel",
+  "status": "nomatch"
+ },
+ {
+  "name": "Johnston",
+  "title": "John Stones",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "May",
+  "title": "Marcos Fernández (footballer, born May 2003)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wallace",
+  "title": "Kieran Wallace",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Swift",
+  "status": "ambiguous",
+  "cands": [
+   "George Swift () -> George Swift (footballer)",
+   "Arthur Swift () -> Arthur Swift (footballer)",
+   "John Swift () -> John Swift (footballer, born 1995)",
+   "Trevor Swift () -> Trevor Swift"
+  ]
+ },
+ {
+  "name": "Bryce",
+  "status": "ambiguous",
+  "cands": [
+   "Bryce Hosannah () -> Bryce Hosannah",
+   "Bryce Taylor () -> Bryce Taylor (basketball)"
+  ]
+ },
+ {
+  "name": "Whitmore",
+  "status": "nomatch"
+ },
+ {
+  "name": "McCarthy",
+  "status": "ambiguous",
+  "cands": [
+   "Danny McCarthy () -> Danny McCarthy (footballer)",
+   "Pat McCarthy () -> Pat McCarthy (Welsh footballer)",
+   "Kylie Davies () -> Kylie McCarthy",
+   "Mick McCarthy () -> Mick McCarthy (footballer, born 1911)",
+   "Luke McCarthy () -> Luke McCarthy"
+  ]
+ },
+ {
+  "name": "Bednarek",
+  "title": "Jan Bednarek",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Stephens",
+  "status": "ambiguous",
+  "cands": [
+   "Terry Stephens () -> Terry Stephens (footballer)",
+   "George Stephenson () -> George Stephenson (footballer, born 1865)",
+   "Robert Stephenson () -> Robert Stephenson (footballer)",
+   "George Stephenson () -> George Stephenson (footballer, born 1900)",
+   "Edward Stephenson () -> Edward Stephenson (footballer)"
+  ]
+ },
+ {
+  "name": "Walker-Peters",
+  "title": "Kyle Walker-Peters",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wellington",
+  "status": "ambiguous",
+  "cands": [
+   "Rafael Wellington () -> Rafael Wellington",
+   "Wellington Rocha () -> Wellington Rocha"
+  ]
+ },
+ {
+  "name": "Downes",
+  "title": "Flynn Downes",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Aribo",
+  "title": "Joe Aribo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Marshall",
+  "status": "ambiguous",
+  "cands": [
+   "Owen Marshall () -> Owen Marshall (footballer)",
+   "Arthur Marshall () -> Arthur Marshall (footballer)",
+   "Ben Marshall () -> Ben Marshall (footballer)",
+   "Jack Marshall () -> Jack Marshall (footballer, born 1917)",
+   "Ernie Marshall () -> Ernie Marshall"
+  ]
+ },
+ {
+  "name": "Onuachu",
+  "status": "nomatch"
+ },
+ {
+  "name": "S Armstrong",
+  "status": "ambiguous",
+  "cands": [
+   "Bill Armstrong () -> Bill Armstrong (English footballer)",
+   "Ian Armstrong () -> Ian Armstrong (footballer)",
+   "James Armstrong () -> James Armstrong (footballer, born 1892)",
+   "Joseph Armstrong () -> Joseph Armstrong (footballer)"
+  ]
+ },
+ {
+  "name": "Manning",
+  "status": "ambiguous",
+  "cands": [
+   "John Manning () -> John Manning (footballer)",
+   "Ryan Manning () -> Ryan Manning"
+  ]
+ },
+ {
+  "name": "Wood",
+  "title": "Mason Greenwood",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Juan",
+  "status": "ambiguous",
+  "cands": [
+   "Juanlu Sánchez (2026-08-01) -> Juanlu Sánchez",
+   "Juan Jesus (2026-08-01) -> Juan Jesus",
+   "Juan Musso (2025-06-01) -> Juan Musso",
+   "Juan Bernat (2025-02-01) -> Juan Bernat",
+   "Juan Cuadrado (2024-08-26) -> Juan Cuadrado"
+  ]
+ },
+ {
+  "name": "Harwood",
+  "title": "Taylor Harwood-Bellis",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Allsop",
+  "title": "William Allsop",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bates",
+  "status": "ambiguous",
+  "cands": [
+   "Alfie Bates () -> Alfie Bates",
+   "Morris Bates () -> Morris Bates",
+   "Harry Bates () -> Harry Bates (footballer)",
+   "Tom Bates () -> Tom Bates (footballer)",
+   "Mick Bates () -> Mick Bates (English footballer)"
+  ]
+ },
+ {
+  "name": "Biel",
+  "title": "Daniel Bielica",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sanderson",
+  "status": "ambiguous",
+  "cands": [
+   "Edgar Sanderson () -> Edgar Sanderson (footballer)",
+   "Paul Sanderson () -> Paul Sanderson (footballer)",
+   "Mike Sanderson () -> Mike Sanderson (footballer)",
+   "Myles Anderson () -> Myles Anderson"
+  ]
+ },
+ {
+  "name": "Bacuna",
+  "title": "Leandro Bacuna",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Anderson",
+  "title": "Elliot Anderson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Stansfield",
+  "status": "ambiguous",
+  "cands": [
+   "Jay Stansfield () -> Jay Stansfield",
+   "Bert Stansfield () -> Bert Stansfield"
+  ]
+ },
+ {
+  "name": "Vrancic",
+  "title": "Damir Vrančić",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hannibal",
+  "title": "Hannibal Mejbri",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Eiting",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bend",
+  "title": "Steven Benda",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Chong",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cogley",
+  "status": "nomatch"
+ },
+ {
+  "name": "Fisher",
+  "status": "ambiguous",
+  "cands": [
+   "Nathan Fisher () -> Nathan Fisher",
+   "James Fisher () -> James Fisher (footballer)",
+   "Willie Fisher () -> Willie Fisher (footballer)",
+   "Albert Fisher () -> Albert Fisher (footballer)",
+   "Fred Fisher () -> Fred Fisher (footballer, born April 1910)"
+  ]
+ },
+ {
+  "name": "Cabango",
+  "title": "Ben Cabango",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Harris",
+  "status": "ambiguous",
+  "cands": [
+   "Sophie Harris () -> Sophie Harris (footballer)",
+   "Ryan Harrison () -> Ryan Harrison (footballer, born 1985)",
+   "Jack Harrison () -> Jack Harrison (footballer, born 1996)",
+   "Charlie Harrison () -> Charlie Harrison (Manchester United footballer)",
+   "Bill Harris () -> Bill Harris (Welsh footballer)"
+  ]
+ },
+ {
+  "name": "Darling",
+  "status": "ambiguous",
+  "cands": [
+   "Len Darling () -> Len Darling (footballer)",
+   "Malcolm Darling () -> Malcolm Darling",
+   "Harry Darling () -> Harry Darling"
+  ]
+ },
+ {
+  "name": "Tymon",
+  "status": "nomatch"
+ },
+ {
+  "name": "Grimes",
+  "title": "William Grimes (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "França",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bianchini",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ginelly",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vipotnik",
+  "status": "nomatch"
+ },
+ {
+  "name": "Whittaker",
+  "status": "ambiguous",
+  "cands": [
+   "Bill Whittaker () -> Bill Whittaker (footballer)",
+   "Dick Whittaker () -> Dick Whittaker",
+   "Sammy Whittaker () -> Sammy Whittaker",
+   "Spen Whittaker () -> Spen Whittaker",
+   "Morgan Whittaker () -> Morgan Whittaker"
+  ]
+ },
+ {
+  "name": "Oliver",
+  "status": "ambiguous",
+  "cands": [
+   "Len Oliver () -> Len Oliver (footballer)",
+   "Oliver Norwood () -> Oliver Norwood",
+   "Ken Oliver () -> Ken Oliver (footballer)",
+   "Charlie Oliver () -> Charlie Oliver (English footballer)",
+   "Oliver Casey () -> Oliver Casey"
+  ]
+ },
+ {
+  "name": "Wakefield",
+  "status": "ambiguous",
+  "cands": [
+   "Albert Wakefield () -> Albert Wakefield",
+   "Charlie Wakefield () -> Charlie Wakefield (footballer, born 1998)"
+  ]
+ },
+ {
+  "name": "Fulton",
+  "title": "Jay Fulton",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ronald",
+  "title": "Ronald Araújo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Seddon",
+  "title": "Jimmy Seddon",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kukharevych",
+  "status": "nomatch"
+ },
+ {
+  "name": "Runarsson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Alnwick",
+  "status": "nomatch"
+ },
+ {
+  "name": "Chambers",
+  "title": "Calum Chambers",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ng",
+  "status": "ambiguous",
+  "cands": [
+   "David Affengruber (2026-09-01) -> David Affengruber (footballer, born 2001)",
+   "Samuel Mbangula (2026-09-01) -> Samuel Mbangula",
+   "Hwang Hee-chan (2026-09-01) -> Hwang Hee-chan",
+   "Leon Goretzka (2026-08-01) -> Leon Goretzka",
+   "Fran García (2026-07-08) -> Fran García (footballer, born 1999)"
+  ]
+ },
+ {
+  "name": "McGuinness",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ralls",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wintle",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tanner",
+  "title": "Tanner Tessmann",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cissoko",
+  "status": "nomatch"
+ },
+ {
+  "name": "Berra",
+  "title": "Filippo Berra",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ewe",
+  "title": "Ewen Jaouen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sang",
+  "status": "ambiguous",
+  "cands": [
+   "Luca Sangalli (2023-01-01) -> Luca Sangalli",
+   "Marco Sangalli (2023-01-01) -> Marco Sangalli",
+   "Tom Sang () -> Tom Sang",
+   "Mohammed Sangare () -> Mohammed Sangare",
+   "Zaine Francis-Angol () -> Zaine Francis-Angol"
+  ]
+ },
+ {
+  "name": "Ingham",
+  "title": "Jobe Bellingham",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Reindorf",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ramsay",
+  "status": "ambiguous",
+  "cands": [
+   "Robert Ramsay () -> Robert Ramsay (footballer)",
+   "Alex Ramsay () -> Alex Ramsay",
+   "Calvin Ramsey () -> Calvin Ramsay",
+   "Stan Ramsay () -> Stan Ramsay"
+  ]
+ },
+ {
+  "name": "Woodman",
+  "title": "Jack Woodman",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Whatmough",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lindsay",
+  "status": "ambiguous",
+  "cands": [
+   "Archie Lindsay () -> Archie Lindsay",
+   "Jamie Lindsay () -> Jamie Lindsay (footballer, born 1870)",
+   "Duncan Lindsay () -> Duncan Lindsay (Scottish footballer)"
+  ]
+ },
+ {
+  "name": "Fernandes",
+  "title": "Mateus Fernandes (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Millar",
+  "status": "ambiguous",
+  "cands": [
+   "Liam Millar () -> Liam Millar",
+   "Bert Millard () -> Bert Millard",
+   "George Millar () -> George Millar (footballer)",
+   "Arthur Millar () -> Arthur Millar (footballer)",
+   "Billy Millar () -> Billy Millar (footballer, born 1906)"
+  ]
+ },
+ {
+  "name": "Holroyd",
+  "status": "nomatch"
+ },
+ {
+  "name": "Riis",
+  "title": "Emil Riis",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Greenwood",
+  "title": "Mason Greenwood",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Best",
+  "title": "Jan-Niklas Beste",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mads",
+  "title": "Mads Bech Sørensen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Preston",
+  "status": "ambiguous",
+  "cands": [
+   "Stephen Preston () -> Stephen Preston (footballer)",
+   "Fraser Preston () -> Fraser Preston"
+  ]
+ },
+ {
+  "name": "Barks",
+  "title": "Wilfred Barks",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Barker",
+  "status": "ambiguous",
+  "cands": [
+   "Mickey Barker () -> Mickey Barker",
+   "Alfred Barker () -> Alfred Barker (football manager)",
+   "Kyle Barker () -> Kyle Barker"
+  ]
+ },
+ {
+  "name": "Pouls Busch",
+  "status": "nomatch"
+ },
+ {
+  "name": "Schofield",
+  "status": "ambiguous",
+  "cands": [
+   "Alf Schofield () -> Alf Schofield",
+   "Joseph Schofield () -> Joseph Schofield",
+   "George Schofield () -> George Schofield",
+   "Percy Schofield () -> Percy Schofield"
+  ]
+ },
+ {
+  "name": "Dunne",
+  "title": "Jimmy Dunne (footballer, born 1997)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "S View",
+  "status": "nomatch"
+ },
+ {
+  "name": "Freyne",
+  "status": "nomatch"
+ },
+ {
+  "name": "Field",
+  "status": "ambiguous",
+  "cands": [
+   "Ray Bloomfield () -> Ray Bloomfield",
+   "Alf Schofield () -> Alf Schofield",
+   "Charlie Leyfield () -> Charlie Leyfield",
+   "Joseph Schofield () -> Joseph Schofield",
+   "George Schofield () -> George Schofield"
+  ]
+ },
+ {
+  "name": "Chair",
+  "title": "Richairo Živković",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Colback",
+  "status": "nomatch"
+ },
+ {
+  "name": "JCS",
+  "status": "nomatch"
+ },
+ {
+  "name": "Celar",
+  "status": "nomatch"
+ },
+ {
+  "name": "Smyth",
+  "status": "ambiguous",
+  "cands": [
+   "Liam Smyth () -> Liam Smyth",
+   "Paul Smyth () -> Paul Smyth (footballer)",
+   "Marc Smyth () -> Marc Smyth"
+  ]
+ },
+ {
+  "name": "Andersen",
+  "status": "nomatch"
+ },
+ {
+  "name": "Fox",
+  "status": "ambiguous",
+  "cands": [
+   "William Victor Fox () -> William Victor Fox",
+   "Simon Fox () -> Simon Fox (footballer)",
+   "Mark Fox () -> Mark Fox (footballer)",
+   "Abraham Foxall () -> Abraham Foxall",
+   "Walter Fox () -> Walter Fox"
+  ]
+ },
+ {
+  "name": "Walsh",
+  "title": "Keira Walsh",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bennani",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hevertin",
+  "status": "nomatch"
+ },
+ {
+  "name": "Jensen",
+  "status": "ambiguous",
+  "cands": [
+   "Lukas Jensen () -> Lukas Jensen",
+   "Mikkel Rygaard Jensen () -> Mikkel Rygaard",
+   "Leon Jensen () -> Leon Jensen"
+  ]
+ },
+ {
+  "name": "McNamara",
+  "status": "nomatch"
+ },
+ {
+  "name": "De Norre",
+  "status": "nomatch"
+ },
+ {
+  "name": "Honeyman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Watt",
+  "status": "ambiguous",
+  "cands": [
+   "Caleb Watts () -> Caleb Watts",
+   "Kelland Watts () -> Kelland Watts",
+   "Ernie Watts () -> Ernie Watts (footballer, born 1872)",
+   "Jim Watton () -> Jim Watton"
+  ]
+ },
+ {
+  "name": "Bradshaw",
+  "status": "ambiguous",
+  "cands": [
+   "Joe Bradshaw () -> Joe Bradshaw (footballer)",
+   "Harry Bradshaw () -> Harry Bradshaw (football manager)",
+   "Jack Bradshaw () -> Jack Bradshaw",
+   "Joseph Bradshaw () -> Joseph Bradshaw (football manager)",
+   "Tom Bradshaw () -> Tom Bradshaw (footballer, born 1879)"
+  ]
+ },
+ {
+  "name": "Wolfe",
+  "title": "Tommy Wolfe",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wingate",
+  "status": "nomatch"
+ },
+ {
+  "name": "Blooms",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ngak",
+  "status": "ambiguous",
+  "cands": [
+   "Benjamin Mbunga-Kimpioka () -> Benjamin Kimpioka",
+   "Christian Tshimanga Kabeya () -> Christian Tshimanga Kabeya"
+  ]
+ },
+ {
+  "name": "Marsh",
+  "status": "ambiguous",
+  "cands": [
+   "Owen Marshall () -> Owen Marshall (footballer)",
+   "Arthur Marshall () -> Arthur Marshall (footballer)",
+   "Ben Marshall () -> Ben Marshall (footballer)",
+   "Bill Marshalsey () -> Bill Marshalsey",
+   "George Marsh () -> George Marsh (footballer, born 1998)"
+  ]
+ },
+ {
+  "name": "Gape",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wales",
+  "status": "ambiguous",
+  "cands": [
+   "Hugh Wales () -> Hugh Wales",
+   "Abraham Wales () -> Abraham Wales (footballer, born 1874)"
+  ]
+ },
+ {
+  "name": "O Leary",
+  "status": "nomatch"
+ },
+ {
+  "name": "Max",
+  "title": "Maxence Lacroix",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Vyner",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dickinson",
+  "status": "ambiguous",
+  "cands": [
+   "Alfred Dickinson () -> Alfred Dickinson",
+   "Arthur Dickinson () -> Arthur Dickinson (footballer)"
+  ]
+ },
+ {
+  "name": "McRoberts",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pring",
+  "status": "ambiguous",
+  "cands": [
+   "Robert Pringle () -> Robert Pringle (footballer)",
+   "Ben Pringle () -> Ben Pringle",
+   "William Pringle () -> William Pringle (footballer)",
+   "Charlie Pringle () -> Charlie Pringle",
+   "Cameron Pring () -> Cameron Pring"
+  ]
+ },
+ {
+  "name": "Mengi",
+  "title": "Teden Mengi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wells",
+  "status": "ambiguous",
+  "cands": [
+   "Roger Howells () -> Roger Howells",
+   "Monty Garland-Wells () -> Monty Garland-Wells"
+  ]
+ },
+ {
+  "name": "Sykes",
+  "status": "ambiguous",
+  "cands": [
+   "Joe Sykes () -> Joe Sykes (footballer)",
+   "John Sykes () -> John Sykes (footballer)",
+   "Neil Sykes () -> Neil Sykes",
+   "Albert Sykes () -> Albert Sykes"
+  ]
+ },
+ {
+  "name": "Williams",
+  "status": "ambiguous",
+  "cands": [
+   "Neco Williams (2022-01-01) -> Neco Williams",
+   "Rhys Williams (2022-01-01) -> Rhys Williams (footballer, born 2001)",
+   "Joe Williams () -> Joe Williams (footballer, born 1996)",
+   "Bill Williams () -> Bill Williams (1900s footballer)",
+   "William Steer () -> William Steer"
+  ]
+ },
+ {
+  "name": "Gardner",
+  "status": "ambiguous",
+  "cands": [
+   "Thomas Gardner () -> Thomas Gardner (footballer, born 1923)",
+   "Dick Gardner () -> Dick Gardner",
+   "Fred Gardner () -> Fred Gardner (cricketer)",
+   "Joe Gardner () -> Joe Gardner (footballer)"
+  ]
+ },
+ {
+  "name": "Cornick",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lansdown",
+  "status": "nomatch"
+ },
+ {
+  "name": "Baker",
+  "status": "ambiguous",
+  "cands": [
+   "Ash Baker () -> Ash Baker",
+   "Kieron Baker () -> Kieron Baker",
+   "Richie Baker () -> Richie Baker (English footballer)",
+   "Dessie Baker () -> Dessie Baker",
+   "Carl Baker () -> Carl Baker"
+  ]
+ },
+ {
+  "name": "Chapman",
+  "status": "ambiguous",
+  "cands": [
+   "Lee Chapman () -> Lee Chapman",
+   "Harry Chapman () -> Harry Chapman (footballer, born 1997)",
+   "Billy Chapman () -> Billy Chapman (footballer)",
+   "Katie Chapman () -> Katie Chapman",
+   "George Chapman () -> George Chapman (footballer, born 1920)"
+  ]
+ },
+ {
+  "name": "Hammond",
+  "status": "ambiguous",
+  "cands": [
+   "Jim Hammond () -> Jim Hammond (footballer)",
+   "Daniel Hammond () -> Daniel Hammond",
+   "Albert Hammond () -> Albert Hammond (footballer)",
+   "Wally Hammond () -> Wally Hammond"
+  ]
+ },
+ {
+  "name": "Iorfa",
+  "title": "Dominic Iorfa (footballer, born 1995)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Famewo",
+  "title": "Stephen Famewo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Valentín",
+  "title": "Nicolás Valentini",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Charles",
+  "title": "Charles Pickel",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Windass",
+  "status": "nomatch"
+ },
+ {
+  "name": "Musaba",
+  "title": "Musa Barrow",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gassama",
+  "title": "Djeidi Gassama",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Inglesson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ugbo",
+  "title": "Iké Ugbo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Patterson",
+  "status": "ambiguous",
+  "cands": [
+   "Travis Patterson () -> Travis Patterson",
+   "Kyle Patterson () -> Kyle Patterson",
+   "Caleb Patterson-Sewell () -> Caleb Patterson-Sewell",
+   "William Patterson () -> William Patterson (footballer)",
+   "Michael Patterson () -> Michael Patterson (English footballer)"
+  ]
+ },
+ {
+  "name": "Beadle",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cadamarteri",
+  "status": "nomatch"
+ },
+ {
+  "name": "Draper",
+  "status": "nomatch"
+ },
+ {
+  "name": "Iredale",
+  "status": "nomatch"
+ },
+ {
+  "name": "Forino",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sheehan",
+  "status": "nomatch"
+ },
+ {
+  "name": "Thomason",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dempsey",
+  "title": "Kyle Dempsey",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "John",
+  "title": "John Stones",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Randell",
+  "title": "Randell Williams",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Matete",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lintott",
+  "status": "nomatch"
+ },
+ {
+  "name": "Folon",
+  "status": "nomatch"
+ },
+ {
+  "name": "O Ka Yee",
+  "status": "nomatch"
+ },
+ {
+  "name": "Agbey",
+  "status": "nomatch"
+ },
+ {
+  "name": "Iversen",
+  "status": "nomatch"
+ },
+ {
+  "name": "Edmonds",
+  "title": "Eddie Edmonds",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Luckhurst",
+  "status": "nomatch"
+ },
+ {
+  "name": "Achy",
+  "status": "nomatch"
+ },
+ {
+  "name": "Seski",
+  "status": "nomatch"
+ },
+ {
+  "name": "Poyet",
+  "title": "Gus Poyet",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Small",
+  "status": "ambiguous",
+  "cands": [
+   "Fred Smallwood () -> Fred Smallwood",
+   "Thomas Small () -> Thomas Small",
+   "Will Smallbone () -> Will Smallbone",
+   "Paul Smalley () -> Paul Smalley",
+   "Max Smallcombe () -> Max Smallcombe"
+  ]
+ },
+ {
+  "name": "Al Hamadi",
+  "title": "Ali Al-Hamadi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Dijk",
+  "title": "Anfernee Dijksteel",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Watson",
+  "title": "Tommy Watson (footballer, born 2006)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pean",
+  "title": "Andrea Peana",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Teague",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tyreece",
+  "title": "Tyreece Campbell",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hardy",
+  "status": "ambiguous",
+  "cands": [
+   "Billy Hardy () -> Billy Hardy (footballer)",
+   "Stan Hardy () -> Stan Hardy",
+   "Joe Hardy () -> Joe Hardy (footballer)",
+   "Lawrence Hardy () -> Lawrence Hardy"
+  ]
+ },
+ {
+  "name": "Norris",
+  "status": "ambiguous",
+  "cands": [
+   "Bob Norris () -> Bob Norris (footballer)",
+   "Frank Norris () -> Frank Norris (footballer)",
+   "James Norris () -> James Norris (footballer)"
+  ]
+ },
+ {
+  "name": "Atkinson",
+  "status": "ambiguous",
+  "cands": [
+   "Graham Atkinson () -> Graham Atkinson",
+   "Walter Atkinson () -> Walter Atkinson",
+   "Arthur Atkinson () -> Arthur Atkinson (footballer)",
+   "William Watkinson () -> William Watkinson",
+   "Peter Atkinson () -> Peter Atkinson (cricketer)"
+  ]
+ },
+ {
+  "name": "Doyle",
+  "status": "ambiguous",
+  "cands": [
+   "Dan Doyle () -> Dan Doyle (footballer)",
+   "Jake Doyle-Hayes () -> Jake Doyle-Hayes",
+   "Hayden Doyle () -> Hayden Doyle",
+   "Tommy Doyle () -> Tommy Doyle (English footballer)",
+   "Bobby Doyle () -> Bobby Doyle (Scottish footballer)"
+  ]
+ },
+ {
+  "name": "Saydee",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pask",
+  "status": "nomatch"
+ },
+ {
+  "name": "Shaughnessy",
+  "title": "Conor Shaughnessy",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sadou",
+  "title": "Moussa Doumbia (footballer, born 1989)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kemp",
+  "status": "ambiguous",
+  "cands": [
+   "Arthur Kempton () -> Arthur Kempton",
+   "Dirk Kemp () -> Dirk Kemp",
+   "Sam Kemp () -> Sam Kemp",
+   "Gilbert Kemp () -> Gilbert Kemp",
+   "Felix Lohkemper () -> Felix Lohkemper"
+  ]
+ },
+ {
+  "name": "Tigges",
+  "title": "Steffen Tigges",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ojo",
+  "title": "Rômulo Cardoso",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Finn",
+  "title": "Finn Porath",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Butler",
+  "status": "ambiguous",
+  "cands": [
+   "David Butler () -> David Butler (footballer, born 1953)",
+   "Paul Butler () -> Paul Butler (football coach)",
+   "Ben Butler () -> Ben Butler (footballer)",
+   "Justin Butler () -> Justin Butler"
+  ]
+ },
+ {
+  "name": "Hackett",
+  "status": "ambiguous",
+  "cands": [
+   "Jake Hackett () -> Jake Hackett",
+   "Reeco Hackett-Fairchild () -> Reeco Hackett-Fairchild"
+  ]
+ },
+ {
+  "name": "Whyte",
+  "status": "nomatch"
+ },
+ {
+  "name": "Swanson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dale",
+  "title": "Aaron Ramsdale",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pandur",
+  "status": "nomatch"
+ },
+ {
+  "name": "Southwood",
+  "status": "nomatch"
+ },
+ {
+  "name": "Holmes",
+  "status": "ambiguous",
+  "cands": [
+   "Bert Holmes () -> Bert Holmes",
+   "Jordan Holmes () -> Jordan Holmes",
+   "James Holmes () -> John Holmes (footballer)",
+   "Billy Holmes () -> Billy Holmes (footballer, born 1875)",
+   "Maxey Holmes () -> Maxey Holmes"
+  ]
+ },
+ {
+  "name": "Osho",
+  "title": "Luca Koleosho",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Dainton",
+  "status": "nomatch"
+ },
+ {
+  "name": "Yamfam",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pușcaș",
+  "title": "George Pușcaș",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lumeka",
+  "title": "Levi Lumeka",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": " Savage",
+  "status": "ambiguous",
+  "cands": [
+   "Ted Savage () -> Ted Savage (footballer)",
+   "Rick Savage () -> Rick Savage"
+  ]
+ },
+ {
+  "name": "Michal",
+  "title": "Sébastien Michalowski",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wes",
+  "title": "Wesley (footballer, born 2005)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Carroll",
+  "title": "Andy Carroll",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ranger",
+  "status": "ambiguous",
+  "cands": [
+   "Nile Ranger () -> Nile Ranger",
+   "Grégory Béranger () -> Grégory Béranger"
+  ]
+ },
+ {
+  "name": "Sam",
+  "title": "Samuel Mbangula",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Abrefa",
+  "status": "nomatch"
+ },
+ {
+  "name": "Okonkwo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Burgess",
+  "status": "ambiguous",
+  "cands": [
+   "Dick Burgess () -> Dick Burgess",
+   "Richard Burgess () -> Richard Burgess (footballer)",
+   "Luke Burgess () -> Luke Burgess (footballer)"
+  ]
+ },
+ {
+  "name": "Cleworth",
+  "status": "nomatch"
+ },
+ {
+  "name": "Max Dalton",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lainton",
+  "status": "nomatch"
+ },
+ {
+  "name": "Fleming",
+  "status": "ambiguous",
+  "cands": [
+   "Haydn Fleming () -> Haydn Fleming",
+   "Tom Fleming () -> Tom Fleming (footballer)",
+   "Brandon Fleming () -> Brandon Fleming (footballer)",
+   "John Stanton Fleming Morrison () -> John Stanton Fleming Morrison",
+   "Billy Fleming () -> Billy Fleming"
+  ]
+ },
+ {
+  "name": "Barnett",
+  "status": "ambiguous",
+  "cands": [
+   "Moses Barnett () -> Moses Barnett",
+   "Tommy Barnett () -> Thomas Barnett (footballer, born 1908)",
+   "Ryan Barnett () -> Ryan Barnett"
+  ]
+ },
+ {
+  "name": "Marriott",
+  "status": "ambiguous",
+  "cands": [
+   "Bill Marriott () -> Bill Marriott (footballer)",
+   "Tom Marriott () -> Tom Marriott"
+  ]
+ },
+ {
+  "name": "Mullin",
+  "title": "James Mullineux",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lee",
+  "title": "Lee Kang-in",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mendez",
+  "title": "Jhegson Méndez",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Faal",
+  "status": "nomatch"
+ },
+ {
+  "name": "Harvie",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rathbone",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rydel",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hall-Johnson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Slonina",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sears",
+  "title": "Harry Searson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gordon",
+  "title": "Anthony Gordon (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Benson",
+  "title": "Manuel Benson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Watters",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cole",
+  "title": "Nicole Ojukwu",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Waters",
+  "status": "ambiguous",
+  "cands": [
+   "Fred Waterson () -> Fred Waterson",
+   "Paddy Waters () -> Paddy Waters (footballer)",
+   "Billy Waters () -> Billy Waters (footballer, born 1931)"
+  ]
+ },
+ {
+  "name": "Lally",
+  "status": "nomatch"
+ },
+ {
+  "name": "Parkes",
+  "status": "ambiguous",
+  "cands": [
+   "Alan Parkes () -> Alan Parkes (footballer)",
+   "David Parkes () -> David Parkes (footballer, born 1892)",
+   "Jack Sparkes () -> Jack Sparkes"
+  ]
+ },
+ {
+  "name": "Mellor",
+  "status": "ambiguous",
+  "cands": [
+   "Harry Mellor () -> Harry Mellor (footballer, born 1878)",
+   "Mark Mellors () -> Mark Mellors",
+   "Ken Mellor () -> Ken Mellor"
+  ]
+ },
+ {
+  "name": "Donovan",
+  "status": "ambiguous",
+  "cands": [
+   "Donovan Makoma () -> Donovan Makoma",
+   "Donovan Simmonds () -> Donovan Simmonds"
+  ]
+ },
+ {
+  "name": "Trueman",
+  "status": "ambiguous",
+  "cands": [
+   "Connal Trueman () -> Connal Trueman",
+   "Fred Trueman () -> Fred Trueman"
+  ]
+ },
+ {
+  "name": "Daniels",
+  "title": "Daniel Svensson (footballer, born 2002)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ekpiteta",
+  "status": "nomatch"
+ },
+ {
+  "name": "Husband",
+  "title": "James Husband (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Casey",
+  "status": "ambiguous",
+  "cands": [
+   "Oliver Casey () -> Oliver Casey",
+   "Matthew Casey () -> Matthew Casey (footballer)"
+  ]
+ },
+ {
+  "name": "Huddlestone",
+  "status": "nomatch"
+ },
+ {
+  "name": "Beesley",
+  "title": "Colin Beesley",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lavelle",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hamilton",
+  "status": "ambiguous",
+  "cands": [
+   "Andrew Hamilton () -> Andrew Hamilton (footballer, born 1873)",
+   "Ethan Hamilton () -> Ethan Hamilton",
+   "Samuel Hamilton () -> Samuel Hamilton",
+   "Tyler Hamilton () -> Tyler Hamilton (footballer)",
+   "Thomas Hamilton () -> Thomas Hamilton (footballer, born 1872)"
+  ]
+ },
+ {
+  "name": "Sonny",
+  "status": "ambiguous",
+  "cands": [
+   "Sonny Gibbon () -> Sonny Gibbon",
+   "Sonny Pike () -> Sonny Pike",
+   "Sonny Graham () -> Sonny Graham"
+  ]
+ },
+ {
+  "name": "Ward",
+  "title": "James Ward-Prowse",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Norrington",
+  "title": "Rhys Norrington-Davies",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Carey",
+  "title": "Johnny Carey",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Grimshaw",
+  "status": "nomatch"
+ },
+ {
+  "name": "Settle",
+  "title": "Alf Settle",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lyden",
+  "status": "nomatch"
+ },
+ {
+  "name": "Timson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Addai",
+  "title": "Alex Addai",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Chaal",
+  "status": "nomatch"
+ },
+ {
+  "name": "Morrison",
+  "status": "ambiguous",
+  "cands": [
+   "Billy Morrison () -> Billy Morrison (footballer)",
+   "John Stanton Fleming Morrison () -> John Stanton Fleming Morrison",
+   "Andy Morrison () -> Andy Morrison",
+   "Tom Morrison () -> Tom Morrison (footballer)"
+  ]
+ },
+ {
+  "name": "Kellerman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Watts",
+  "status": "ambiguous",
+  "cands": [
+   "Caleb Watts () -> Caleb Watts",
+   "Kelland Watts () -> Kelland Watts",
+   "Ernie Watts () -> Ernie Watts (footballer, born 1872)"
+  ]
+ },
+ {
+  "name": "Sze",
+  "status": "ambiguous",
+  "cands": [
+   "Jyula Kiszel () -> Gyula Alberty",
+   "Szymon Matuszek () -> Szymon Matuszek"
+  ]
+ },
+ {
+  "name": "Aimson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Szebel",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sparkes",
+  "title": "Jack Sparkes",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Deeves",
+  "status": "nomatch"
+ },
+ {
+  "name": "Asante",
+  "status": "nomatch"
+ },
+ {
+  "name": "Whelan",
+  "status": "ambiguous",
+  "cands": [
+   "Corey Whelan () -> Corey Whelan",
+   "Spencer Whelan () -> Spencer Whelan",
+   "Vinny Whelan () -> Vinny Whelan"
+  ]
+ },
+ {
+  "name": "Lonsdale",
+  "status": "nomatch"
+ },
+ {
+  "name": "Isted",
+  "status": "nomatch"
+ },
+ {
+  "name": "Humphreys",
+  "status": "ambiguous",
+  "cands": [
+   "Jack Humphreys () -> Jack Humphreys",
+   "Reg Humphreys () -> Reg Humphreys"
+  ]
+ },
+ {
+  "name": "Lindsey",
+  "status": "nomatch"
+ },
+ {
+  "name": "Appere",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rhodes",
+  "status": "ambiguous",
+  "cands": [
+   "Andy Rhodes () -> Andy Rhodes",
+   "Trevor Rhodes () -> Trevor Rhodes (footballer, born 1948)",
+   "Ernie Rhodes () -> Ernie Rhodes",
+   "Arthur Rhodes () -> Arthur Rhodes (footballer)",
+   "Jordan Rhodes () -> Jordan Rhodes"
+  ]
+ },
+ {
+  "name": "Washington",
+  "status": "nomatch"
+ },
+ {
+  "name": "Odoi",
+  "title": "Callum Hudson-Odoi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Potter",
+  "status": "ambiguous",
+  "cands": [
+   "Darren Potter () -> Darren Potter",
+   "Cecil Potter () -> Cecil Potter",
+   "Fred Potter () -> Fred Potter (footballer)",
+   "Ray Potter () -> Ray Potter (footballer)",
+   "Potter Smith () -> Potter Smith"
+  ]
+ },
+ {
+  "name": "Dack",
+  "title": "Jan Holldack",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Dahl",
+  "status": "ambiguous",
+  "cands": [
+   "Pontus Dahlberg () -> Pontus Dahlberg",
+   "Samuel Dahl () -> Samuel Dahl"
+  ]
+ },
+ {
+  "name": "Reid",
+  "status": "ambiguous",
+  "cands": [
+   "Wes Reid () -> Wes Reid",
+   "David Reid () -> David Reid (footballer, born 1896)",
+   "Thomas Reid () -> Tommy Reid (footballer)",
+   "Alex Reid () -> Alex Reid (footballer, born 1995)",
+   "Ian Reid () -> Ian Reid (footballer)"
+  ]
+ },
+ {
+  "name": "Abbott",
+  "status": "ambiguous",
+  "cands": [
+   "George Abbott () -> George Abbott (footballer, born August 2005)",
+   "Bert Abbott () -> Bert Abbott (footballer)",
+   "Harry Abbott () -> Harry Abbott (footballer, born 1883)"
+  ]
+ },
+ {
+  "name": "Fairbairn",
+  "status": "nomatch"
+ },
+ {
+  "name": "Molyneux",
+  "status": "ambiguous",
+  "cands": [
+   "Dick Molyneux () -> Dick Molyneux",
+   "Bernard Molyneux () -> Bernard Molyneux",
+   "Fred Molyneux () -> Fred Molyneux (footballer, born 1873)",
+   "Luke Molyneux () -> Luke Molyneux",
+   "Ray Molyneux () -> Ray Molyneux"
+  ]
+ },
+ {
+  "name": "Ironside",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kadji",
+  "status": "nomatch"
+ },
+ {
+  "name": "Byrne",
+  "status": "ambiguous",
+  "cands": [
+   "Danny Byrne () -> Danny Byrne",
+   "Gerry Byrne () -> Gerry Byrne (footballer, born 1957)",
+   "Nicky Byrne () -> Nicky Byrne",
+   "Nathan Byrne () -> Nathan Byrne",
+   "Jack Byrne () -> Jack Byrne (footballer, born 1996)"
+  ]
+ },
+ {
+  "name": "Larbon",
+  "status": "nomatch"
+ },
+ {
+  "name": "Galvin",
+  "status": "nomatch"
+ },
+ {
+  "name": "Touhy",
+  "status": "nomatch"
+ },
+ {
+  "name": "Streete",
+  "status": "nomatch"
+ },
+ {
+  "name": "Middleton",
+  "status": "ambiguous",
+  "cands": [
+   "Charlie Middleton () -> Charlie Middleton (footballer)",
+   "Billy Middleton () -> Billy Middleton",
+   "Harry Middleton () -> Harry Middleton (footballer, born 1937)"
+  ]
+ },
+ {
+  "name": "Sangha",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hemming",
+  "title": "George Hemmings",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Young",
+  "title": "Seol Young-woo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Biles",
+  "status": "nomatch"
+ },
+ {
+  "name": "Knight",
+  "title": "Jamie Knight-Lebel",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ochoa",
+  "title": "Miguel Ángel Ochoa",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kwakwa",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kioso",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cian",
+  "status": "ambiguous",
+  "cands": [
+   "Kano () -> Kano (British musician)",
+   "Luciano Vietto () -> Luciano Vietto",
+   "Luciano Becchio () -> Luciano Becchio",
+   "Luciano Lizárraga Goenaga () -> Luciano Lizárraga",
+   "Luciano Boggio () -> Luciano Boggio"
+  ]
+ },
+ {
+  "name": "Broom",
+  "status": "ambiguous",
+  "cands": [
+   "Albert Broome () -> Albert Broome",
+   "Des Broomfield () -> Des Broomfield",
+   "Harry Broome () -> Harry Broome (footballer)"
+  ]
+ },
+ {
+  "name": "Clarke-Harris",
+  "status": "nomatch"
+ },
+ {
+  "name": "Youngson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dackers",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mahamadu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Altidor",
+  "status": "nomatch"
+ },
+ {
+  "name": "Goss",
+  "title": "George Goss",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cisak",
+  "status": "nomatch"
+ },
+ {
+  "name": "Suddaby",
+  "status": "nomatch"
+ },
+ {
+  "name": "Beard",
+  "status": "ambiguous",
+  "cands": [
+   "Don Beardsley () -> Don Beardsley",
+   "Ernest Beardshaw () -> Colin Beardshaw",
+   "Alan Beards () -> Alan Beards"
+  ]
+ },
+ {
+  "name": "Okon",
+  "title": "Albert Sambi Lokonga",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sotunde",
+  "status": "nomatch"
+ },
+ {
+  "name": "Moncur",
+  "status": "ambiguous",
+  "cands": [
+   "TJ Moncur () -> TJ Moncur",
+   "George Moncur () -> George Moncur"
+  ]
+ },
+ {
+  "name": "Bate",
+  "status": "ambiguous",
+  "cands": [
+   "Alfie Bates () -> Alfie Bates",
+   "Morris Bates () -> Morris Bates",
+   "Harry Bates () -> Harry Bates (footballer)",
+   "Tom Bates () -> Tom Bates (footballer)",
+   "Mick Bates () -> Mick Bates (English footballer)"
+  ]
+ },
+ {
+  "name": "Kelman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kelman Jr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bryan",
+  "title": "Bryan Zaragoza",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ogilvie",
+  "status": "ambiguous",
+  "cands": [
+   "John Ogilvie () -> John Ogilvie (footballer)",
+   "Adam Ogilvie () -> Adam Ogilvie"
+  ]
+ },
+ {
+  "name": "Tomlinson",
+  "status": "ambiguous",
+  "cands": [
+   "Jimmy Tomlinson () -> Jimmy Tomlinson",
+   "Louis Tomlinson () -> Louis Tomlinson",
+   "Lucas Tomlinson () -> Lucas Tomlinson"
+  ]
+ },
+ {
+  "name": "Hunt",
+  "status": "ambiguous",
+  "cands": [
+   "Hunter Hart () -> Hunter Hart",
+   "Fergus Hunt () -> Fergus Hunt",
+   "Keith Huntley () -> Keith Huntley",
+   "Geoff Hunter () -> Geoff Hunter (footballer)",
+   "Cyril Hunter () -> Cyril Hunter"
+  ]
+ },
+ {
+  "name": "Leigh",
+  "status": "ambiguous",
+  "cands": [
+   "Walter Leigh () -> Walter Leigh (footballer)",
+   "Tom Leigh () -> Tommy Leigh (footballer, born 1875)",
+   "Syd Leigh () -> Syd Leigh",
+   "Greg Leigh () -> Greg Leigh",
+   "Leighton Clarkson () -> Leighton Clarkson"
+  ]
+ },
+ {
+  "name": "Sottnam",
+  "status": "nomatch"
+ },
+ {
+  "name": "Edwards",
+  "status": "ambiguous",
+  "cands": [
+   "Billy Edwards () -> Billy Edwards (footballer, born 1895)",
+   "Stan Edwards () -> Stan Edwards (footballer, born 1926)",
+   "Jack Edwards () -> Jack Edwards (footballer, born 1929)",
+   "Tommy Edwards () -> Tommy Edwards (footballer)",
+   "David Edwards () -> David Edwards (footballer, born 1934)"
+  ]
+ },
+ {
+  "name": "Kelman B",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gorman",
+  "status": "ambiguous",
+  "cands": [
+   "Andy Gorman () -> Andy Gorman",
+   "Johnny Gorman () -> Johnny Gorman",
+   "Jimmy Gorman () -> Jimmy Gorman",
+   "James Gorman () -> James Gorman (footballer, born in Middlesbrough)"
+  ]
+ },
+ {
+  "name": "Víquez",
+  "status": "nomatch"
+ },
+ {
+  "name": "Durán",
+  "title": "Francesca Durante",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Öhman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mickel",
+  "title": "Joy-Lance Mickels",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ernest",
+  "status": "ambiguous",
+  "cands": [
+   "Ernest Thomson () -> Ernest Thomson",
+   "Ernest Street () -> Ernest Street",
+   "Ernest Hanks () -> Ernest Hanks",
+   "Ernest Lewis () -> Ernest Lewis (footballer)",
+   "Ernest Vincent () -> Ernest Vincent"
+  ]
+ },
+ {
+  "name": "Collar",
+  "title": "Will Collar",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Adelakun",
+  "status": "nomatch"
+ },
+ {
+  "name": "House",
+  "status": "ambiguous",
+  "cands": [
+   "Reuben Woolhouse () -> Reuben Woolhouse",
+   "John Salthouse () -> John Salthouse",
+   "Ernest Bellhouse () -> Ernest Bellhouse",
+   "David Parkhouse () -> David Parkhouse",
+   "James Lofthouse () -> James Lofthouse"
+  ]
+ },
+ {
+  "name": "Draper Sr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Beck",
+  "title": "Danny Welbeck",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Garrick",
+  "title": "Jordon Garrick",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kabongo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sina",
+  "title": "Tosin Adarabioyo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Raynes",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gritt",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dowling",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ashby-Hammond",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lakin",
+  "title": "Charlie Lakin",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Forde",
+  "title": "Shaq Forde",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Vane",
+  "status": "ambiguous",
+  "cands": [
+   "Samuel Vanegas () -> Samuel Vanegas",
+   "Luca Ravanelli () -> Luca Ravanelli",
+   "Vanessa Mark () -> Vanessa Mark"
+  ]
+ },
+ {
+  "name": "Laing",
+  "status": "nomatch"
+ },
+ {
+  "name": "March",
+  "title": "Marc Cucurella",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lister",
+  "title": "Alexis Mac Allister",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "McGhee",
+  "title": "George McGhee (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kane Jr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Duncombe",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nash",
+  "title": "Jonas Hofmann",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nunn",
+  "title": "Wally Nunn",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Willmott",
+  "title": "Stanley Willmott",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Read",
+  "status": "ambiguous",
+  "cands": [
+   "Bert Read () -> Bert Read",
+   "Patrick Reading () -> Patrick Reading",
+   "Tommy Read () -> Tommy Read",
+   "Joe Readman () -> Joe Readman",
+   "Brian Macready () -> Brian Macready"
+  ]
+ },
+ {
+  "name": "Stocks",
+  "title": "David Stocks",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bending",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hedley",
+  "status": "nomatch"
+ },
+ {
+  "name": "Brahma",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gillibrand",
+  "status": "nomatch"
+ },
+ {
+  "name": "Dint",
+  "status": "nomatch"
+ },
+ {
+  "name": "Powell",
+  "status": "ambiguous",
+  "cands": [
+   "Cliff Powell () -> Cliff Powell",
+   "John Powell () -> John Powell (footballer, born 1892)",
+   "David Powell () -> David Powell (footballer, born 1967)",
+   "George Powell () -> George Powell (footballer)",
+   "Colin Powell () -> Colin Powell (footballer)"
+  ]
+ },
+ {
+  "name": "Sweeney",
+  "status": "ambiguous",
+  "cands": [
+   "Pierce Sweeney () -> Pierce Sweeney",
+   "Jayden Sweeney () -> Jayden Sweeney"
+  ]
+ },
+ {
+  "name": "Ebanks",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tordoff",
+  "status": "nomatch"
+ },
+ {
+  "name": "Baptiste",
+  "status": "ambiguous",
+  "cands": [
+   "Shandon Baptiste () -> Shandon Baptiste",
+   "Baptiste Guillaume () -> Baptiste Guillaume"
+  ]
+ },
+ {
+  "name": "Crooks",
+  "title": "Paul Crooks (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Osborne",
+  "title": "Elliot Osborne",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cisak Ex",
+  "status": "nomatch"
+ },
+ {
+  "name": "Aitchison",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hartridge",
+  "status": "nomatch"
+ },
+ {
+  "name": "Macaulay",
+  "status": "ambiguous",
+  "cands": [
+   "Macaulay Gillesphey (2024-01-01) -> Macaulay Gillesphey",
+   "Macaulay Langstaff (2024-01-01) -> Macaulay Langstaff"
+  ]
+ },
+ {
+  "name": "Pinch",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wildschut",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rankine",
+  "status": "nomatch"
+ },
+ {
+  "name": "Freedman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Cheek",
+  "title": "Ruben Loftus-Cheek",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Turnbull",
+  "status": "ambiguous",
+  "cands": [
+   "Jimmy Turnbull () -> Jimmy Turnbull",
+   "Bob Turnbull () -> Bob Turnbull",
+   "Peter Turnbull () -> Peter Turnbull (footballer)",
+   "Sandy Turnbull () -> Sandy Turnbull"
+  ]
+ },
+ {
+  "name": "Nolan",
+  "status": "ambiguous",
+  "cands": [
+   "Tom Nolan () -> Tom Nolan (footballer, born 1909)",
+   "Jack Nolan () -> Jack Nolan (English footballer)",
+   "Ryan Nolan () -> Ryan Nolan",
+   "Emiliano Landolina () -> Emiliano Landolina"
+  ]
+ },
+ {
+  "name": "Perry",
+  "status": "ambiguous",
+  "cands": [
+   "Eddie Perry () -> Eddie Perry (footballer)",
+   "Ernest Perry () -> Ernest Perry (footballer)",
+   "Tom Perry () -> Tom Perry (footballer)",
+   "Charlie Perry () -> Charlie Perry (footballer, born 1866)",
+   "Mick Perry () -> Mick Perry"
+  ]
+ },
+ {
+  "name": "Dunks",
+  "status": "nomatch"
+ },
+ {
+  "name": "Marvin",
+  "title": "Marvin Ducksch",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Whitlock",
+  "title": "Phil Whitlock (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Reid Ex",
+  "title": "Alex Reid (footballer, born 1995)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mensah",
+  "status": "ambiguous",
+  "cands": [
+   "Benjamin Mensah () -> Benjamin Mensah",
+   "Cédric Mensah () -> Cédric Mensah"
+  ]
+ },
+ {
+  "name": "McFadzean",
+  "status": "nomatch"
+ },
+ {
+  "name": "Balagizi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Powell Cr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Klimala",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lloyd",
+  "title": "Lloyd Kelly",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wilder",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sims",
+  "status": "ambiguous",
+  "cands": [
+   "Josh Sims () -> Josh Sims (footballer)",
+   "Jack Sims () -> Jack Sims"
+  ]
+ },
+ {
+  "name": "Barker Cr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Green",
+  "title": "Mason Greenwood",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Summerville",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bashford",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wylie",
+  "title": "John Wylie (footballer, born 1936)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Solly",
+  "status": "nomatch"
+ },
+ {
+  "name": "Reid Cr",
+  "title": "Alec Reid (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hobbs",
+  "status": "nomatch"
+ },
+ {
+  "name": "Frances",
+  "title": "Francesca Durante",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Raya Jr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Noll",
+  "status": "ambiguous",
+  "cands": [
+   "Peter Connolly () -> Peter Connolly (footballer)",
+   "Dylan Connolly () -> Dylan Connolly",
+   "Jack Dugnolle () -> Jack Dugnolle",
+   "Aaron Connolly () -> Aaron Connolly (Irish footballer)",
+   "Callum Connolly () -> Callum Connolly"
+  ]
+ },
+ {
+  "name": "Staley",
+  "title": "Victor Staley",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wootton",
+  "title": "Scott Wootton",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Afolabi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sarce",
+  "title": "Antoni Sarcevic",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Crooks St",
+  "status": "nomatch"
+ },
+ {
+  "name": "Macaulay Jr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Norwood",
+  "title": "Oliver Norwood",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Leahy",
+  "title": "Darragh Leahy",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Coughlan",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bickers",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lapslie",
+  "title": "George Lapslie",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Fitzpatrick",
+  "status": "ambiguous",
+  "cands": [
+   "David Fitzpatrick () -> David Fitzpatrick (footballer, born 1995)",
+   "Paul Fitzpatrick () -> Paul Fitzpatrick",
+   "Harold Fitzpatrick () -> Harold Fitzpatrick"
+  ]
+ },
+ {
+  "name": "Duckworth",
+  "status": "nomatch"
+ },
+ {
+  "name": "Briggs",
+  "status": "ambiguous",
+  "cands": [
+   "Henry Briggs () -> Henry Briggs (footballer)",
+   "Charlie Briggs () -> Charlie Briggs (footballer)",
+   "Frank Briggs () -> Frank Briggs (footballer)",
+   "Max Briggs () -> Max Briggs",
+   "Arthur Briggs () -> Arthur Briggs (footballer)"
+  ]
+ },
+ {
+  "name": "Miles",
+  "status": "ambiguous",
+  "cands": [
+   "Idris Miles () -> Idris Miles",
+   "Alf Miles () -> Alf Miles",
+   "Miles Müller () -> Miles Müller"
+  ]
+ },
+ {
+  "name": "Bishop M",
+  "status": "ambiguous",
+  "cands": [
+   "Nathan Bishop () -> Nathan Bishop",
+   "Ray Bishop () -> Ray Bishop",
+   "Syd Bishop () -> Sid Bishop (footballer, born 1900)"
+  ]
+ },
+ {
+  "name": "Syrko",
+  "status": "nomatch"
+ },
+ {
+  "name": "Brunt",
+  "title": "Robbie Brunton",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "O'Toole",
+  "status": "nomatch"
+ },
+ {
+  "name": "Reid M",
+  "status": "ambiguous",
+  "cands": [
+   "Wes Reid () -> Wes Reid",
+   "David Reid () -> David Reid (footballer, born 1896)",
+   "Thomas Reid () -> Tommy Reid (footballer)",
+   "Alex Reid () -> Alex Reid (footballer, born 1995)",
+   "Ian Reid () -> Ian Reid (footballer)"
+  ]
+ },
+ {
+  "name": "Kane St",
+  "title": "Stanley Kane",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Graham",
+  "status": "ambiguous",
+  "cands": [
+   "Graham Davies () -> Graham Davies",
+   "Jack Graham () -> Jack Graham (footballer, born 1873)",
+   "Jordan Graham () -> Jordan Graham",
+   "Graham Winstanley () -> Graham Winstanley",
+   "Graham Atkinson () -> Graham Atkinson"
+  ]
+ },
+ {
+  "name": "Maris",
+  "title": "Ángel Mariscal",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hamilton St",
+  "title": "Gladstone Hamilton",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Swan",
+  "status": "ambiguous",
+  "cands": [
+   "Chris Swan () -> Chris Swan (footballer)",
+   "Herbert Swann () -> Herbert Swann"
+  ]
+ },
+ {
+  "name": "Keillor",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lapsley",
+  "status": "nomatch"
+ },
+ {
+  "name": "Stringer",
+  "title": "Fred Stringer",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bishop J",
+  "status": "ambiguous",
+  "cands": [
+   "Nathan Bishop () -> Nathan Bishop",
+   "Ray Bishop () -> Ray Bishop",
+   "Syd Bishop () -> Sid Bishop (footballer, born 1900)"
+  ]
+ },
+ {
+  "name": "Waine",
+  "status": "nomatch"
+ },
+ {
+  "name": "McLaughlin",
+  "status": "ambiguous",
+  "cands": [
+   "Pat McLaughlin () -> Pat McLaughlin (footballer)",
+   "John McLaughlin () -> John McLaughlin (footballer, born 1952)"
+  ]
+ },
+ {
+  "name": "Houston",
+  "status": "ambiguous",
+  "cands": [
+   "Johnny Houston () -> Johnny Houston",
+   "David Houston () -> David Houston (footballer)"
+  ]
+ },
+ {
+  "name": "Taylor St",
+  "title": "Chris Taylor (footballer, born 1899)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Burton B",
+  "status": "ambiguous",
+  "cands": [
+   "Robbie Burton () -> Robbie Burton (footballer)",
+   "Terry Burton () -> Terry Burton",
+   "George Burton () -> George Burton (1910s footballer)",
+   "Arthur Warburton () -> Arthur Warburton",
+   "George Burton () -> George Burton (footballer, born 1871)"
+  ]
+ },
+ {
+  "name": "Odimayo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Koiki",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sherring",
+  "title": "Charles Scott Sherrington",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "McCowan",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sibley",
+  "title": "Louie Sibley",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Burrows N",
+  "status": "ambiguous",
+  "cands": [
+   "Horace Burrows () -> Horace Burrows",
+   "Harrison Burrows () -> Harrison Burrows",
+   "Wilf Burrows () -> Wilf Burrows"
+  ]
+ },
+ {
+  "name": "Akinosola",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pinnock N",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vint",
+  "title": "Kevin Trapp",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Grimmer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Brown N",
+  "status": "ambiguous",
+  "cands": [
+   "William Brown () -> William Brown (footballer, born 1874)",
+   "William Brown () -> William Brown (footballer, born 1865)",
+   "Marcus Browne () -> Marcus Browne (footballer)",
+   "Ivor Brown () -> Ivor Brown (footballer)",
+   "Lola Brown () -> Lola Brown"
+  ]
+ },
+ {
+  "name": "Maxwell",
+  "status": "ambiguous",
+  "cands": [
+   "James Maxwell () -> James Maxwell (footballer, born 1887)",
+   "Ryan Maxwell () -> Ryan Maxwell"
+  ]
+ },
+ {
+  "name": "Rarmani",
+  "status": "nomatch"
+ },
+ {
+  "name": "Litchfield",
+  "title": "Eric Litchfield",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Quarmyne",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ofoborh",
+  "title": "Nnamdi Ofoborh",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Wootton N",
+  "title": "Scott Wootton",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Belshaw",
+  "status": "nomatch"
+ },
+ {
+  "name": "Chapman R",
+  "status": "ambiguous",
+  "cands": [
+   "Lee Chapman () -> Lee Chapman",
+   "Harry Chapman () -> Harry Chapman (footballer, born 1997)",
+   "Billy Chapman () -> Billy Chapman (footballer)",
+   "Katie Chapman () -> Katie Chapman",
+   "George Chapman () -> George Chapman (footballer, born 1920)"
+  ]
+ },
+ {
+  "name": "Cruikshanks",
+  "status": "nomatch"
+ },
+ {
+  "name": "MacDonald",
+  "status": "ambiguous",
+  "cands": [
+   "Pauline MacDonald () -> Pauline MacDonald",
+   "Ken MacDonald () -> Ken MacDonald (footballer)",
+   "Garry MacDonald () -> Garry MacDonald",
+   "Shaun MacDonald () -> Shaun MacDonald (footballer, born 1988)",
+   "Calum Macdonald () -> Calum Macdonald (footballer)"
+  ]
+ },
+ {
+  "name": "Grant R",
+  "title": "Grant Hanley",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ndlovu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Thomas Br",
+  "status": "ambiguous",
+  "cands": [
+   "Thomas Bryan () -> Thomas Bryan (English footballer)",
+   "Thomas Brennan () -> Thomas Brennan (footballer)"
+  ]
+ },
+ {
+  "name": "Sinclair",
+  "status": "ambiguous",
+  "cands": [
+   "Jerome Sinclair () -> Jerome Sinclair",
+   "Tom Sinclair () -> Tom Sinclair (footballer)",
+   "Dennis Sinclair () -> Dennis Sinclair",
+   "Finlay Sinclair-Smith () -> Finlay Sinclair-Smith",
+   "Tommy Sinclair () -> Tommy Sinclair (Scottish footballer)"
+  ]
+ },
+ {
+  "name": "Ward R",
+  "title": "James Ward-Prowse",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Marquis",
+  "status": "nomatch"
+ },
+ {
+  "name": "Connolly",
+  "status": "ambiguous",
+  "cands": [
+   "Peter Connolly () -> Peter Connolly (footballer)",
+   "Dylan Connolly () -> Dylan Connolly",
+   "Aaron Connolly () -> Aaron Connolly (Irish footballer)",
+   "Callum Connolly () -> Callum Connolly"
+  ]
+ },
+ {
+  "name": "Evans",
+  "title": "Jonny Evans",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hoole",
+  "title": "Luca Hoole",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Baggott",
+  "status": "nomatch"
+ },
+ {
+  "name": "Walters",
+  "status": "ambiguous",
+  "cands": [
+   "Walter Scott () -> Walter Scott (footballer, born 1886)",
+   "Joe Walters () -> Joe Walters (English footballer)",
+   "Walter Selvey () -> Walter Selvey",
+   "Dexter Walters () -> Dexter Walters",
+   "Courtney Meppen-Walter () -> Courtney Meppen-Walters"
+  ]
+ },
+ {
+  "name": "Troy",
+  "title": "Troy Parrott",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lindsay R",
+  "status": "ambiguous",
+  "cands": [
+   "Archie Lindsay () -> Archie Lindsay",
+   "Jamie Lindsay () -> Jamie Lindsay (footballer, born 1870)",
+   "Duncan Lindsay () -> Duncan Lindsay (Scottish footballer)"
+  ]
+ },
+ {
+  "name": "Moulden",
+  "status": "nomatch"
+ },
+ {
+  "name": "Garratt",
+  "title": "Tyler Garratt",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pierre",
+  "status": "ambiguous",
+  "cands": [
+   "Pierre-Emerick Aubameyang (2025-07-01) -> Pierre-Emerick Aubameyang",
+   "Pierre Kalulu (2025-07-01) -> Pierre Kalulu",
+   "Pierre-Emile Højbjerg (2025-01-01) -> Pierre-Emile Højbjerg",
+   "Ronael Pierre-Gabriel (2023-01-01) -> Ronaël Pierre-Gabriel",
+   "Pierre Kunde () -> Pierre Kunde"
+  ]
+ },
+ {
+  "name": "Flanagan",
+  "title": "Danny Flanagan",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Brimah",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bayly",
+  "status": "nomatch"
+ },
+ {
+  "name": "Taylor Sh",
+  "title": "John Taylor (Welsh footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Saydee N",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lombard",
+  "status": "ambiguous",
+  "cands": [
+   "Geremy Lombardi () -> Geremy Lombardi",
+   "Manuel Lombardoni () -> Manuel Lombardoni",
+   "Cristiano Lombardi () -> Cristiano Lombardi",
+   "Enzo Lombardo () -> Enzo Lombardo"
+  ]
+ },
+ {
+  "name": "Dowling Sh",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sheridan",
+  "title": "Alex Sheridan",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Winnall",
+  "title": "Sam Winnall",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hughes Sh",
+  "status": "ambiguous",
+  "cands": [
+   "James Hughes () -> James Hughes (footballer, born 1911)",
+   "Arthur Hughes () -> Arthur Hughes (Scottish footballer)"
+  ]
+ },
+ {
+  "name": "Maycock",
+  "title": "Callum Maycock",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bickerstaff",
+  "status": "nomatch"
+ },
+ {
+  "name": "Franklin",
+  "status": "ambiguous",
+  "cands": [
+   "Franklin Twist () -> Franklin Twist",
+   "Franklin Guerra () -> Franklin Guerra",
+   "Neil Franklin () -> Neil Franklin (footballer, born 1969)"
+  ]
+ },
+ {
+  "name": "Cooper N",
+  "title": "Jack Cooper-Love",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Dalton",
+  "status": "ambiguous",
+  "cands": [
+   "Paul Dalton () -> Paul Dalton",
+   "George Dalton () -> George Dalton",
+   "James Dalton () -> James Dalton (footballer)",
+   "Joseph Dalton () -> Joseph Dalton (footballer)"
+  ]
+ },
+ {
+  "name": "Stevens C",
+  "status": "ambiguous",
+  "cands": [
+   "Robert Stevenson () -> Robert Stevenson (footballer, born 1869)",
+   "Steven Sessegnon () -> Steven Sessegnon",
+   "Jack Stevens () -> Jack Stevens (footballer, born 1909)",
+   "Jim Stevenson () -> Jim Stevenson (footballer, born 1881)",
+   "Ben Stevenson () -> Ben Stevenson (footballer)"
+  ]
+ },
+ {
+  "name": "Trueman C",
+  "status": "ambiguous",
+  "cands": [
+   "Connal Trueman () -> Connal Trueman",
+   "Fred Trueman () -> Fred Trueman"
+  ]
+ },
+ {
+  "name": "Cruik",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wallace C",
+  "title": "Kieran Wallace",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "McGrath",
+  "title": "John McGrath (footballer, born 1938)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kaunda",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gray C",
+  "title": "Archie Gray",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Thomas C",
+  "title": "Thomas Lemar",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Elliott C",
+  "title": "Harvey Elliott",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nebyati",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lubanga",
+  "status": "nomatch"
+ },
+ {
+  "name": "Barrett",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hondromatidis",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tchoumo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Crane",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lemaire",
+  "status": "nomatch"
+ },
+ {
+  "name": "Durosinmi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Manton",
+  "status": "nomatch"
+ },
+ {
+  "name": "Maxwell W",
+  "status": "ambiguous",
+  "cands": [
+   "James Maxwell () -> James Maxwell (footballer, born 1887)",
+   "Ryan Maxwell () -> Ryan Maxwell"
+  ]
+ },
+ {
+  "name": "Norris W",
+  "status": "ambiguous",
+  "cands": [
+   "Bob Norris () -> Bob Norris (footballer)",
+   "Frank Norris () -> Frank Norris (footballer)",
+   "James Norris () -> James Norris (footballer)"
+  ]
+ },
+ {
+  "name": "Tafazolli",
+  "title": "Ryan Tafazolli",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lowery",
+  "status": "nomatch"
+ },
+ {
+  "name": "Grimeston",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wheeler",
+  "title": "Alf Wheeler (footballer, born 1922)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kpekawa",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vadaine",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ali",
+  "status": "ambiguous",
+  "cands": [
+   "Jack Grealish (2026-09-01) -> Jack Grealish",
+   "Malick Fofana (2026-09-01) -> Malick Fofana",
+   "Mohamed-Ali Cho (2026-08-01) -> Mohamed-Ali Cho",
+   "El Hadji Malick Diouf (2026-08-01) -> El Hadji Malick Diouf",
+   "Nathan Saliba (2026-08-01) -> Nathan Saliba"
+  ]
+ },
+ {
+  "name": "Youngs",
+  "status": "nomatch"
+ },
+ {
+  "name": "Broom W",
+  "status": "ambiguous",
+  "cands": [
+   "Albert Broome () -> Albert Broome",
+   "Des Broomfield () -> Des Broomfield",
+   "Harry Broome () -> Harry Broome (footballer)"
+  ]
+ },
+ {
+  "name": "Sharpe",
+  "status": "ambiguous",
+  "cands": [
+   "William Sharpe () -> William Sharpe (footballer)",
+   "Phil Sharpe () -> Phil Sharpe (footballer)"
+  ]
+ },
+ {
+  "name": "Scarr",
+  "status": "ambiguous",
+  "cands": [
+   "Óscar Rodríguez Arnaiz () -> Óscar Rodríguez (footballer, born 1998)",
+   "Billy Scarratt () -> Billy Scarratt",
+   "Óscar Rodríguez López () -> Óscar (footballer, born 1903)"
+  ]
+ },
+ {
+  "name": "Potts",
+  "status": "ambiguous",
+  "cands": [
+   "Arthur Potts () -> Arthur Potts (footballer)",
+   "Michael Potts () -> Michael Potts (footballer)",
+   "Reg Potts () -> Reg Potts",
+   "Henry Potts () -> Henry Potts (sportsman)"
+  ]
+ },
+ {
+  "name": "Taylor W",
+  "title": "Kenneth Taylor (footballer, born 2002)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Al-Qadi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Butterworth",
+  "title": "Aidan Butterworth",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Russo",
+  "status": "ambiguous",
+  "cands": [
+   "Andrea Russotto () -> Andrea Russotto",
+   "Alessandro Russo () -> Alessandro Russo (footballer, born 2001)"
+  ]
+ },
+ {
+  "name": "Fila",
+  "title": "Karol Fila",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Beard W",
+  "status": "ambiguous",
+  "cands": [
+   "Don Beardsley () -> Don Beardsley",
+   "Ernest Beardshaw () -> Colin Beardshaw",
+   "Alan Beards () -> Alan Beards"
+  ]
+ },
+ {
+  "name": "Kilian",
+  "status": "ambiguous",
+  "cands": [
+   "Kilian Grant () -> Kilian Grant",
+   "Kilian Pagliuca () -> Kilian Pagliuca",
+   "Kilian Jakob () -> Kilian Jakob",
+   "Luca Kilian () -> Luca Kilian"
+  ]
+ },
+ {
+  "name": "Cunnington",
+  "status": "nomatch"
+ },
+ {
+  "name": "Flowers",
+  "status": "ambiguous",
+  "cands": [
+   "Ivan Flowers () -> Ivan Flowers",
+   "Malcolm Flowers () -> Malcolm Flowers"
+  ]
+ },
+ {
+  "name": "Nielsen",
+  "status": "ambiguous",
+  "cands": [
+   "Frederik Nielsen () -> Frederik Fisker Nielsen",
+   "Kurt \"Nikkelaj\" Nielsen () -> Kurt Nielsen (footballer)",
+   "Morten Nielsen () -> Morten Nielsen (footballer, born 1971)"
+  ]
+ },
+ {
+  "name": "Stratford",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mellon",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rhead",
+  "title": "David Calderhead Jr.",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hamilton H",
+  "status": "ambiguous",
+  "cands": [
+   "Andrew Hamilton () -> Andrew Hamilton (footballer, born 1873)",
+   "Ethan Hamilton () -> Ethan Hamilton",
+   "Samuel Hamilton () -> Samuel Hamilton",
+   "Tyler Hamilton () -> Tyler Hamilton (footballer)",
+   "Thomas Hamilton () -> Thomas Hamilton (footballer, born 1872)"
+  ]
+ },
+ {
+  "name": "Stirling",
+  "title": "Jimmy Stirling",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Waters H",
+  "status": "ambiguous",
+  "cands": [
+   "Fred Waterson () -> Fred Waterson",
+   "Paddy Waters () -> Paddy Waters (footballer)",
+   "Billy Waters () -> Billy Waters (footballer, born 1931)"
+  ]
+ },
+ {
+  "name": "Paterson",
+  "status": "ambiguous",
+  "cands": [
+   "Jimmy Paterson () -> Jimmy Paterson",
+   "James Paterson () -> James Paterson (footballer)",
+   "Peter Paterson () -> Peter Paterson (footballer, born 1880)",
+   "Robert Paterson () -> Robert Paterson (footballer)",
+   "John Paterson () -> John Paterson (footballer)"
+  ]
+ },
+ {
+  "name": "Bagshaw",
+  "status": "nomatch"
+ },
+ {
+  "name": "Khelaif",
+  "status": "nomatch"
+ },
+ {
+  "name": "Curley",
+  "title": "Michael Curley (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Barratt",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rowe H",
+  "title": "Jonathan Rowe (footballer, born 2003)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Overy",
+  "status": "nomatch"
+ },
+ {
+  "name": "Young H",
+  "title": "Seol Young-woo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ellison",
+  "status": "ambiguous",
+  "cands": [
+   "Ray Ellison () -> Ray Ellison",
+   "Walter Ellison () -> Walter Ellison (footballer)"
+  ]
+ },
+ {
+  "name": "Manu González",
+  "status": "ambiguous",
+  "cands": [
+   "José Manuel González López () -> Manuel González (footballer, born 1917)",
+   "Manuel González () -> Manuel González (footballer, born 1929)"
+  ]
+ },
+ {
+  "name": "Alfon González",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bayindir",
+  "status": "nomatch"
+ },
+ {
+  "name": "Parreño",
+  "status": "ambiguous",
+  "cands": [
+   "Francisco Parreño () -> Francisco Parreño",
+   "Germán Parreño () -> Germán Parreño"
+  ]
+ },
+ {
+  "name": "Mardones",
+  "status": "nomatch"
+ },
+ {
+  "name": "Riki Rodríguez",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rafa Rodríguez",
+  "title": "Rafael Rodríguez Rapún",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Świderski",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mascardi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pisseri",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ulreich",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lennart Karl",
+  "title": "Lennart Karl",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "B. Ndiaye",
+  "title": "Iliman Ndiaye",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bredow",
+  "status": "nomatch"
+ },
+ {
+  "name": "Buchmann",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mane",
+  "title": "Manex Lozano",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Prates",
+  "title": "César Prates",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Zingerle",
+  "title": "Leopold Zingerle",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Grahl",
+  "title": "Jens Grahl",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "N. Collins",
+  "title": "Aaron Collins (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Baum",
+  "title": "Christoph Baumgartner",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Chandler",
+  "title": "Bob Chandler (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Arrhov",
+  "title": "Love Arrhov",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Seimen",
+  "status": "nomatch"
+ },
+ {
+  "name": "Stergiou",
+  "status": "nomatch"
+ },
+ {
+  "name": "Jaquez",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nartey",
+  "status": "ambiguous",
+  "cands": [
+   "Richard Nartey () -> Richard Nartey",
+   "Nikolas Nartey () -> Nikolas Nartey"
+  ]
+ },
+ {
+  "name": "Rosenfelder",
+  "status": "nomatch"
+ },
+ {
+  "name": "Yılmaz",
+  "status": "ambiguous",
+  "cands": [
+   "Yusuf Yılmaz () -> Yusuf Yılmaz",
+   "Mert Yılmaz () -> Mert Yılmaz"
+  ]
+ },
+ {
+  "name": "Osterhage",
+  "status": "nomatch"
+ },
+ {
+  "name": "Yamamoto",
+  "title": "Takato Yamamoto",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Muslija",
+  "status": "nomatch"
+ },
+ {
+  "name": "Scherhant",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mwene",
+  "title": "Phillipp Mwene",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gruber",
+  "title": "David Affengruber (footballer, born 2001)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bos",
+  "title": "Dominik Szoboszlai",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Caci",
+  "title": "Anthony Caci",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Widmer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kohr",
+  "status": "ambiguous",
+  "cands": [
+   "Petko Hristov () -> Petko Hristov",
+   "Karoline Kohr () -> Karoline Kohr"
+  ]
+ },
+ {
+  "name": "Kawasaki",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ruoppi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tietz",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kolke",
+  "status": "nomatch"
+ },
+ {
+  "name": "Wójcik",
+  "status": "nomatch"
+ },
+ {
+  "name": "Topp",
+  "status": "ambiguous",
+  "cands": [
+   "Henry Topping () -> Henry Topping (footballer, born 1908)",
+   "Juri Toppan () -> Juri Toppan"
+  ]
+ },
+ {
+  "name": "Regeer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Philipp",
+  "title": "Philipp Max",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Abraha",
+  "title": "Tammy Abraham",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Engelns",
+  "status": "nomatch"
+ },
+ {
+  "name": "De Cat",
+  "status": "nomatch"
+ },
+ {
+  "name": "Prass",
+  "status": "nomatch"
+ },
+ {
+  "name": "Conté",
+  "status": "ambiguous",
+  "cands": [
+   "Alfi Conteh-Lacalle () -> Alfi Conteh-Lacalle",
+   "Sergio Contessa () -> Sergio Contessa",
+   "Gianluca Conte () -> Gianluca Conte"
+  ]
+ },
+ {
+  "name": "Daghim",
+  "status": "nomatch"
+ },
+ {
+  "name": "Klaus",
+  "status": "ambiguous",
+  "cands": [
+   "João Klauss () -> João Klauss",
+   "Klaus Salmutter () -> Klaus Salmutter"
+  ]
+ },
+ {
+  "name": "Markgraf",
+  "status": "nomatch"
+ },
+ {
+  "name": "Van Den Bosch",
+  "status": "nomatch"
+ },
+ {
+  "name": "Querfeld",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nsoki",
+  "title": "Noah Nsoki",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Rothe",
+  "status": "ambiguous",
+  "cands": [
+   "Jack Fairbrother () -> Jack Fairbrother",
+   "Dorothee Vieth () -> Dorothee Vieth"
+  ]
+ },
+ {
+  "name": "D. Köhn",
+  "status": "ambiguous",
+  "cands": [
+   "Derrick Köhn () -> Derrick Köhn",
+   "Philipp Köhn () -> Philipp Köhn"
+  ]
+ },
+ {
+  "name": "Trimmel",
+  "status": "nomatch"
+ },
+ {
+  "name": "Schäfer",
+  "title": "András Schäfer",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Skarke",
+  "status": "nomatch"
+ },
+ {
+  "name": "Burke",
+  "status": "ambiguous",
+  "cands": [
+   "Reece Burke () -> Reece Burke",
+   "Luke Burke () -> Luke Burke",
+   "Oliver Burke () -> Oliver Burke"
+  ]
+ },
+ {
+  "name": "Labrović",
+  "status": "nomatch"
+ },
+ {
+  "name": "Brackelmann",
+  "status": "nomatch"
+ },
+ {
+  "name": "Behrens",
+  "title": "Morten Behrens",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Banks",
+  "status": "ambiguous",
+  "cands": [
+   "William Banks () -> William Banks (footballer)",
+   "Eddie Burbanks () -> Eddie Burbanks",
+   "John Wallbanks () -> John Wallbanks",
+   "John Banks () -> John Banks (footballer)"
+  ]
+ },
+ {
+  "name": "Jakić",
+  "status": "nomatch"
+ },
+ {
+  "name": "Suso",
+  "title": "Mahamadou Susoho",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nicolas",
+  "title": "Nicolas Jackson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Olschowsky",
+  "status": "nomatch"
+ },
+ {
+  "name": "Chiarodia",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sander",
+  "title": "Sander Tangvik",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hashioka",
+  "status": "nomatch"
+ },
+ {
+  "name": "Herold",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nguefack",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tangvik",
+  "title": "Sander Tangvik",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Muheim",
+  "title": "Miro Muheim",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nadir",
+  "status": "ambiguous",
+  "cands": [
+   "Nadir Zortea () -> Nadir Zortea",
+   "Nadir Benchenaa () -> Nadir Benchenaa",
+   "Bilal Nadir () -> Bilal Nadir"
+  ]
+ },
+ {
+  "name": "Remberg",
+  "status": "nomatch"
+ },
+ {
+  "name": "Amoako",
+  "status": "nomatch"
+ },
+ {
+  "name": "Jatta",
+  "title": "Bakery Jatta",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pherai",
+  "status": "nomatch"
+ },
+ {
+  "name": "Poulsen",
+  "title": "Yussuf Poulsen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sebulonsen",
+  "status": "nomatch"
+ },
+ {
+  "name": "Okon-Engstler",
+  "status": "nomatch"
+ },
+ {
+  "name": "Etringer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mickelson",
+  "status": "nomatch"
+ },
+ {
+  "name": "Le Joncour",
+  "status": "nomatch"
+ },
+ {
+  "name": "Seifert",
+  "title": "Frank Seifert",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pinckert",
+  "title": "Lukas Pinckert",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gyamerah",
+  "status": "nomatch"
+ },
+ {
+  "name": "Günther",
+  "title": "Julian Günther-Schmidt",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Rohr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Keidel",
+  "status": "nomatch"
+ },
+ {
+  "name": "Condé",
+  "title": "Diego Conde",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Poręba",
+  "status": "nomatch"
+ },
+ {
+  "name": "Darvich",
+  "title": "Noah Darvich",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Çeka",
+  "title": "Irlian Ceka",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Petkov",
+  "status": "nomatch"
+ },
+ {
+  "name": "Schmahl",
+  "status": "nomatch"
+ },
+ {
+  "name": "Futkeu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Karius",
+  "title": "Loris Karius",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Müller",
+  "title": "Marius Müller (footballer, born 1993)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "T. Becker",
+  "title": "Gustavo Adolfo Becker",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Ayhan",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gantenbein",
+  "status": "nomatch"
+ },
+ {
+  "name": "Schallenberg",
+  "status": "nomatch"
+ },
+ {
+  "name": "El-Faouzi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lasme",
+  "title": "Nico Melamed",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "E. Højlund",
+  "title": "Rasmus Højlund",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Schubert",
+  "title": "André Schubert",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "R. Müller",
+  "title": "Marius Müller (footballer, born 1993)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sticker",
+  "title": "Jonah Sticker",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Awortwie-Grant",
+  "status": "nomatch"
+ },
+ {
+  "name": "Curda",
+  "status": "nomatch"
+ },
+ {
+  "name": "ter Horst",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lippmann",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mohr",
+  "status": "nomatch"
+ },
+ {
+  "name": "Baack",
+  "status": "nomatch"
+ },
+ {
+  "name": "Đurić",
+  "title": "Arijanet Muric",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Hansen",
+  "status": "ambiguous",
+  "cands": [
+   "Stefan Johansen () -> Stefan Johansen",
+   "Tobias Holmen Johansen () -> Tobias Holmen Johansen"
+  ]
+ },
+ {
+  "name": "Klaas",
+  "title": "Davy Klaassen",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gayret",
+  "status": "nomatch"
+ },
+ {
+  "name": "Philippe",
+  "title": "Philippe Coutinho",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Van Neck",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vermot",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nazinho",
+  "status": "nomatch"
+ },
+ {
+  "name": "Idumbo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Soubeir",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bacher",
+  "status": "nomatch"
+ },
+ {
+  "name": "R. Kluivert",
+  "status": "ambiguous",
+  "cands": [
+   "Ruben Kluivert () -> Ruben Kluivert",
+   "Justin Kluivert () -> Justin Kluivert"
+  ]
+ },
+ {
+  "name": "N. Kamara",
+  "title": "Noham Kamara",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gill",
+  "title": "Mikael Egill Ellertsson",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cossier",
+  "status": "nomatch"
+ },
+ {
+  "name": "Boulhendi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Seidu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Koutoune",
+  "status": "nomatch"
+ },
+ {
+  "name": "Risser",
+  "title": "Robin Risser",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Chávez",
+  "status": "nomatch"
+ },
+ {
+  "name": "Titraoui",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bulatović",
+  "status": "nomatch"
+ },
+ {
+  "name": "Piekutowski",
+  "status": "nomatch"
+ },
+ {
+  "name": "Antwi",
+  "title": "Genesis Antwi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "K. Coulibaly",
+  "title": "Karim Coulibaly (footballer, born 2007)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Del Blanco",
+  "status": "nomatch"
+ },
+ {
+  "name": "Oso",
+  "title": "Oso (footballer)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Yassine",
+  "title": "Gessime Yassine",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kellyman",
+  "status": "nomatch"
+ },
+ {
+  "name": "Koumbassa",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vossah",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vignolo",
+  "status": "nomatch"
+ },
+ {
+  "name": "Hidalgo",
+  "status": "ambiguous",
+  "cands": [
+   "Antonio Hidalgo () -> Antonio Hidalgo (footballer, born 1979)",
+   "María López Hidalgo () -> Marieta López"
+  ]
+ },
+ {
+  "name": "Oppong",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tapé",
+  "title": "Christ Tapé",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Russell-Rowe",
+  "title": "Jacen Russell-Rowe",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sigur",
+  "status": "nomatch"
+ },
+ {
+  "name": "Odogu",
+  "status": "nomatch"
+ },
+ {
+  "name": "Messali",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sadi",
+  "title": "Moussa Diaby",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Poillion",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lala",
+  "status": "ambiguous",
+  "cands": [
+   "Ángel Alarcón () -> Ángel Alarcón",
+   "Lucio del Álamo Urrutia () -> Lucio del Álamo",
+   "Manuela Lareo () -> Manuela Lareo",
+   "Nicola Lai () -> Nicola Lai",
+   "Stéphane Lalaoui () -> Stéphane Lalaoui"
+  ]
+ },
+ {
+  "name": "Le Guen",
+  "title": "Lionel Enguene",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Zogbé",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bourgault",
+  "status": "nomatch"
+ },
+ {
+  "name": "Diambou",
+  "status": "nomatch"
+ },
+ {
+  "name": "N'Guessan",
+  "title": "Evann Guessand",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Argney",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mpasi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Touba",
+  "status": "nomatch"
+ },
+ {
+  "name": "Seko",
+  "title": "Tatsuki Seko",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Sasso",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ouziad",
+  "status": "nomatch"
+ },
+ {
+  "name": "Pembélé",
+  "title": "Timothée Pembélé",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "R. Ndiaye",
+  "title": "Iliman Ndiaye",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mambimbi",
+  "status": "nomatch"
+ },
+ {
+  "name": "Mizuta",
+  "status": "nomatch"
+ },
+ {
+  "name": "Tincres",
+  "status": "nomatch"
+ },
+ {
+  "name": "Samatta",
+  "status": "nomatch"
+ },
+ {
+  "name": "S. Nakamura",
+  "title": "Keito Nakamura",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Koffi",
+  "title": "Yao Eloge Koffi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mezerette",
+  "status": "nomatch"
+ },
+ {
+  "name": "M. Diop",
+  "title": "Papakouli Diop",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Siwe",
+  "status": "nomatch"
+ },
+ {
+  "name": "Oppegård",
+  "status": "nomatch"
+ },
+ {
+  "name": "Senaya",
+  "status": "nomatch"
+ },
+ {
+  "name": "Maddy",
+  "status": "nomatch"
+ },
+ {
+  "name": "Zinga",
+  "status": "nomatch"
+ },
+ {
+  "name": "Arcus",
+  "title": "Marcus Rashford",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Louër",
+  "status": "nomatch"
+ },
+ {
+  "name": "Biumla",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lefort",
+  "status": "nomatch"
+ },
+ {
+  "name": "Raolisoa",
+  "status": "nomatch"
+ },
+ {
+  "name": "J. Kalulu",
+  "title": "Pierre Kalulu",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mouton",
+  "status": "nomatch"
+ },
+ {
+  "name": "Diatta",
+  "status": "nomatch"
+ },
+ {
+  "name": "Allevinah",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sbaï",
+  "title": "Amine Sbaï",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Djibirin",
+  "status": "nomatch"
+ },
+ {
+  "name": "Simbakoli",
+  "status": "nomatch"
+ },
+ {
+  "name": "Peter",
+  "title": "Péter Gulácsi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "B. Kamara",
+  "title": "Noham Kamara",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Kuzmić",
+  "status": "nomatch"
+ },
+ {
+  "name": "Adjei",
+  "title": "Christopher Antwi-Adjei",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Cadiou",
+  "status": "nomatch"
+ },
+ {
+  "name": "Semedo",
+  "title": "Lisandro Semedo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Bernardeau",
+  "status": "nomatch"
+ },
+ {
+  "name": "I. Jensen",
+  "status": "ambiguous",
+  "cands": [
+   "Lukas Jensen () -> Lukas Jensen",
+   "Mikkel Rygaard Jensen () -> Mikkel Rygaard",
+   "Leon Jensen () -> Leon Jensen"
+  ]
+ },
+ {
+  "name": "I. Baldé",
+  "title": "Keita Baldé",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "S. Faye",
+  "title": "Fred Fayers",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Katseris",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nkambadio",
+  "status": "nomatch"
+ },
+ {
+  "name": "Sangui",
+  "status": "nomatch"
+ },
+ {
+  "name": "Traoré",
+  "title": "Hamed Traorè",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Koré",
+  "title": "Cody David",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Matondo",
+  "title": "Rabbi Matondo",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Pagis",
+  "title": "Pablo Pagis",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Lemaître",
+  "status": "nomatch"
+ },
+ {
+  "name": "Reynolds",
+  "status": "ambiguous",
+  "cands": [
+   "Arthur Reynolds () -> Arthur Reynolds",
+   "Mark Reynolds () -> Mark Reynolds (footballer, born 1966)"
+  ]
+ },
+ {
+  "name": "Oliveira",
+  "title": "Vitinha (footballer, born March 2000)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Nagida",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nordin",
+  "title": "Nordine Assami",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Boucher",
+  "status": "nomatch"
+ },
+ {
+  "name": "Beach",
+  "status": "ambiguous",
+  "cands": [
+   "Cyril Beach () -> Cyril Beach",
+   "Doug Beach () -> Doug Beach"
+  ]
+ },
+ {
+  "name": "Maronnier",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ouzenadji",
+  "status": "nomatch"
+ },
+ {
+  "name": "Diaz",
+  "title": "Mariano Díaz",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Gozzi",
+  "title": "Paolo Gozzi",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Boura",
+  "status": "nomatch"
+ },
+ {
+  "name": "Diawara",
+  "title": "Mahamadou Diawara",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Mouhamed Diop",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ifnaoui",
+  "status": "nomatch"
+ },
+ {
+  "name": "Gomis",
+  "status": "ambiguous",
+  "cands": [
+   "Virgil Gomis () -> Virgil Gomis",
+   "Lys Gomis () -> Lys Gomis"
+  ]
+ },
+ {
+  "name": "Mille",
+  "status": "ambiguous",
+  "cands": [
+   "Jimmy Miller () -> Jimmy Miller (footballer, born 1889)",
+   "George Miller () -> George Miller (footballer, born 1998)",
+   "Walter McMillen () -> Walter McMillen",
+   "Keith Millen () -> Keith Millen",
+   "Bill Miller () -> Bill Miller (footballer, born 1890)"
+  ]
+ },
+ {
+  "name": "Picard",
+  "status": "nomatch"
+ },
+ {
+  "name": "Nkada",
+  "status": "nomatch"
+ },
+ {
+  "name": "Ripart",
+  "title": "Renaud Ripart",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Phliponeau",
+  "status": "nomatch"
+ },
+ {
+  "name": "Karim",
+  "title": "Karim Coulibaly (footballer, born 2007)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Donkor",
+  "status": "ambiguous",
+  "cands": [
+   "Anton Donkor () -> Anton Donkor",
+   "Jacky Donkor () -> Jacky Donkor"
+  ]
+ },
+ {
+  "name": "Hatfout",
+  "status": "nomatch"
+ },
+ {
+  "name": "Delbecque",
+  "status": "nomatch"
+ },
+ {
+  "name": "Kocik",
+  "status": "nomatch"
+ },
+ {
+  "name": "Voyer",
+  "status": "nomatch"
+ },
+ {
+  "name": "Boissé",
+  "status": "nomatch"
+ },
+ {
+  "name": "Torrente",
+  "status": "nomatch"
+ },
+ {
+  "name": "Yohou",
+  "status": "nomatch"
+ },
+ {
+  "name": "Almeida",
+  "title": "Felipe (footballer, born 1989)",
+  "status": "ok",
+  "src": "wd-union"
+ },
+ {
+  "name": "Eyoum",
+  "status": "nomatch"
+ },
+ {
+  "name": "Lauray",
+  "status": "nomatch"
+ },
+ {
+  "name": "Quarshie",
+  "status": "nomatch"
+ },
+ {
+  "name": "Vercruysse",
+  "status": "nomatch"
+ },
+ {
+  "name": "Bourabaa",
+  "status": "nomatch"
+ },
+ {
+  "name": "Rabillard",
+  "status": "nomatch"
+ },
+ {
+  "name": "Harhouz",
+  "status": "nomatch"
+ },
+ {
+  "name": "D. Gueye",
+  "title": "Idrissa Gueye",
+  "status": "ok",
+  "src": "wd-union"
+ }
+]

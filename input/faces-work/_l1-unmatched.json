@@ -1,0 +1,312 @@
+[
+ {
+  "name": "Van Neck",
+  "cid": "om",
+  "curTitle": null
+ },
+ {
+  "name": "Vermot",
+  "cid": "om",
+  "curTitle": null
+ },
+ {
+  "name": "Nazinho",
+  "cid": "asm",
+  "curTitle": null
+ },
+ {
+  "name": "Idumbo",
+  "cid": "asm",
+  "curTitle": null
+ },
+ {
+  "name": "Soubeir",
+  "cid": "asm",
+  "curTitle": null
+ },
+ {
+  "name": "Cossier",
+  "cid": "losc",
+  "curTitle": null
+ },
+ {
+  "name": "Seidu",
+  "cid": "nic",
+  "curTitle": null
+ },
+ {
+  "name": "Koutoune",
+  "cid": "nic",
+  "curTitle": null
+ },
+ {
+  "name": "Titraoui",
+  "cid": "rcl",
+  "curTitle": null
+ },
+ {
+  "name": "Bulatović",
+  "cid": "rcl",
+  "curTitle": null
+ },
+ {
+  "name": "Piekutowski",
+  "cid": "ras",
+  "curTitle": null
+ },
+ {
+  "name": "Del Blanco",
+  "cid": "ras",
+  "curTitle": null
+ },
+ {
+  "name": "Kellyman",
+  "cid": "ras",
+  "curTitle": null
+ },
+ {
+  "name": "Koumbassa",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Vossah",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Vignolo",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Oppong",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Odogu",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Messali",
+  "cid": "tfc",
+  "curTitle": null
+ },
+ {
+  "name": "Poillion",
+  "cid": "sb29",
+  "curTitle": null
+ },
+ {
+  "name": "Zogbé",
+  "cid": "sb29",
+  "curTitle": null
+ },
+ {
+  "name": "Bourgault",
+  "cid": "sb29",
+  "curTitle": null
+ },
+ {
+  "name": "Diambou",
+  "cid": "sb29",
+  "curTitle": null
+ },
+ {
+  "name": "Argney",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Mpasi",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Ouziad",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Mambimbi",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Mizuta",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Tincres",
+  "cid": "hac",
+  "curTitle": null
+ },
+ {
+  "name": "Mezerette",
+  "cid": "aja",
+  "curTitle": null
+ },
+ {
+  "name": "M. Diop",
+  "cid": "aja",
+  "curTitle": "Mamadou Diop (Mauritanian footballer)"
+ },
+ {
+  "name": "Oppegård",
+  "cid": "aja",
+  "curTitle": null
+ },
+ {
+  "name": "Louër",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Biumla",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Raolisoa",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Mouton",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Allevinah",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Djibirin",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Simbakoli",
+  "cid": "sco",
+  "curTitle": null
+ },
+ {
+  "name": "Kuzmić",
+  "cid": "fcl",
+  "curTitle": null
+ },
+ {
+  "name": "Cadiou",
+  "cid": "fcl",
+  "curTitle": null
+ },
+ {
+  "name": "Bernardeau",
+  "cid": "fcl",
+  "curTitle": null
+ },
+ {
+  "name": "Katseris",
+  "cid": "fcl",
+  "curTitle": null
+ },
+ {
+  "name": "Nkambadio",
+  "cid": "pfc",
+  "curTitle": null
+ },
+ {
+  "name": "Mbemba",
+  "cid": "pfc",
+  "curTitle": "Emmanuel Mbemba"
+ },
+ {
+  "name": "Nagida",
+  "cid": "srfc",
+  "curTitle": null
+ },
+ {
+  "name": "Maronnier",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Ouzenadji",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Boura",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Mouhamed Diop",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Ifnaoui",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Picard",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Nkada",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Phliponeau",
+  "cid": "tro",
+  "curTitle": null
+ },
+ {
+  "name": "Hatfout",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Delbecque",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Kocik",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Voyer",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Boissé",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Lauray",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Bourabaa",
+  "cid": "lem",
+  "curTitle": null
+ },
+ {
+  "name": "Harhouz",
+  "cid": "lem",
+  "curTitle": null
+ }
+]

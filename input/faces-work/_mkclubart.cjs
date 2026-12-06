@@ -1,0 +1,37 @@
+const fs = require('fs');
+const CLUB_ART = {
+  ars:"Arsenal F.C.", mci:"Manchester City F.C.", liv:"Liverpool F.C.", che:"Chelsea F.C.", mun:"Manchester United F.C.",
+  tot:"Tottenham Hotspur F.C.", new:"Newcastle United F.C.", avl:"Aston Villa F.C.", bha:"Brighton & Hove Albion F.C.",
+  cov:"Coventry City F.C.", cry:"Crystal Palace F.C.", eve:"Everton F.C.", ful:"Fulham F.C.", bre:"Brentford F.C.",
+  nfo:"Nottingham Forest F.C.", bou:"AFC Bournemouth", ips:"Ipswich Town F.C.", lee:"Leeds United F.C.",
+  sun:"Sunderland A.F.C.", hul:"Hull City A.F.C.",
+  lee2:"Leeds United F.C.", burc:"Burnley F.C.", shu:"Sheffield United F.C.", wat:"Watford F.C.", nor:"Norwich City F.C.",
+  mids:"Middlesbrough F.C.", stc:"Stoke City F.C.", cov2:"Coventry City F.C.", der:"Derby County F.C.",
+  wba:"West Bromwich Albion F.C.", sou2:"Southampton F.C.", bir:"Birmingham City F.C.", swa:"Swansea City A.F.C.",
+  car:"Cardiff City F.C.", pre:"Preston North End F.C.", qpr:"Queens Park Rangers F.C.", mil:"Millwall F.C.",
+  brc:"Bristol City F.C.", shw:"Sheffield Wednesday F.C.", bol2:"Bolton Wanderers F.C.", cha:"Charlton Athletic F.C.",
+  pom:"Portsmouth F.C.", rea:"Reading F.C.", wre:"Wrexham A.F.C.",
+  bar2:"Barnsley F.C.", blp:"Blackpool F.C.", wig:"Wigan Athletic F.C.", rot:"Rotherham United F.C.",
+  don:"Doncaster Rovers F.C.", pet:"Peterborough United F.C.", ley:"Leyton Orient F.C.", lin:"Lincoln City F.C.",
+  stv:"Stevenage F.C.", bur:"Burton Albion F.C.", exe:"Exeter City F.C.", craw:"Crawley Town F.C.",
+  sto:"Stockport County F.C.", man:"Mansfield Town F.C.", nor2:"Northampton Town F.C.", brs:"Bristol Rovers F.C.",
+  shrew:"Shrewsbury Town F.C.", cam:"Cambridge United F.C.", wyc:"Wycombe Wanderers F.C.", har:"Hartlepool United F.C.",
+  rma:"Real Madrid CF", bar:"FC Barcelona", atm:"Atlético Madrid", ath:"Athletic Bilbao", vil:"Villarreal CF",
+  bet:"Real Betis", rso:"Real Sociedad", val:"Valencia CF", sev:"Sevilla FC", cel:"RC Celta de Vigo",
+  ray:"Rayo Vallecano", osa:"CA Osasuna", rac:"Racing de Santander", dep:"Deportivo de La Coruña", mal:"Málaga CF",
+  get:"Getafe CF", esp:"RCD Espanyol", ala:"Deportivo Alavés", lev:"Levante UD", elc:"Elche CF",
+  int:"Inter Milan", mi:"AC Milan", juv:"Juventus FC", nap:"SSC Napoli", ata:"Atalanta BC", rom:"AS Roma",
+  laz:"SS Lazio", fio:"ACF Fiorentina", bol:"Bologna FC 1909", tor:"Torino FC", udi:"Udinese Calcio",
+  gen:"Genoa CFC", cag:"Cagliari Calcio", com:"Como 1907", par:"Parma Calcio 1913", lec:"US Lecce",
+  sas:"US Sassuolo Calcio", ven:"Venezia FC", fro:"Frosinone Calcio", mza:"AC Monza",
+  bay:"FC Bayern Munich", lev2:"Bayer 04 Leverkusen", bvb:"Borussia Dortmund", rbl:"RB Leipzig",
+  sge:"Eintracht Frankfurt", vfb:"VfB Stuttgart", scf:"SC Freiburg", m05:"1. FSV Mainz 05", svw:"SV Werder Bremen",
+  tsg:"TSG 1899 Hoffenheim", fcu:"1. FC Union Berlin", fca:"FC Augsburg", bmg:"Borussia Mönchengladbach",
+  hsv:"Hamburger SV", koe:"1. FC Köln", elv:"SV Elversberg", s04:"FC Schalke 04", scp:"SC Paderborn 07",
+  psg:"Paris Saint-Germain FC", om:"Olympique de Marseille", asm:"AS Monaco FC", lyo:"Olympique Lyonnais",
+  losc:"Lille OSC", nic:"OGC Nice", rcl:"RC Lens", ras:"RC Strasbourg Alsace", tfc:"Toulouse FC",
+  sb29:"Stade Brestois 29", hac:"Le Havre AC", aja:"AJ Auxerre", sco:"Angers SCO", fcl:"FC Lorient",
+  pfc:"Paris FC", srfc:"Stade Rennais FC", tro:"ES Troyes AC", lem:"Le Mans FC"
+};
+fs.writeFileSync(__dirname + '/_clubart.json', JSON.stringify(CLUB_ART, null, 1));
+console.log('ecrit: ' + Object.keys(CLUB_ART).length + ' clubs');

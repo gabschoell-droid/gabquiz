@@ -1,0 +1,23 @@
+[
+ {
+  "name": "Hjelde",
+  "cid": "sun",
+  "label": "Leo Hjelde",
+  "qid": "Q105046386",
+  "src": "title"
+ },
+ {
+  "name": "Lino Souza",
+  "cid": "avl",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Hemir",
+  "cid": "sun",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

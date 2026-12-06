@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== ALBUM PANINI — thème premium "Édition Or" (verre, dégradés, lueurs) ===== */
+html,
+body {
+  background: #070b14;
+  color: #fff;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* halos d'ambiance derrière toute la page */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(700px 500px at 8% -5%, rgba(232,160,32,.16), transparent 60%),
+    radial-gradient(800px 600px at 100% 15%, rgba(59,130,246,.14), transparent 60%),
+    radial-gradient(900px 700px at 50% 110%, rgba(16,185,129,.10), transparent 60%);
+}
+
+/* panneau en verre fumé */
+.glass {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* bandeau brillant traversant une carte (reflet glossy) */
+.fut-sheen {
+  position: absolute;
+  top: -60%;
+  bottom: -60%;
+  width: 22%;
+  left: -30%;
+  transform: rotate(22deg);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent);
+  pointer-events: none;
+}
+
+/* brillant animé sur les cartes légendaires (rareté icône) */
+@keyframes panini-shine {
+  0%   { transform: translateX(-140%) rotate(14deg); }
+  60%  { transform: translateX(280%) rotate(14deg); }
+  100% { transform: translateX(280%) rotate(14deg); }
+}
+.panini-shine {
+  position: absolute;
+  top: -60%;
+  bottom: -60%;
+  left: 0;
+  width: 38%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.34), transparent);
+  animation: panini-shine 2.8s ease-in-out infinite;
+  pointer-events: none;
+}

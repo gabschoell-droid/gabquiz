@@ -1,0 +1,744 @@
+[
+ {
+  "name": "Barrios",
+  "cid": "atm",
+  "label": "Pablo Barrios",
+  "qid": "Q114924158",
+  "src": "club"
+ },
+ {
+  "name": "Areso",
+  "cid": "ath",
+  "label": "Jesús Areso",
+  "qid": "Q64006699",
+  "src": "club"
+ },
+ {
+  "name": "Louisjean",
+  "cid": "ath",
+  "label": "Johaneko Louis-Jean",
+  "qid": "Q110395360",
+  "src": "club"
+ },
+ {
+  "name": "Guruzeta",
+  "cid": "ath",
+  "label": "Gorka Guruzeta",
+  "qid": "Q22004701",
+  "src": "club"
+ },
+ {
+  "name": "Sergi Cardona",
+  "cid": "vil",
+  "label": "Sergi Cardona",
+  "qid": "Q64747242",
+  "src": "club"
+ },
+ {
+  "name": "Fran García",
+  "cid": "bet",
+  "label": "Fran García",
+  "qid": "Q98872225",
+  "src": "club"
+ },
+ {
+  "name": "Óskarsson",
+  "cid": "rso",
+  "label": "Orri Óskarsson",
+  "qid": "Q111488644",
+  "src": "club"
+ },
+ {
+  "name": "Gorrotxategi",
+  "cid": "rso",
+  "label": "Jon Gorrotxategi",
+  "qid": "Q119591333",
+  "src": "club"
+ },
+ {
+  "name": "Kochorashvili",
+  "cid": "sev",
+  "label": "Giorgi Kochorashvili",
+  "qid": "Q97303836",
+  "src": "club"
+ },
+ {
+  "name": "Sadick",
+  "cid": "ray",
+  "label": "Mujaid Sadick Aliu",
+  "qid": "Q53855488",
+  "src": "club"
+ },
+ {
+  "name": "Camello",
+  "cid": "ray",
+  "label": "Sergio Camello",
+  "qid": "Q63928290",
+  "src": "club"
+ },
+ {
+  "name": "Sergio Herrera",
+  "cid": "osa",
+  "label": "Sergio Herrera Pirón",
+  "qid": "Q24279005",
+  "src": "club"
+ },
+ {
+  "name": "Catena",
+  "cid": "osa",
+  "label": "Alejandro Catena Marugán",
+  "qid": "Q55640535",
+  "src": "club"
+ },
+ {
+  "name": "Lucas Torró",
+  "cid": "osa",
+  "label": "Lucas Torró",
+  "qid": "Q15494540",
+  "src": "club"
+ },
+ {
+  "name": "I. Muñoz",
+  "cid": "osa",
+  "label": "Iker Muñoz",
+  "qid": "Q116603156",
+  "src": "club"
+ },
+ {
+  "name": "Salinas",
+  "cid": "rac",
+  "label": "Jorge Salinas",
+  "qid": "Q131538274",
+  "src": "club"
+ },
+ {
+  "name": "Leo Román",
+  "cid": "dep",
+  "label": "Leo Román",
+  "qid": "Q110234646",
+  "src": "club"
+ },
+ {
+  "name": "Noubi",
+  "cid": "dep",
+  "label": "Lucas Noubi",
+  "qid": "Q111253813",
+  "src": "club"
+ },
+ {
+  "name": "Riki Rodríguez",
+  "cid": "dep",
+  "label": "Ricardo Rodríguez Gil Carcedo",
+  "qid": "Q66606360",
+  "src": "club"
+ },
+ {
+  "name": "Bauzà",
+  "cid": "esp",
+  "label": "Rafel Bauzà",
+  "qid": "Q125930120",
+  "src": "club"
+ },
+ {
+  "name": "Pol Lozano",
+  "cid": "esp",
+  "label": "Pol Lozano",
+  "qid": "Q52192222",
+  "src": "club"
+ },
+ {
+  "name": "Puado",
+  "cid": "esp",
+  "label": "Javi Puado",
+  "qid": "Q56198582",
+  "src": "club"
+ },
+ {
+  "name": "Pere Milla",
+  "cid": "esp",
+  "label": "Pere Milla Peña",
+  "qid": "Q19664487",
+  "src": "club"
+ },
+ {
+  "name": "R. Fernández",
+  "cid": "esp",
+  "label": "Marcos Fernández",
+  "qid": "Q135089855",
+  "src": "club"
+ },
+ {
+  "name": "Valentini",
+  "cid": "ala",
+  "label": "Nicolás Valentini",
+  "qid": "Q106768944",
+  "src": "club"
+ },
+ {
+  "name": "Ibánez",
+  "cid": "ala",
+  "label": "Pablo Ibáñez Lumbreras",
+  "qid": "Q112237324",
+  "src": "club"
+ },
+ {
+  "name": "Olasagasti",
+  "cid": "lev",
+  "label": "Jon Ander Olasagasti",
+  "qid": "Q107035459",
+  "src": "club"
+ },
+ {
+  "name": "Revivo",
+  "cid": "elc",
+  "label": "Roy Revivo",
+  "qid": "Q116213056",
+  "src": "club"
+ },
+ {
+  "name": "Obed Vargas",
+  "cid": "atm",
+  "label": "Obed Vargas",
+  "qid": "Q106778770",
+  "src": "title"
+ },
+ {
+  "name": "Pau Navarro",
+  "cid": "vil",
+  "label": "Pau Navarro (footballer)",
+  "qid": "Q123644021",
+  "src": "title"
+ },
+ {
+  "name": "Mouriño",
+  "cid": "vil",
+  "label": "Santiago Mouriño",
+  "qid": "Q116863669",
+  "src": "title"
+ },
+ {
+  "name": "K. Diatta",
+  "cid": "vil",
+  "label": "Alassane Diatta",
+  "qid": "Q137925729",
+  "src": "title"
+ },
+ {
+  "name": "Conde",
+  "cid": "bet",
+  "label": "Miguel Conde (footballer)",
+  "qid": "Q139149224",
+  "src": "title"
+ },
+ {
+  "name": "Manu González",
+  "cid": "bet",
+  "label": "José González (footballer, born 1966)",
+  "qid": "Q3390441",
+  "src": "title"
+ },
+ {
+  "name": "Marc Roca",
+  "cid": "bet",
+  "label": "Marc Roca",
+  "qid": "Q26708753",
+  "src": "title"
+ },
+ {
+  "name": "Pepelu",
+  "cid": "val",
+  "label": "Pepelu",
+  "qid": "Q22007369",
+  "src": "title"
+ },
+ {
+  "name": "Tárrega",
+  "cid": "val",
+  "label": "César Tárrega",
+  "qid": "Q110268348",
+  "src": "title"
+ },
+ {
+  "name": "De Haas",
+  "cid": "val",
+  "label": "Justin de Haas",
+  "qid": "Q57457070",
+  "src": "title"
+ },
+ {
+  "name": "Javi Guerra",
+  "cid": "val",
+  "label": "Javi Guerra (footballer, born 2003)",
+  "qid": "Q110603901",
+  "src": "title"
+ },
+ {
+  "name": "Rioja",
+  "cid": "val",
+  "label": "Luis Rioja",
+  "qid": "Q56223387",
+  "src": "title"
+ },
+ {
+  "name": "Hugo Duro",
+  "cid": "val",
+  "label": "Hugo Duro",
+  "qid": "Q42332208",
+  "src": "title"
+ },
+ {
+  "name": "Kike Salas",
+  "cid": "sev",
+  "label": "Kike Salas",
+  "qid": "Q113894431",
+  "src": "title"
+ },
+ {
+  "name": "J. Díaz",
+  "cid": "sev",
+  "label": "Juan Díaz (footballer, born 2006)",
+  "qid": "Q136825396",
+  "src": "title"
+ },
+ {
+  "name": "Manu Bueno",
+  "cid": "sev",
+  "label": "Manu Bueno",
+  "qid": "Q118744483",
+  "src": "title"
+ },
+ {
+  "name": "Peque Fernández",
+  "cid": "sev",
+  "label": "Peque Fernández",
+  "qid": "Q110275927",
+  "src": "title"
+ },
+ {
+  "name": "Sierra",
+  "cid": "sev",
+  "label": "Miguel Sierra (footballer)",
+  "qid": "Q137393350",
+  "src": "title"
+ },
+ {
+  "name": "Isaac Romero",
+  "cid": "sev",
+  "label": "Isaac Romero",
+  "qid": "Q124256126",
+  "src": "title"
+ },
+ {
+  "name": "Javi Galán",
+  "cid": "cel",
+  "label": "Javi Galán",
+  "qid": "Q27662868",
+  "src": "title"
+ },
+ {
+  "name": "Burcio",
+  "cid": "cel",
+  "label": "Hugo Burcio",
+  "qid": "Q135889574",
+  "src": "title"
+ },
+ {
+  "name": "El-Abdellaoui",
+  "cid": "cel",
+  "label": "Jones El-Abdellaoui",
+  "qid": "Q113574233",
+  "src": "title"
+ },
+ {
+  "name": "Hugo Álvarez",
+  "cid": "cel",
+  "label": "Hugo Álvarez (footballer, born 2003)",
+  "qid": "Q109250855",
+  "src": "title"
+ },
+ {
+  "name": "Pelayo",
+  "cid": "ray",
+  "label": "Pelayo Fernández",
+  "qid": "Q116481497",
+  "src": "title"
+ },
+ {
+  "name": "Isi",
+  "cid": "ray",
+  "label": "Isi (footballer, born October 1995)",
+  "qid": "Q16236792",
+  "src": "title"
+ },
+ {
+  "name": "De Frutos",
+  "cid": "ray",
+  "label": "Jorge de Frutos",
+  "qid": "Q65159565",
+  "src": "title"
+ },
+ {
+  "name": "Nteka",
+  "cid": "ray",
+  "label": "Randy Nteka",
+  "qid": "Q65160117",
+  "src": "title"
+ },
+ {
+  "name": "Boyomo",
+  "cid": "osa",
+  "label": "Flavien Enzo Boyomo",
+  "qid": "Q99659218",
+  "src": "title"
+ },
+ {
+  "name": "R. Yeboah",
+  "cid": "osa",
+  "label": "Rockson Yeboah",
+  "qid": "Q130617648",
+  "src": "title"
+ },
+ {
+  "name": "Dubasin",
+  "cid": "osa",
+  "label": "Jonathan Dubasin",
+  "qid": "Q113154245",
+  "src": "title"
+ },
+ {
+  "name": "Eriksson",
+  "cid": "rac",
+  "label": "Simon Eriksson",
+  "qid": "Q134385752",
+  "src": "title"
+ },
+ {
+  "name": "Pedro Felipe",
+  "cid": "rac",
+  "label": "Pedro Felipe (footballer, born 2004)",
+  "qid": "Q134697354",
+  "src": "title"
+ },
+ {
+  "name": "M. Gueye",
+  "cid": "rac",
+  "label": "Maguette Gueye",
+  "qid": "Q123312727",
+  "src": "title"
+ },
+ {
+  "name": "Iker Luque",
+  "cid": "rac",
+  "label": "Iker Luque",
+  "qid": "Q139666472",
+  "src": "title"
+ },
+ {
+  "name": "Arana",
+  "cid": "rac",
+  "label": "Juan Carlos Arana",
+  "qid": "Q111756912",
+  "src": "title"
+ },
+ {
+  "name": "Parreño",
+  "cid": "dep",
+  "label": "Germán Parreño",
+  "qid": "Q15522866",
+  "src": "title"
+ },
+ {
+  "name": "Altimira",
+  "cid": "dep",
+  "label": "Adrià Altimira",
+  "qid": "Q112265111",
+  "src": "title"
+ },
+ {
+  "name": "Amatucci",
+  "cid": "dep",
+  "label": "Lorenzo Amatucci",
+  "qid": "Q120647639",
+  "src": "title"
+ },
+ {
+  "name": "M. Diarra",
+  "cid": "mal",
+  "label": "Moussa Diarra (footballer, born 2002)",
+  "qid": "Q112687080",
+  "src": "title"
+ },
+ {
+  "name": "D. Murillo",
+  "cid": "mal",
+  "label": "Diego Murillo",
+  "qid": "Q114297826",
+  "src": "title"
+ },
+ {
+  "name": "Berrocal",
+  "cid": "mal",
+  "label": "Juan Berrocal",
+  "qid": "Q39189395",
+  "src": "title"
+ },
+ {
+  "name": "J. Salinas",
+  "cid": "mal",
+  "label": "José Salinas (footballer)",
+  "qid": "Q104889354",
+  "src": "title"
+ },
+ {
+  "name": "Rafita",
+  "cid": "mal",
+  "label": "Rafita (footballer, born 2004)",
+  "qid": "Q136557514",
+  "src": "title"
+ },
+ {
+  "name": "P. Martínez",
+  "cid": "mal",
+  "label": "Pablo Martínez (Spanish footballer)",
+  "qid": "Q49562140",
+  "src": "title"
+ },
+ {
+  "name": "R. Enríquez",
+  "cid": "mal",
+  "label": "Ramón Enríquez",
+  "qid": "Q66528969",
+  "src": "title"
+ },
+ {
+  "name": "Lorenzo",
+  "cid": "mal",
+  "label": "Dani Lorenzo",
+  "qid": "Q109943647",
+  "src": "title"
+ },
+ {
+  "name": "Larrubia",
+  "cid": "mal",
+  "label": "David Larrubia",
+  "qid": "Q99304097",
+  "src": "title"
+ },
+ {
+  "name": "J. Cruz",
+  "cid": "mal",
+  "label": "Juan Cruz (footballer, born 2000)",
+  "qid": "Q53855510",
+  "src": "title"
+ },
+ {
+  "name": "Chupe",
+  "cid": "mal",
+  "label": "Chupete",
+  "qid": "Q131227469",
+  "src": "title"
+ },
+ {
+  "name": "Letácek",
+  "cid": "get",
+  "label": "Jiří Letáček",
+  "qid": "Q123335821",
+  "src": "title"
+ },
+ {
+  "name": "Terrats",
+  "cid": "get",
+  "label": "Ramon Terrats",
+  "qid": "Q101156112",
+  "src": "title"
+ },
+ {
+  "name": "Macalou",
+  "cid": "get",
+  "label": "Issouf Macalou",
+  "qid": "Q105134121",
+  "src": "title"
+ },
+ {
+  "name": "Martín",
+  "cid": "get",
+  "label": "Jordi Martín (footballer, born 2001)",
+  "qid": "Q123989992",
+  "src": "title"
+ },
+ {
+  "name": "Satriano",
+  "cid": "get",
+  "label": "Martín Satriano",
+  "qid": "Q108198513",
+  "src": "title"
+ },
+ {
+  "name": "Azon",
+  "cid": "get",
+  "label": "Iván Azón",
+  "qid": "Q101420267",
+  "src": "title"
+ },
+ {
+  "name": "Cabral",
+  "cid": "esp",
+  "label": "Bertino Cabral",
+  "qid": "Q121792283",
+  "src": "title"
+ },
+ {
+  "name": "Ballestero",
+  "cid": "ala",
+  "label": "Carlos Ballestero",
+  "qid": "Q138808984",
+  "src": "title"
+ },
+ {
+  "name": "Garcés",
+  "cid": "ala",
+  "label": "Facundo Garcés",
+  "qid": "Q103838851",
+  "src": "title"
+ },
+ {
+  "name": "Tenaglia",
+  "cid": "ala",
+  "label": "Nahuel Tenaglia",
+  "qid": "Q37777275",
+  "src": "title"
+ },
+ {
+  "name": "Y. Enríquez",
+  "cid": "ala",
+  "label": "Carlos Enríquez",
+  "qid": "Q108126614",
+  "src": "title"
+ },
+ {
+  "name": "S. Diallo",
+  "cid": "ala",
+  "label": "Selu Diallo",
+  "qid": "Q124302982",
+  "src": "title"
+ },
+ {
+  "name": "Mendes",
+  "cid": "ala",
+  "label": "Tomás Mendes",
+  "qid": "Q110256215",
+  "src": "title"
+ },
+ {
+  "name": "Campos",
+  "cid": "lev",
+  "label": "Pablo Campos (Spanish footballer)",
+  "qid": "Q121301385",
+  "src": "title"
+ },
+ {
+  "name": "Primo",
+  "cid": "lev",
+  "label": "Alejandro Primo",
+  "qid": "Q112074138",
+  "src": "title"
+ },
+ {
+  "name": "Dela",
+  "cid": "lev",
+  "label": "Maria dela Cruz",
+  "qid": "Q14823265",
+  "src": "title"
+ },
+ {
+  "name": "Cabello",
+  "cid": "lev",
+  "label": "Jorge Cabello",
+  "qid": "Q125564706",
+  "src": "title"
+ },
+ {
+  "name": "Requena",
+  "cid": "lev",
+  "label": "Dani Requena",
+  "qid": "Q118903035",
+  "src": "title"
+ },
+ {
+  "name": "Rey",
+  "cid": "lev",
+  "label": "Oriol Rey",
+  "qid": "Q105083031",
+  "src": "title"
+ },
+ {
+  "name": "Fernández",
+  "cid": "lev",
+  "label": "Víctor Fernández (footballer, born 2007)",
+  "qid": "Q129281312",
+  "src": "title"
+ },
+ {
+  "name": "Brugué",
+  "cid": "lev",
+  "label": "Roger Brugué",
+  "qid": "Q42379487",
+  "src": "title"
+ },
+ {
+  "name": "Musuayi",
+  "cid": "lev",
+  "label": "Yanis Musuayi",
+  "qid": "Q131301989",
+  "src": "title"
+ },
+ {
+  "name": "Bigas",
+  "cid": "elc",
+  "label": "Pedro Bigas",
+  "qid": "Q3077818",
+  "src": "title"
+ },
+ {
+  "name": "Aguado",
+  "cid": "elc",
+  "label": "Marc Aguado",
+  "qid": "Q112264609",
+  "src": "title"
+ },
+ {
+  "name": "Santiago",
+  "cid": "elc",
+  "label": "Yago Santiago",
+  "qid": "Q124042029",
+  "src": "title"
+ },
+ {
+  "name": "Jesús Vázquez",
+  "cid": "val",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Alfon González",
+  "cid": "sev",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mardones",
+  "cid": "dep",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Świderski",
+  "cid": "ala",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

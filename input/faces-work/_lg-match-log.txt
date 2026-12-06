@@ -1,0 +1,8 @@
+FIX TITRE: Le Normand @atm | ancien: Théo Le Normand => Robin Le Normand (Robin Le Normand)
+FIX TITRE: Barrios @atm | ancien: Jesús Barrios (footballer, born 2006) => Pablo Barrios (footballer) (Pablo Barrios)
+FIX TITRE: Vivian @ath | ancien: Daniel Vivian (footballer) => Daniel Vivian (Daniel Vivian)
+FIX TITRE: Fran García @bet | ancien: Fran García (footballer, born 1992) => Fran García (footballer, born 1999) (Fran García)
+FIX TITRE: Lo Celso @bet | ancien: Francesco Lo Celso => Giovani Lo Celso (Giovani Lo Celso)
+FUZZY: Andrés Martín @rac => Aarón Martín Q27107030
+FIX TITRE: C. López @mal | ancien: Carlos López (footballer, born 2004) => Juan Carlos (footballer, born 1990) (Juan Carlos Pérez López)
+FIX TITRE: R. Fernández @esp | ancien: Roberto Fernández (footballer, born 2002) => Marcos Fernández (footballer, born May 2003) (Marcos Fernández)

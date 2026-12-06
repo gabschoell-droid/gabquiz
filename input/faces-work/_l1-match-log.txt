@@ -1,0 +1,3 @@
+FIX TITRE: L. Hernández @psg | ancien: Paola Hernández (footballer) => Lucas Hernandez (Lucas Hernandez)
+FIX TITRE: Nuno Mendes @psg | ancien: Nuno Mendes => Nuno Mendes (footballer, born 2002) (Nuno Mendes)
+FIX TITRE: Karim @tro | ancien: Karim Coulibaly (footballer, born 2007) => Karim Azamoum (Karim Azamoum)

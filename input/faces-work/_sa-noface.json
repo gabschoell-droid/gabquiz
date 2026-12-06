@@ -1,0 +1,191 @@
+[
+ {
+  "name": "Meichtry",
+  "cid": "gen",
+  "label": "Ethan Meichtry",
+  "qid": "Q138328477",
+  "src": "club"
+ },
+ {
+  "name": "Bobček",
+  "cid": "fro",
+  "label": "Tomáš Bobček",
+  "qid": "Q64929968",
+  "src": "club"
+ },
+ {
+  "name": "Favasuli",
+  "cid": "nap",
+  "label": "Costantino Favasuli",
+  "qid": "Q130295509",
+  "src": "title"
+ },
+ {
+  "name": "Provstgaard",
+  "cid": "laz",
+  "label": "Oliver Provstgaard",
+  "qid": "Q113787260",
+  "src": "title"
+ },
+ {
+  "name": "Enem",
+  "cid": "bol",
+  "label": "Jay Enem",
+  "qid": "Q113367951",
+  "src": "title"
+ },
+ {
+  "name": "Zé Pedro",
+  "cid": "cag",
+  "label": "Zé Pedro (footballer, born June 1997)",
+  "qid": "Q123515762",
+  "src": "title"
+ },
+ {
+  "name": "Aurelio",
+  "cid": "cag",
+  "label": "Giuseppe Aurelio",
+  "qid": "Q110832821",
+  "src": "title"
+ },
+ {
+  "name": "Sulev",
+  "cid": "cag",
+  "label": "Ivan Sulev",
+  "qid": "Q110590125",
+  "src": "title"
+ },
+ {
+  "name": "Jesús Rodríguez",
+  "cid": "com",
+  "label": "Jesús Rodríguez (footballer, born 2005)",
+  "qid": "Q128809546",
+  "src": "title"
+ },
+ {
+  "name": "Ghidotti",
+  "cid": "par",
+  "label": "Simone Ghidotti",
+  "qid": "Q59914389",
+  "src": "title"
+ },
+ {
+  "name": "Daffara",
+  "cid": "par",
+  "label": "Manuel Daffara",
+  "qid": "Q6752527",
+  "src": "title"
+ },
+ {
+  "name": "Delprato",
+  "cid": "par",
+  "label": "Enrico Delprato",
+  "qid": "Q64433039",
+  "src": "title"
+ },
+ {
+  "name": "Diallo",
+  "cid": "par",
+  "label": "Ousmane Diallo (footballer)",
+  "qid": "Q130260178",
+  "src": "title"
+ },
+ {
+  "name": "Frigan",
+  "cid": "par",
+  "label": "Juraj Frigan",
+  "qid": "Q134570176",
+  "src": "title"
+ },
+ {
+  "name": "Ubani",
+  "cid": "lec",
+  "label": "Eziuche Ubani",
+  "qid": "Q5423303",
+  "src": "title"
+ },
+ {
+  "name": "Ngom",
+  "cid": "lec",
+  "label": "Oumar Ngom",
+  "qid": "Q111128401",
+  "src": "title"
+ },
+ {
+  "name": "Obrador",
+  "cid": "sas",
+  "label": "Rafael Obrador",
+  "qid": "Q97570439",
+  "src": "title"
+ },
+ {
+  "name": "Skjellerup",
+  "cid": "sas",
+  "label": "Laurs Skjellerup",
+  "qid": "Q109659684",
+  "src": "title"
+ },
+ {
+  "name": "Pisseri",
+  "cid": "fro",
+  "label": "Matteo Pisseri",
+  "qid": "Q6789691",
+  "src": "title"
+ },
+ {
+  "name": "Lolić",
+  "cid": "fro",
+  "label": "Eldin Lolić",
+  "qid": "Q140705183",
+  "src": "title"
+ },
+ {
+  "name": "Hasa",
+  "cid": "fro",
+  "label": "Luis Hasa",
+  "qid": "Q120491938",
+  "src": "title"
+ },
+ {
+  "name": "Kvernadze",
+  "cid": "fro",
+  "label": "Giorgi Kvernadze",
+  "qid": "Q121778208",
+  "src": "title"
+ },
+ {
+  "name": "Strajnar",
+  "cid": "mza",
+  "label": "Aljaž Strajnar",
+  "qid": "Q140855702",
+  "src": "title"
+ },
+ {
+  "name": "Bakoune",
+  "cid": "mza",
+  "label": "Adam Bakoune",
+  "qid": "Q130545732",
+  "src": "title"
+ },
+ {
+  "name": "Foe Ondoa",
+  "cid": "mza",
+  "label": "Manga Foe-Ondoa",
+  "qid": "Q135440599",
+  "src": "title"
+ },
+ {
+  "name": "Akinsanmiro",
+  "cid": "mza",
+  "label": "Ebenezer Akinsanmiro",
+  "qid": "Q116788482",
+  "src": "title"
+ },
+ {
+  "name": "Mascardi",
+  "cid": "tor",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

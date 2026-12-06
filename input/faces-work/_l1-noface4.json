@@ -1,0 +1,548 @@
+[
+ {
+  "name": "Oso",
+  "cid": "ras",
+  "label": "Joaquín Martínez Gauna",
+  "qid": "Q123709305",
+  "src": "club"
+ },
+ {
+  "name": "Bair",
+  "cid": "aja",
+  "label": "Theo Bair",
+  "qid": "Q65029258",
+  "src": "club"
+ },
+ {
+  "name": "El Ouazzani",
+  "cid": "sco",
+  "label": "Amine El Ouazzani",
+  "qid": "Q108639388",
+  "src": "club"
+ },
+ {
+  "name": "Quarshie",
+  "cid": "lem",
+  "label": "Jeffrey Quarshie",
+  "qid": "Q108639653",
+  "src": "club"
+ },
+ {
+  "name": "M. Coulibaly",
+  "cid": "asm",
+  "label": "Mamadou Coulibaly (footballer, born 2004)",
+  "qid": "Q125510438",
+  "src": "title"
+ },
+ {
+  "name": "Ivanović",
+  "cid": "rcl",
+  "label": "Franjo Ivanović",
+  "qid": "Q121535913",
+  "src": "title"
+ },
+ {
+  "name": "P. D. Diop",
+  "cid": "ras",
+  "label": "Pape Diop (footballer, born 2003)",
+  "qid": "Q116950427",
+  "src": "title"
+ },
+ {
+  "name": "Brantlind",
+  "cid": "ras",
+  "label": "Benjamin Brantlind",
+  "qid": "Q124734116",
+  "src": "title"
+ },
+ {
+  "name": "Tengstedt",
+  "cid": "tfc",
+  "label": "Casper Tengstedt",
+  "qid": "Q99345848",
+  "src": "title"
+ },
+ {
+  "name": "Boende",
+  "cid": "sb29",
+  "label": "Boende Airport",
+  "qid": "Q3080337",
+  "src": "title"
+ },
+ {
+  "name": "Sasso",
+  "cid": "hac",
+  "label": "Vincent Sasso",
+  "qid": "Q3559838",
+  "src": "title"
+ },
+ {
+  "name": "Zagadou",
+  "cid": "hac",
+  "label": "Stephan Zagadou",
+  "qid": "Q135882558",
+  "src": "title"
+ },
+ {
+  "name": "Koffi",
+  "cid": "hac",
+  "label": "Yao Eloge Koffi",
+  "qid": "Q22162798",
+  "src": "title"
+ },
+ {
+  "name": "Senaya",
+  "cid": "aja",
+  "label": "Yao Mawuko Sènaya",
+  "qid": "Q3571844",
+  "src": "title"
+ },
+ {
+  "name": "Maddy",
+  "cid": "aja",
+  "label": "Paul Maddy",
+  "qid": "Q7152147",
+  "src": "title"
+ },
+ {
+  "name": "Casimir",
+  "cid": "aja",
+  "label": "Josué Casimir",
+  "qid": "Q100792937",
+  "src": "title"
+ },
+ {
+  "name": "Adjei",
+  "cid": "fcl",
+  "label": "Christopher Antwi-Adjei",
+  "qid": "Q33135565",
+  "src": "title"
+ },
+ {
+  "name": "Semedo",
+  "cid": "fcl",
+  "label": "Lisandro Semedo",
+  "qid": "Q28113231",
+  "src": "title"
+ },
+ {
+  "name": "I. Jensen",
+  "cid": "fcl",
+  "label": "Isak Jensen",
+  "qid": "Q108855242",
+  "src": "title"
+ },
+ {
+  "name": "Bamba",
+  "cid": "fcl",
+  "label": "Mohamed Bamba (footballer, born 2001)",
+  "qid": "Q121380794",
+  "src": "title"
+ },
+ {
+  "name": "S. Faye",
+  "cid": "fcl",
+  "label": "Souleymane Faye (footballer)",
+  "qid": "Q117187715",
+  "src": "title"
+ },
+ {
+  "name": "Mbow",
+  "cid": "pfc",
+  "label": "Moustapha Mbow",
+  "qid": "Q61749038",
+  "src": "title"
+ },
+ {
+  "name": "Koré",
+  "cid": "pfc",
+  "label": "Cody David",
+  "qid": "Q109516273",
+  "src": "title"
+ },
+ {
+  "name": "Otávio",
+  "cid": "pfc",
+  "label": "Otávio (footballer, born 2002)",
+  "qid": "Q104839804",
+  "src": "title"
+ },
+ {
+  "name": "Lemaître",
+  "cid": "srfc",
+  "label": "Robert Lemaître",
+  "qid": "Q3435732",
+  "src": "title"
+ },
+ {
+  "name": "Beach",
+  "cid": "tro",
+  "label": "Dejan Stankovic (beach soccer)",
+  "qid": "Q2617912",
+  "src": "title"
+ },
+ {
+  "name": "Gozzi",
+  "cid": "tro",
+  "label": "Paolo Gozzi",
+  "qid": "Q63118755",
+  "src": "title"
+ },
+ {
+  "name": "Torrente",
+  "cid": "lem",
+  "label": "Raúl Torrente",
+  "qid": "Q109353071",
+  "src": "title"
+ },
+ {
+  "name": "Eyoum",
+  "cid": "lem",
+  "label": "Charles Léa Eyoum",
+  "qid": "Q2959713",
+  "src": "title"
+ },
+ {
+  "name": "Vercruysse",
+  "cid": "lem",
+  "label": "Philippe Vercruysse",
+  "qid": "Q2624462",
+  "src": "title"
+ },
+ {
+  "name": "Mafouta",
+  "cid": "lem",
+  "label": "Louis Mafouta",
+  "qid": "Q50505421",
+  "src": "title"
+ },
+ {
+  "name": "Van Neck",
+  "cid": "om",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Vermot",
+  "cid": "om",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Idumbo",
+  "cid": "asm",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Soubeir",
+  "cid": "asm",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Cossier",
+  "cid": "losc",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Seidu",
+  "cid": "nic",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Piekutowski",
+  "cid": "ras",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Del Blanco",
+  "cid": "ras",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kellyman",
+  "cid": "ras",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Koumbassa",
+  "cid": "tfc",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Oppong",
+  "cid": "tfc",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Poillion",
+  "cid": "sb29",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Bourgault",
+  "cid": "sb29",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Argney",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mpasi",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Ouziad",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mambimbi",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mizuta",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Tincres",
+  "cid": "hac",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mezerette",
+  "cid": "aja",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "M. Diop",
+  "cid": "aja",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Oppegård",
+  "cid": "aja",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Louër",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Raolisoa",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mouton",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Allevinah",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Djibirin",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Simbakoli",
+  "cid": "sco",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kuzmić",
+  "cid": "fcl",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Cadiou",
+  "cid": "fcl",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Bernardeau",
+  "cid": "fcl",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Nkambadio",
+  "cid": "pfc",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Maronnier",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Ouzenadji",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mouhamed Diop",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Ifnaoui",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Picard",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Nkada",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Phliponeau",
+  "cid": "tro",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Hatfout",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Delbecque",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kocik",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Voyer",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Boissé",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Lauray",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Bourabaa",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Harhouz",
+  "cid": "lem",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

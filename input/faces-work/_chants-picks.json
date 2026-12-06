@@ -1,0 +1,47 @@
+{
+ "lee": {
+  "club": "Leeds",
+  "n": 3,
+  "best": [
+   "File:Regional anthem of the United States Virgin Islands.wav",
+   "File:United States Marine Corps song \"The Marines' Hymn\", performed by the United States Navy Band.mp3",
+   "File:Regional anthem of the United States Virgin Islands.oga"
+  ]
+ },
+ "atm": {
+  "club": "Atlético Madrid",
+  "n": 2,
+  "best": [
+   "File:Himno oficial del Club Atlético Belgrano.wav",
+   "File:Official anthem of Atlético Bembibre.ogg"
+  ]
+ },
+ "val": {
+  "club": "Valence",
+  "n": 1,
+  "best": [
+   "File:HIMNO A VALENCIA - VALENCIA - LOS RIOS - ECUADOR.ogg"
+  ]
+ },
+ "ven": {
+  "club": "Venezia",
+  "n": 1,
+  "best": [
+   "File:INNO DEL FRIULI - Incuintri al doman.ogg"
+  ]
+ },
+ "bay": {
+  "club": "Bayern Munich",
+  "n": 1,
+  "best": [
+   "File:Für Bayern (Bayernhymne).ogg"
+  ]
+ },
+ "lem": {
+  "club": "Le Mans",
+  "n": 1,
+  "best": [
+   "File:Fangesang FC Admira Wacker Mödling - Der geilste Club der Welt.ogg"
+  ]
+ }
+}

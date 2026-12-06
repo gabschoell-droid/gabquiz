@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Gendrey",
+  "cid": "tsg",
+  "label": "Valentin Gendrey",
+  "qid": "Q60050172",
+  "src": "club"
+ },
+ {
+  "name": "Culbreath",
+  "cid": "lev2",
+  "label": "Montrell Culbreath",
+  "qid": "Q137507166",
+  "src": "title"
+ },
+ {
+  "name": "Arrhov",
+  "cid": "sge",
+  "label": "Love Arrhov",
+  "qid": "Q134271451",
+  "src": "title"
+ },
+ {
+  "name": "Friedel",
+  "cid": "svw",
+  "label": "Friedel",
+  "qid": "Q21494123",
+  "src": "title"
+ },
+ {
+  "name": "Adeline",
+  "cid": "hsv",
+  "label": "Martin Adeline",
+  "qid": "Q110243714",
+  "src": "title"
+ },
+ {
+  "name": "Seifert",
+  "cid": "elv",
+  "label": "Frank Seifert",
+  "qid": "Q2039630",
+  "src": "title"
+ },
+ {
+  "name": "Rohr",
+  "cid": "elv",
+  "label": "Dominik Rohracker",
+  "qid": "Q1237866",
+  "src": "title"
+ },
+ {
+  "name": "Bredow",
+  "cid": "lev2",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Rosenfelder",
+  "cid": "scf",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kolke",
+  "cid": "svw",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Wójcik",
+  "cid": "svw",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Engelns",
+  "cid": "tsg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Markgraf",
+  "cid": "fcu",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Labrović",
+  "cid": "fca",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Nguefack",
+  "cid": "bmg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Etringer",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "El-Faouzi",
+  "cid": "s04",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Awortwie-Grant",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Lippmann",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Gayret",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

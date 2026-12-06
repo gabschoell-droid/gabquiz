@@ -1,0 +1,772 @@
+[
+ {
+  "name": "Bischof",
+  "cid": "bay",
+  "label": "Tom Bischof",
+  "qid": "Q111308591",
+  "src": "club"
+ },
+ {
+  "name": "Miguel Gutiérrez",
+  "cid": "lev2",
+  "label": "Miguel Gutiérrez",
+  "qid": "Q85713553",
+  "src": "club"
+ },
+ {
+  "name": "Gruda",
+  "cid": "rbl",
+  "label": "Brajan Gruda",
+  "qid": "Q116432094",
+  "src": "club"
+ },
+ {
+  "name": "Koch",
+  "cid": "sge",
+  "label": "Robin Koch",
+  "qid": "Q27077869",
+  "src": "club"
+ },
+ {
+  "name": "Al Dakhil",
+  "cid": "vfb",
+  "label": "Ameen Al-Dakhil",
+  "qid": "Q98546080",
+  "src": "club"
+ },
+ {
+  "name": "Demirović",
+  "cid": "vfb",
+  "label": "Ermedin Demirović",
+  "qid": "Q47067481",
+  "src": "club"
+ },
+ {
+  "name": "Kübler",
+  "cid": "scf",
+  "label": "Lukas Kübler",
+  "qid": "Q4419904",
+  "src": "club"
+ },
+ {
+  "name": "Grifo",
+  "cid": "scf",
+  "label": "Vincenzo Grifo",
+  "qid": "Q1756602",
+  "src": "club"
+ },
+ {
+  "name": "Gendrey",
+  "cid": "tsg",
+  "label": "Valentin Gendrey",
+  "qid": "Q60050172",
+  "src": "club"
+ },
+ {
+  "name": "Aebischer",
+  "cid": "fcu",
+  "label": "Michel Aebischer",
+  "qid": "Q27469951",
+  "src": "club"
+ },
+ {
+  "name": "Gouweleeuw",
+  "cid": "fca",
+  "label": "Jeffrey Gouweleeuw",
+  "qid": "Q2062157",
+  "src": "club"
+ },
+ {
+  "name": "Keitel",
+  "cid": "fca",
+  "label": "Yannik Keitel",
+  "qid": "Q86740704",
+  "src": "club"
+ },
+ {
+  "name": "Kömür",
+  "cid": "fca",
+  "label": "Mert Kömür",
+  "qid": "Q125472882",
+  "src": "club"
+ },
+ {
+  "name": "Olschowsky",
+  "cid": "bmg",
+  "label": "Jan Olschowsky",
+  "qid": "Q98168915",
+  "src": "club"
+ },
+ {
+  "name": "Ullrich",
+  "cid": "bmg",
+  "label": "Lukas Ullrich",
+  "qid": "Q118108336",
+  "src": "club"
+ },
+ {
+  "name": "Culbreath",
+  "cid": "lev2",
+  "label": "Montrell Culbreath",
+  "qid": "Q137507166",
+  "src": "title"
+ },
+ {
+  "name": "Prates",
+  "cid": "bvb",
+  "label": "César Prates",
+  "qid": "Q584219",
+  "src": "title"
+ },
+ {
+  "name": "Karetsas",
+  "cid": "bvb",
+  "label": "Konstantinos Karetsas",
+  "qid": "Q121422699",
+  "src": "title"
+ },
+ {
+  "name": "Zingerle",
+  "cid": "rbl",
+  "label": "Leopold Zingerle",
+  "qid": "Q18223974",
+  "src": "title"
+ },
+ {
+  "name": "Finkgräfe",
+  "cid": "rbl",
+  "label": "Max Finkgräfe",
+  "qid": "Q121630775",
+  "src": "title"
+ },
+ {
+  "name": "Reitz",
+  "cid": "rbl",
+  "label": "Rocco Reitz",
+  "qid": "Q98248124",
+  "src": "title"
+ },
+ {
+  "name": "Banzuzi",
+  "cid": "rbl",
+  "label": "Ezechiel Banzuzi",
+  "qid": "Q110831293",
+  "src": "title"
+ },
+ {
+  "name": "Santos",
+  "cid": "sge",
+  "label": "Samuel Santos (footballer)",
+  "qid": "Q26251580",
+  "src": "title"
+ },
+ {
+  "name": "Nkounkou",
+  "cid": "sge",
+  "label": "Niels Nkounkou",
+  "qid": "Q98937031",
+  "src": "title"
+ },
+ {
+  "name": "Arrhov",
+  "cid": "sge",
+  "label": "Love Arrhov",
+  "qid": "Q134271451",
+  "src": "title"
+ },
+ {
+  "name": "Jeltsch",
+  "cid": "vfb",
+  "label": "Finn Jeltsch",
+  "qid": "Q118859259",
+  "src": "title"
+ },
+ {
+  "name": "Engelhardt",
+  "cid": "scf",
+  "label": "Yannik Engelhardt",
+  "qid": "Q66725015",
+  "src": "title"
+ },
+ {
+  "name": "Yamamoto",
+  "cid": "scf",
+  "label": "Takato Yamamoto",
+  "qid": "Q140289154",
+  "src": "title"
+ },
+ {
+  "name": "Caci",
+  "cid": "m05",
+  "label": "Anthony Caci",
+  "qid": "Q27735334",
+  "src": "title"
+ },
+ {
+  "name": "Friedel",
+  "cid": "svw",
+  "label": "Friedel",
+  "qid": "Q21494123",
+  "src": "title"
+ },
+ {
+  "name": "Deman",
+  "cid": "svw",
+  "label": "Olivier Deman",
+  "qid": "Q69496466",
+  "src": "title"
+ },
+ {
+  "name": "Alvero",
+  "cid": "svw",
+  "label": "Skelly Alvero",
+  "qid": "Q114842149",
+  "src": "title"
+ },
+ {
+  "name": "Topp",
+  "cid": "svw",
+  "label": "Keke Topp",
+  "qid": "Q109925006",
+  "src": "title"
+ },
+ {
+  "name": "Hranáč",
+  "cid": "tsg",
+  "label": "Robin Hranáč",
+  "qid": "Q107647351",
+  "src": "title"
+ },
+ {
+  "name": "Avdullahu",
+  "cid": "tsg",
+  "label": "Leon Avdullahu",
+  "qid": "Q123575103",
+  "src": "title"
+ },
+ {
+  "name": "Conté",
+  "cid": "tsg",
+  "label": "Ibrahima Conté (footballer, born 1996)",
+  "qid": "Q41247384",
+  "src": "title"
+ },
+ {
+  "name": "Nsoki",
+  "cid": "fcu",
+  "label": "Noah Nsoki",
+  "qid": "Q137528370",
+  "src": "title"
+ },
+ {
+  "name": "Rothe",
+  "cid": "fcu",
+  "label": "Sam Brotherton",
+  "qid": "Q19632134",
+  "src": "title"
+ },
+ {
+  "name": "Breithaupt",
+  "cid": "fca",
+  "label": "Tim Breithaupt",
+  "qid": "Q104630389",
+  "src": "title"
+ },
+ {
+  "name": "Suso",
+  "cid": "fca",
+  "label": "Mahamadou Susoho",
+  "qid": "Q123785598",
+  "src": "title"
+ },
+ {
+  "name": "Diks",
+  "cid": "bmg",
+  "label": "Jamarro Diks",
+  "qid": "Q25950815",
+  "src": "title"
+ },
+ {
+  "name": "Herold",
+  "cid": "bmg",
+  "label": "Hérold Goulon",
+  "qid": "Q1574833",
+  "src": "title"
+ },
+ {
+  "name": "Castrop",
+  "cid": "bmg",
+  "label": "Jens Castrop",
+  "qid": "Q98829565",
+  "src": "title"
+ },
+ {
+  "name": "Stöger",
+  "cid": "bmg",
+  "label": "Pascal Stöger",
+  "qid": "Q2055330",
+  "src": "title"
+ },
+ {
+  "name": "Hack",
+  "cid": "bmg",
+  "label": "Robin Hack",
+  "qid": "Q41487752",
+  "src": "title"
+ },
+ {
+  "name": "Torunarigha",
+  "cid": "hsv",
+  "label": "Junior Torunarigha",
+  "qid": "Q1713558",
+  "src": "title"
+ },
+ {
+  "name": "Adeline",
+  "cid": "hsv",
+  "label": "Martin Adeline",
+  "qid": "Q110243714",
+  "src": "title"
+ },
+ {
+  "name": "Schmied",
+  "cid": "koe",
+  "label": "Joël Schmied",
+  "qid": "Q100349887",
+  "src": "title"
+ },
+ {
+  "name": "Simpson-Pusey",
+  "cid": "koe",
+  "label": "Jahmai Simpson-Pusey",
+  "qid": "Q130740691",
+  "src": "title"
+ },
+ {
+  "name": "Maina",
+  "cid": "koe",
+  "label": "Linton Maina",
+  "qid": "Q50746984",
+  "src": "title"
+ },
+ {
+  "name": "El Mala",
+  "cid": "koe",
+  "label": "Malek El Mala",
+  "qid": "Q125723955",
+  "src": "title"
+ },
+ {
+  "name": "Bülter",
+  "cid": "koe",
+  "label": "Marius Bülter",
+  "qid": "Q55979357",
+  "src": "title"
+ },
+ {
+  "name": "Seifert",
+  "cid": "elv",
+  "label": "Frank Seifert",
+  "qid": "Q2039630",
+  "src": "title"
+ },
+ {
+  "name": "Rohr",
+  "cid": "elv",
+  "label": "Dominik Rohracker",
+  "qid": "Q1237866",
+  "src": "title"
+ },
+ {
+  "name": "Krattenmacher",
+  "cid": "elv",
+  "label": "Maurice Krattenmacher",
+  "qid": "Q124150768",
+  "src": "title"
+ },
+ {
+  "name": "Darvich",
+  "cid": "elv",
+  "label": "Noah Darvich",
+  "qid": "Q118465124",
+  "src": "title"
+ },
+ {
+  "name": "Çeka",
+  "cid": "elv",
+  "label": "Irlian Ceka",
+  "qid": "Q30333047",
+  "src": "title"
+ },
+ {
+  "name": "Campbell",
+  "cid": "elv",
+  "label": "Tyrese Campbell",
+  "qid": "Q50091147",
+  "src": "title"
+ },
+ {
+  "name": "Sticker",
+  "cid": "scp",
+  "label": "Jonah Sticker",
+  "qid": "Q123532613",
+  "src": "title"
+ },
+ {
+  "name": "ter Horst",
+  "cid": "scp",
+  "label": "Thomas Hörster",
+  "qid": "Q530580",
+  "src": "title"
+ },
+ {
+  "name": "Castañeda",
+  "cid": "scp",
+  "label": "Santiago Castañeda",
+  "qid": "Q122899456",
+  "src": "title"
+ },
+ {
+  "name": "Bredow",
+  "cid": "lev2",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Seimen",
+  "cid": "vfb",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Stergiou",
+  "cid": "vfb",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Jaquez",
+  "cid": "vfb",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Nartey",
+  "cid": "vfb",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Rosenfelder",
+  "cid": "scf",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Osterhage",
+  "cid": "scf",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Muslija",
+  "cid": "scf",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Scherhant",
+  "cid": "scf",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Bell",
+  "cid": "m05",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kawasaki",
+  "cid": "m05",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Ruoppi",
+  "cid": "m05",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Tietz",
+  "cid": "m05",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Kolke",
+  "cid": "svw",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Wójcik",
+  "cid": "svw",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Regeer",
+  "cid": "svw",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Engelns",
+  "cid": "tsg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Prass",
+  "cid": "tsg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Daghim",
+  "cid": "tsg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Markgraf",
+  "cid": "fcu",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Van Den Bosch",
+  "cid": "fcu",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Querfeld",
+  "cid": "fcu",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Skarke",
+  "cid": "fcu",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Labrović",
+  "cid": "fca",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Brackelmann",
+  "cid": "fca",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Jakić",
+  "cid": "fca",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Chiarodia",
+  "cid": "bmg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Hashioka",
+  "cid": "bmg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Nguefack",
+  "cid": "bmg",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Remberg",
+  "cid": "hsv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Amoako",
+  "cid": "hsv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Pherai",
+  "cid": "hsv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Sebulonsen",
+  "cid": "koe",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Okon-Engstler",
+  "cid": "koe",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Etringer",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Mickelson",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Le Joncour",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Gyamerah",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Poręba",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Schmahl",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Futkeu",
+  "cid": "elv",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Gantenbein",
+  "cid": "s04",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Schallenberg",
+  "cid": "s04",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "El-Faouzi",
+  "cid": "s04",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Awortwie-Grant",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Curda",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Lippmann",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Baack",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ },
+ {
+  "name": "Gayret",
+  "cid": "scp",
+  "label": null,
+  "qid": null,
+  "src": "sans-identite"
+ }
+]

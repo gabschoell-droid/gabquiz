@@ -1,0 +1,7 @@
+FIX TITRE: Luis Díaz @bay | ancien: Luis Díaz (Colombian footballer) => Luis Díaz (footballer, born 1997) (Luis Díaz)
+FIX TITRE: Hofmann @lev2 | ancien: Jonas Hofmann (footballer, born 1997) => Jonas Hofmann (Jonas Hofmann)
+FIX TITRE: Chandler @sge | ancien: Bob Chandler (footballer) => Timothy Chandler (Timothy Chandler)
+FIX TITRE: Götze @sge | ancien: Felix Götze => Mario Götze (Mario Götze)
+FIX TITRE: Doan @sge | ancien: Yu Doan => Ritsu Dōan (Ritsu Dōan)
+FIX TITRE: Uzun @sge | ancien: Ömer Uzun => Can Uzun (Can Uzun)
+FIX TITRE: Kübler @scf | ancien: Jannis Kübler => Lukas Kübler (Lukas Kübler)
