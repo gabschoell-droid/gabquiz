@@ -26,6 +26,17 @@ Sur le tel, même WiFi que le PC, ouvre dans Chrome : `http://192.168.1.222:8787
 puis menu ⋮ → **« Ajouter à l'écran d'accueil »** → l'appli « CoursPhotos » s'installe avec son icône.
 Elle ouvre la caméra directement, choisit la matière, compresse et envoie la photo sur le PC.
 
+## Traitement AUTOMATIQUE (cron toutes les 60 s)
+
+Tant que la session Vibe tourne sur le PC, un cron surveille `_reception/` :
+- détecte les nouvelles photos (non listées dans `traites.json`)
+- fait `git fetch/merge` pour aussi attraper les photos poussées sur GitHub depuis le tel
+- les transcrit dans `input/cours/<matiere>/cours.md` (paquets de 4, agents parallèles si gros lot)
+- prévient l'agent de la matière, marque les photos comme traitées, commit + push
+
+→ plus besoin de rien demander : photo envoyée = cours transcrit dans l'agent automatiquement.
+(Si la session Vibe est fermée, le traitement attend la prochaine session ouverte.)
+
 ## Pipeline rapide de transcription (pour les prochaines photos)
 
 Dès qu'il y a des photos en attente dans `_reception/<matiere>/` :
