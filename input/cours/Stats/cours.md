@@ -2543,3 +2543,907 @@
 - [ ] La moyenne est inférieure à la médiane
 - [ ] La série est vide
 - [ ] Le mode est maximal
+
+---
+
+## Session 2026-12-07 — nouvelles photos (paquets stats-p1 à stats-p8)
+
+## Page 1 — stats_2026-12-07T18-06-04-897Z.jpg : TD3 — Exercices 1 et 2 (énoncés)
+
+**Licence MIASHS 1ʳᵉ année. TD de Bases en Statistique.**
+
+# TD3
+
+## Exercice 1 (Extrait DST 2025-2026)
+
+On souhaite évaluer l'effet éventuel de différentes psychothérapies sur la **phobie sociale**. Parmi les 350 patients suivis, 200 tirés au sort ont suivi une thérapie cognitivo-comportementale. Les 350 patients ont ensuite été classés en trois niveaux de phobie sociale, le niveau 1 étant le plus faible et le niveau 3 le plus marqué.
+On note **X** la variable indiquant s'il y a eu ou non une thérapie et **Y** le niveau de phobie constaté en fin d'expérience. Les résultats obtenus sont les suivants :
+
+| Y (Niveau de phobie) / X (Thérapie) | Niveau 1 | Niveau 2 | Niveau 3 |
+|---|---|---|---|
+| **Oui** | 120 | 50 | 30 |
+| **Non** | 45 | 60 | 45 |
+
+1. Donner le type de chacune des 2 variables.
+2. Quel est le nom statistique de ce tableau ?
+3. Ajouter les totaux lignes et colonnes dans le tableau.
+4. Quel est le pourcentage de patients ayant une phobie de niveau 3 parmi ceux qui n'ont pas suivi de thérapie ?
+5. Quel est le pourcentage de patients ayant suivi une thérapie parmi ceux qui ont une phobie de niveau 1 ?
+6. Calculer l'indice du **khi-deux** associé au croisement des deux variables X et Y.
+7. Comparer la valeur du khi-deux à la valeur seuil 5,99. Que peut-on en conclure ?
+
+## Exercice 2 (Extrait DST 2025-2026)
+
+On a relevé pour différents pays le **PIB par habitant** en 2004 (en dollars), noté **X**, ainsi que le **taux brut de scolarisation** des moins de 24 ans la même année en pourcentage, noté **Y**. Les résultats obtenus sont les suivants :
+
+| Pays | En développement | Les plus pauvres | Pays arabes | Asie Est et Pacifique | Amérique latine et Caraïbes | Asie du Sud | Afrique Sub-saharienne | Europe centrale, orientale et CEI |
+|---|---|---|---|---|---|---|---|---|
+| **PIB (X)** | 4775 | 1350 | 5680 | 5872 | 7964 | 3072 | 1942 | 8802 |
+| **Taux (Y)** | 63 | 45 | 62 | 69 | 81 | 56 | 50 | 83 |
+
+On donne également les résumés numériques suivants : [illisible — ombre]
+
+---
+
+## Page 2 — stats_2026-12-07T18-06-09-325Z.jpg : TD3 — Exercices 2 (questions) et 3 (énoncé)
+
+Résumés numériques de l'exercice 2 :
+
+$$\sum_{i=1}^{8} x_i = 39\,457 \qquad \sum_{i=1}^{8} y_i = 509 \qquad \sum_{i=1}^{8} x_i^2 = 245\,474\,957$$
+
+$$\sum_{i=1}^{8} y_i^2 = 33\,685 \qquad \sum_{i=1}^{8} x_i y_i = 2\,763\,685$$
+
+1. Donner le type de chacune des 2 variables.
+2. Calculer la moyenne et la variance de Y.
+3. Calculer la **covariance** des variables X et Y. Commenter le signe de cette valeur.
+4. La variance de X est égale à 6 358 412,609. Quelle est son unité de mesure ?
+5. Calculer le **coefficient de corrélation linéaire** de X et Y. Que peut-on en déduire ?
+6. Déterminer l'équation de la **droite de régression linéaire** exprimant Y en fonction de X.
+7. Interpréter la pente de cette droite.
+8. Estimer le taux de scolarisation pour un pays ayant un PIB par habitant de 3800 dollars.
+
+## Exercice 3 (Extrait DST 2025-2026)
+
+Un forestier s'intéresse aux **hauteurs moyennes de 3 forêts**. Pour les estimer, il échantillonne un certain nombre d'arbres et mesure leurs hauteurs.
+Soit **X** la variable « Nom de la forêt » prenant les valeurs F1, F2 et F3, et soit **Y** la variable « Hauteur des arbres » (en mètres).
+Le tableau ci-dessous contient les **n = 18** mesures de Y réparties selon la forêt considérée :
+
+| Forêt F1 (n₁ = 6) | Forêt F2 (n₂ = 5) | Forêt F3 (n₃ = 7) |
+|---|---|---|
+| 23,4 ; 24,4 ; 24,6 ; 24,9 ; 25 ; 26,2 | 22,5 ; 22,9 ; 23,7 ; 24 ; 24 | 18,9 ; 21,1 ; 21,1 ; 22,1 ; 22,5 ; 23,5 ; 24,5 |
+
+1. Donner le type des 2 variables X et Y.
+2. Calculer la moyenne et la variance de Y sur la totalité des 18 mesures. On donne :
+$$\sum_{i=1}^{18} y_i = 419,3 \qquad \sum_{i=1}^{18} y_i^2 = 9\,818,67$$
+3. Montrer que la **moyenne conditionnelle** de Y sachant que X = F2 (notée $\bar{y}_{|x=F2}$ ou encore $\bar{y}_2$) est égale à 23,42.
+4. Montrer que la **variance conditionnelle** de Y sachant que X = F2 (notée $s^2_{y|x=F2}$ ou encore $s^2_2$) vaut 0,3736.
+5. On donne les moyennes et variances conditionnelles de Y sachant que X = F1 et sachant que X = F3 :
+$$\bar{y}_{|x=F1} = \bar{y}_1 = 24,75 \; ; \quad s^2_{y|x=F1} = s^2_1 = 0,6925$$
+$$\bar{y}_{|x=F3} = \bar{y}_3 = 21,9571 \; ; \quad s^2_{y|x=F3} = s^2_3 = 2,8539$$
+   - Calculer la **moyenne des variances conditionnelles** de Y sachant X.
+6. Calculer la **variance des moyennes conditionnelles** de Y sachant X.
+7. Calculer le **rapport de corrélation** de Y sachant X. Commenter ce résultat.
+
+---
+
+## Page 3 — stats_2026-12-07T18-06-13-750Z.jpg : TD4 — Parties 1 à 3 (page tournée, exercice sur les salariés)
+
+## Exercice 4 (suite) — Parties 1, 2 et 3
+
+**Partie 1 :**
+Donner dans un **tableau à double entrée**, la répartition des salariés selon le sexe et la catégorie socio-professionnelle ; puis proposer une représentation graphique susceptible d'illustrer le tableau.
+
+**Partie 2 :**
+On s'intéresse à la distribution de la variable quantitative discrète **Z : « Nombre de jours d'absence au travail »**. La répartition de cette variable sur l'ensemble des salariés, la sous-population des hommes et la sous-population des femmes est donnée dans le Tableau 2.
+
+**Tableau 2**
+
+| Nombre de jours d'absence $a_j$ | $n_j$ | $n_j^H$ | $n_j^F$ |
+|---|---|---|---|
+| 0 | 4 | 4 | 0 |
+| 1 | 9 | 7 | 2 |
+| 2 | 15 | 13 | 2 |
+| 3 | 19 | 16 | 3 |
+| 4 | 14 | 11 | 3 |
+| 5 | 13 | 5 | 8 |
+| 6 | 11 | 8 | 3 |
+| 7 | 8 | 4 | 4 |
+| 8 | 3 | 1 | 2 |
+| 9 | 1 | 0 | 1 |
+| **Total** | **100** | **69** | **31** |
+
+- **2-a)** À partir du Tableau 2 construire le tableau de fréquences de la variable Z sur l'ensemble des salariés et sur les deux sous-populations. On notera $f_j$ la fréquence (relative) de la modalité $a_j$ et $f_j^H$ et $f_j^F$ les fréquences de la modalité $a_j$ pour les hommes et pour les femmes respectivement. Quelle relation lie ces trois fréquences ?
+- **2-b)** Calculer à partir du Tableau 2 le **nombre moyen de jours d'absence** pour l'ensemble des salariés, pour les hommes, pour les femmes. Quelle relation lie ces trois moyennes ?
+- **2-c)** Représenter la distribution de la variable Z concernant l'ensemble des salariés à l'aide d'un **diagramme en bâtons** ; puis, en construire la fonction de répartition empirique. Donner la médiane de la distribution.
+- **2-d)** Calculer la variance de Z pour les hommes et pour les femmes. Quelle relation lie les variances des deux sous-populations à la variance du mélange ? En déduire la variance de Z pour l'ensemble des salariés, puis son écart-type.
+
+**Partie 3 :**
+On s'intéresse maintenant à la distribution de la variable quantitative continue **X : « Salaire net »**. En choisissant comme extrémités de classes 70000, 80000, …, 250000, on obtient la distribution des salaires donnée dans le tableau suivant :
+
+**Tableau 3**
+
+| Classe | Effectif |
+|---|---|
+| ≤ 70000 | 6 |
+| ]70000, 80000] | 16 |
+| ]80000, 90000] | 20 |
+| ]90000, 100000] | 9 |
+| ]100000, 125000] | 16 |
+| ]125000, 150000] | 5 |
+| ]150000, 200000] | 4 |
+| ]200000, 250000] | 4 |
+| > 250000 | [illisible — ombre] |
+
+- **3a)** Représenter graphiquement cette distribution : on tracera l'**histogramme**, le « début » de la fonction de répartition et le **polygone des fréquences**. Déterminer graphiquement, à partir du polygone des fréquences et par interpolation linéaire, le **salaire médian**.
+- **3b)** Calculer le salaire moyen à partir du Tableau 3, puis à partir du Tableau 1. Comparer.
+- **3c)** Calculer à partir du Tableau 1 : le premier et le dernier **décile**, les **quartiles**. Comparer le second quartile au salaire médian trouvé en 2a).
+- **3d)** Calculer un **indicateur de dispersion** des salaires à partir des quantiles de la distribution.
+- **3e)** Calculer la **variance** et l'**écart-type** de X.
+
+---
+
+## Page 4 — stats_2026-12-07T18-06-18-239Z.jpg : TD4 — Exercices 1 à 4 (énoncés)
+
+**Licence MIASHS 1ʳᵉ année. TD de Bases en Statistique.**
+
+# TD4
+
+## Exercice 1
+Effectuer les représentations graphiques du cours suivantes :
+- **Fonction de répartition empirique** de « Nombre d'enfants » (variable quantitative discrète)
+- **Polygone des fréquences cumulées** de « Poids » version 2 (variable quantitative continue regroupée en classes)
+
+## Exercice 2 (Extrait DSI 2025-2026)
+On s'intéresse aux notes sur 20 obtenues à un contrôle par les 28 élèves d'une classe. On note **X** la variable correspondant à cette note et les résultats obtenus sont les suivants :
+
+| Note au contrôle | 8 | 10 | 11 | 12 | 14 | 15 | 16 |
+|---|---|---|---|---|---|---|---|
+| Nombre d'élèves | 3 | 5 | 6 | 4 | 3 | 5 | 2 |
+
+1. Donner le type de la variable X.
+2. Quel est le **mode** de X ? À quoi correspond cette valeur ?
+3. Calculer la **valeur moyenne** de X.
+4. Calculer la **variance** et l'**écart-type** de X.
+5. Donner dans un tableau les **fréquences cumulées** associées aux modalités de X.
+6. Rappeler la définition de la **fonction de répartition empirique** de X et la tracer.
+7. Déterminer graphiquement et également grâce aux valeurs calculées à la question 5, la **médiane** de la variable X.
+8. Déterminer graphiquement et également grâce aux valeurs calculées à la question 5, le premier et le troisième **quartiles** (Q1 et Q3 respectivement) de la variable X.
+9. Que suggèrent la valeur du 1ᵉʳ quartile pour la variable étudiée ?
+10. Quel est le **pourcentage d'élèves** ayant obtenu une note inférieure ou égale à 13 ? Montrer sur le graphique comment on obtient ce pourcentage.
+
+## Exercice 3 (Extrait DSI 2025-2026)
+La répartition des **poids (en grammes) des œufs** produits dans une ferme à une date fixée est présentée dans le tableau ci-dessous.
+
+| Poids | ]38 ; 48] | ]48 ; 53] | ]53 ; 58] | ]58 ; 63] | ]63 ; 73] |
+|---|---|---|---|---|---|
+| **Effectifs** | 27 | 37 | 56 | 46 | 34 |
+
+1. Quelle est la taille **n** de l'échantillon observé ? Quels en sont les individus ?
+2. Donner le nom et le type de la variable X étudiée.
+3. Dessiner l'**histogramme** associé à cette distribution.
+4. Calculer une valeur approchée de la **moyenne** de X et préciser l'unité de mesure du résultat.
+5. Calculer une valeur approchée de la **variance** de X et préciser l'unité de mesure du résultat.
+6. Calculer les **fréquences cumulées** associées à chaque intervalle.
+7. Construire le **polygone des fréquences cumulées** de X.
+8. Déterminer graphiquement et à partir des valeurs calculées à la question 6 dans quel intervalle se situe la **médiane** de X.
+9. Montrer que la droite permettant de déterminer plus précisément la médiane a pour équation : **y = 0,056 x − 2,648**.
+10. Quelle valeur de la **médiane** pouvez-vous en déduire ?
+11. Que signifie cette valeur ?
+
+## Exercice 4
+En 1996, une enquête concernant les 100 salariés d'une entreprise contient, entre autres, les informations reportées dans le Tableau 1 ci-dessous. On y trouve :
+- Le **salaire annuel net** de l'année 1995 noté **X**. On notera pour alléger les calculs Y = X/1000.
+- Le **sexe** codé ainsi : **1** Homme, **2** Femme.
+- La **catégorie socio-professionnelle (csp)** codée ainsi : 1 Ouvrier non qualifié, 2 Ouvrier qualifié, 3 Employé, 4 Professions intermédiaires (techniciens, agents de maîtrise), 5 Cadre.
+- Le **nombre de jours d'absence au travail** durant les 100 premiers jours ouvrables de l'année 1995, noté **Z**.
+## Page 1 — stats_2026-12-07T18-06-22-989Z.jpg : Tableau de données statistiques (série Y, salaires de 100 individus)
+
+Pour alléger les calculs, on donne les résultats numériques suivants concernant la **série Y** :
+
+$$y_i = x_i / 1000 \quad ; \quad \sum_{i=1}^{100} y_i = 11\,338,8 \quad ; \quad \sum_{i=1}^{100} y_i^2 = 1\,580\,681,12$$
+
+**Tableau 1**
+
+| $i$ | Salaire $x_i$ | csp | Absences $z_i$ | sexe | | $i$ | Salaire $x_i$ | csp | Absences $z_i$ | sexe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 58000 | 1 | 7 | 2 | | 51 | 94000 | 2 | 7 | 1 |
+| 2 | 60000 | 1 | 8 | 2 | | 52 | 94400 | 3 | 2 | 1 |
+| 3 | 63000 | 1 | 7 | 2 | | 53 | 95000 | 2 | 4 | 1 |
+| 4 | 65000 | 1 | 5 | 2 | | 54 | 95500 | 2 | 5 | 1 |
+| 5 | 67000 | 1 | 7 | 2 | | 55 | 96000 | 2 | 6 | 1 |
+| 6 | 70000 | 1 | 7 | 2 | | 56 | 96500 | 3 | 0 | 1 |
+| 7 | 71000 | 1 | 4 | 1 | | 57 | 97000 | 2 | 3 | 1 |
+| 8 | 72000 | 2 | 6 | 2 | | 58 | 97500 | 2 | 6 | 1 |
+| 9 | 72500 | 1 | 3 | 1 | | 59 | 98000 | 2 | 4 | 1 |
+| 10 | 73000 | 1 | 2 | 1 | | 60 | 98600 | 2 | 5 | 1 |
+| 11 | 73500 | 2 | 7 | 2 | | 61 | 99000 | 2 | 3 | 1 |
+| 12 | 74000 | 1 | 4 | 1 | | 62 | 100000 | 2 | 2 | 1 |
+| 13 | 75000 | 2 | 8 | 2 | | 63 | 101000 | 2 | 6 | 1 |
+| 14 | 75500 | 1 | 5 | 1 | | 64 | 101400 | 2 | 4 | 1 |
+| 15 | 76000 | 1 | 5 | 1 | | 65 | 102000 | 2 | 3 | 1 |
+| 16 | 76500 | 2 | 7 | 2 | | 66 | 103000 | 2 | 4 | 1 |
+| 17 | 77000 | 2 | 5 | 2 | | 67 | 103500 | 2 | 4 | 1 |
+| 18 | 77500 | 1 | 3 | 1 | | 68 | 104000 | 2 | 3 | 1 |
+| 19 | 78000 | 1 | 7 | 1 | | 69 | 105000 | 2 | 1 | 1 |
+| 20 | 79000 | 2 | 6 | 2 | | 70 | 105200 | 2 | 8 | 1 |
+| 21 | 80000 | 3 | 5 | 2 | | 71 | 120000 | 4 | 4 | 2 |
+| 22 | 80000 | 1 | 3 | 1 | | 72 | 130000 | 4 | 3 | 2 |
+| 23 | 80500 | 2 | 4 | 2 | | 73 | 130500 | 4 | 2 | 1 |
+| 24 | 81000 | 2 | 5 | 2 | | 74 | 131000 | 4 | 2 | 1 |
+| 25 | 81500 | 3 | 3 | 2 | | 75 | 132000 | 4 | 3 | 1 |
+| 26 | 83000 | 2 | 9 | 2 | | 76 | 133000 | 4 | 3 | 1 |
+| 27 | 84000 | 2 | 4 | 2 | | 77 | 134000 | 4 | 4 | 1 |
+| 28 | 84500 | 3 | 5 | 2 | | 78 | 135000 | 4 | 2 | 1 |
+| 29 | 85000 | 2 | 7 | 2 | | 79 | 137000 | 4 | 1 | 1 |
+| 30 | 85500 | 3 | 3 | 2 | | 80 | 138000 | 4 | 2 | 1 |
+| 31 | 86000 | 3 | 2 | 2 | | 81 | 140000 | 4 | 3 | 1 |
+| 32 | 86500 | 2 | 6 | 1 | | 82 | 142000 | 4 | 2 | 1 |
+| 33 | 87000 | 2 | 6 | 2 | | 83 | 143000 | 4 | 3 | 1 |
+| 34 | 87200 | 2 | 6 | 2 | | 84 | 145000 | 4 | 1 | 1 |
+| 35 | 87500 | 3 | 5 | 2 | | 85 | 146000 | 4 | 1 | 1 |
+| 36 | 87600 | 2 | 6 | 1 | | 86 | 148000 | 4 | 1 | 1 |
+| 37 | 88000 | 2 | 7 | 2 | | 87 | 150000 | 4 | 1 | 1 |
+| 38 | 88500 | 2 | 6 | 1 | | 88 | 152000 | 4 | 2 | 1 |
+| 39 | 89000 | 2 | 5 | 2 | | 89 | 153000 | 4 | 3 | 1 |
+| 40 | 89200 | 2 | 7 | 1 | | 90 | 160000 | 4 | 2 | 1 |
+| 41 | 89500 | 2 | 4 | 1 | | 91 | 170000 | 5 | 2 | 2 |
+| 42 | 90000 | 3 | 5 | 2 | | 92 | 200000 | 5 | 2 | 2 |
+| 43 | 90200 | 2 | 4 | 1 | | 93 | 215000 | 5 | 2 | 1 |
+| 44 | 90400 | 2 | 3 | 1 | | 94 | 220000 | 5 | 1 | 2 |
+| 45 | 90600 | 2 | 3 | 1 | | 95 | 230000 | 5 | 0 | 1 |
+| 46 | 91000 | 2 | 5 | 1 | | 96 | 240000 | 5 | 2 | 1 |
+| 47 | 92000 | 2 | 3 | 1 | | 97 | 260000 | 5 | 0 | 1 |
+| 48 | 92500 | 3 | 3 | 1 | | 98 | 290000 | 5 | 0 | 1 |
+| 49 | 93000 | 2 | 4 | 1 | | 99 | 320000 | 5 | 1 | 1 |
+| 50 | 93500 | 2 | 6 | 1 | | 100 | 360000 | 5 | 1 | 1 |
+
+*[illisible — ombre] : la partie inférieure droite du tableau (colonnes csp / Absences / sexe des lignes ~28–50 et ~78–100) est masquée par l'ombre du téléphone.*
+
+## Page 2 — stats_2026-12-07T18-06-27-441Z.jpg : TD1 Statistique — énoncé et correction du diagramme circulaire (Groupe sanguin)
+
+**TD stats** — brigitte.nat...@u-bordeaux.fr
+
+**Licence MIASHS 1ʳᵉ année. TD de Statistique.**
+
+### TD1
+
+**Effectuer les représentations graphiques suivantes du poly de cours en respectant bien les recommandations :**
+
+1. Diagramme circulaire de « **Groupe sanguin** » (**variable qualitative nominale**) (page 10),
+2. Diagramme en bâtons de « **Âge** » (variable quantitative discrète) (page 11),
+3. Histogrammes de « **Poids** » version 1 et version 2 (variable quantitative continue regroupée en classes) (page 11).
+
+**Correction manuscrite (exercice 1) :**
+
+| Grp sanguin $a_i$ | A | O | B | AB |
+|---|---|---|---|---|
+| Effectif $m_i$ | 40 | 33 | 14 | 13 |
+
+- $m = 40 + 33 + 14 + 13 = 100$
+- $p = 4$ (nombre de modalités)
+- Formule de l'angle : $\alpha_i = \dfrac{m_i}{m} \times 360$
+  - $A = \dfrac{40}{100} \times 360 = 144°$
+  - $O = \dfrac{33}{100} \times 360 = 118{,}8°$
+  - $B = \dfrac{14}{100} \times 360 = 50{,}4°$
+  - $AB = \dfrac{13}{100} \times 360 = 46{,}8°$
+
+## Page 3 — stats_2026-12-07T18-06-32-145Z.jpg : Représentations graphiques (diagramme circulaire, bâtons, histogramme)
+
+1. **Diagramme circulaire de la répartition des groupes sanguins** : A = 40 %, O = 33 %, B = 14 %, AB = 13 %
+
+2. **Répartition de l'âge de 10 personnes** — *quantitative discrète*
+   - Axe vertical : nb personnes (1 à 5) ; axe horizontal : âge (en années) : 17, 18, 19, 20, 21, 22
+   - Bâtons : 17 → 1 ; 18 → 5 ; 19 → 1 ; 20 → 2 ; 22 → 1
+
+3. **Répartition du poids de 92 personnes (version 1)** — *quantitative continue*
+   - Histogramme en **densité d'effectif**, amplitude de référence $a = 10$
+   - Axe horizontal : poids (kg), classes : 45–55, 55–65, 65–75, 75–85, 85–95, 95–105
+   - Densités d'effectif : 8 ; 24 ; 40 ; 24 ; 8 ; 2
+
+*[illisible — ombre] : la partie droite du graphique 3 est partiellement masquée par l'ombre du téléphone.*
+
+## Page 4 — stats_2026-12-07T18-06-36-539Z.jpg : Statistiques descriptives — nature des variables
+
+# Statistiques Descriptives
+
+- On travaille avec des **données (échantillon)**
+
+**Exemple :**
+
+| Individus | Grp sanguin | Âge | Taille |
+|---|---|---|---|
+| 1 | O | 18 | 160 |
+| 2 | A+ | 20 | … |
+| 3 | … | … | … |
+
+→ les **variables** = colonne par colonne
+
+- **univariée** : colonne par colonne
+
+**① Nature des variables** — En fonction de leurs valeurs, les variables peuvent être :
+
+- **quantitatives** (valeurs numériques) :
+  - → **discrète** (Âge)
+  - → continue
+- **qualitatives** (grp sanguin)
+
+⚠️ **Les valeurs prises par une variable sont des modalités.**
+## Page 1 — stats_2026-12-07T18-06-41-109Z.jpg : Distribution d'une variable
+
+### 2) **Distribution d'une variable**
+
+On note **X** une colonne d'un **tableau de données**
+
+| Données brutes | Données rangées |
+|---|---|
+
+**X** = groupe sanguin, avec **m = 100** :
+
+| modalités | effectifs |
+|---|---|
+| a₁ = A | m₁ = 40 |
+| a₂ = O | m₂ = 33 |
+| a₃ = B | m₃ = 14 |
+| a₄ = AB | m₄ = 13 |
+
+**Distribution** : {(A ; 40), (O ; 33), (B ; 14), ...}
+
+**Données brutes → Distribution statistique**
+
+| i | Âge aᵢ |
+|---|---|
+| 1 | 20 |
+| 2 | 18 |
+| 3 | 18 |
+| ... | ... |
+
+| Âge | Effectif |
+|---|---|
+| 17 | 5 |
+| 18 | 1 |
+| 19 | 1 |
+| 20 | 2 |
+
+---
+
+## Page 2 — stats_2026-12-07T18-06-45-828Z.jpg : Densité d'effectif, effectifs, fréquences et fonction de répartition
+
+Classes :
+
+| Classe | Effectif |
+|---|---|
+| C₁ = ]40 ; 55] | 7 = m₁ |
+| C₂ = ]55 ; 65] | 20 = m₂ |
+
+### **Densité d'effectif**
+
+**dᵢ = (mᵢ × a) / (aᵢ − aᵢ₋₁)** (formule entourée)
+
+Histogramme : densité d'effectif en ordonnée (10 à 50), classes en abscisse (]45, ]55, ]65, ]75, ]85, ]95)
+
+### ③ **Effectifs, fréquences et fréquences cumulées**
+
+Pour tout i = 1, …, p :
+- **mᵢ** = effectif
+- **fᵢ = mᵢ / m** = **fréquence**
+
+### ④ **Fonction de répartition**
+
+Déf : **F(a) = (nb d'individus ≤ a) / m**
+
+---
+
+## Page 3 — stats_2026-12-07T18-06-50-211Z.jpg : TD 2 — Exercice 1 (nb d'enfants par famille)
+
+### TD 2 : Exercice 1
+
+- Variable **X** = « **nb d'enfants** » → **variable quantitative discrète**
+- Individus = **Familles**
+- **m = 80 familles**
+
+| nb d'enfants aᵢ | Effectif mᵢ | Effectifs cumulés Nᵢ | Fᵢ |
+|---|---|---|---|
+| a₁ = 0 | m₁ = 6 | N₁ = 6 | 6/80 |
+| a₂ = 1 | m₂ = 20 | N₂ = 26 | 26/80 |
+| a₃ = 2 | m₃ = 27 | N₃ = 53 | 53/80 |
+| a₄ = 3 | m₄ = 17 | N₄ = 70 | 70/80 |
+| a₅ = 4 | m₅ = 6 | N₅ = 76 | 76/80 |
+| a₆ = 5 | m₆ = 3 | N₆ = 79 | 79/80 |
+| a₇ = 6 | m₇ = 1 | N₇ = 80 | 80/80 |
+
+### **Effectifs cumulés**
+
+$$N_i = \sum_{j=1}^{i} m_j = m_1 + m_2 + \dots + m_i$$
+
+ex : N₂ = Σⱼ₌₁² mⱼ = m₁ + m₂
+
+---
+
+## Page 4 — stats_2026-12-07T18-06-51-510Z.jpg : Fréquences, fréquences cumulées et fonction de répartition empirique
+
+### **Fréquences**
+
+$$f_i = \frac{m_i}{m}$$
+
+### **Fréquences cumulées** ♡
+
+$$F_i = \frac{N_i}{m}$$
+
+### **Fonction de répartition empirique**
+
+$$F(a) = \frac{\text{nb d'observations de } X \leq a}{m}$$
+
+∀ a ∈ ℝ
+
+- F(−2) = (nb d'observations ≤ −2) / m = **0**
+- F(0) = 6/80
+
+Graphe de **F(a)** en escalier : valeurs 6/80, 26/80, 53/80, 70/80, 76/80, 79/80, 80/80 en fonction de a = 0, 1, 2, 3, 4, 5, 6
+## Page 1 — stats_2026-12-07T18-06-55-854Z.jpg : Tableau des poids et polygone des fréquences cumulées
+
+**Poids (cours 2)**
+
+| Ci | mi | Ni | Fi = Ni/m |
+|---|---|---|---|
+| ]45 ; 55] | 7 | 7 | 7/92 ≈ 0,08 |
+| ]55 ; 65] | 20 | 27 | 27/92 ≈ 0,29 |
+| ]65 ; 70] | 19 | 46 | 46/92 = 0,50 |
+| ]70 ; 75] | 21 | 67 | 67/92 ≈ 0,73 |
+| ]75 ; 85] | 18 | 85 | 85/92 ≈ 0,92 |
+| ]85 ; 105] | 7 | 92 | 1 |
+
+**m = 92**
+
+⇒ **Polygone des fréquences cumulées** (approximation de la *f.d.r. empirique*)
+
+- F(45) = 0/92 = 0
+- F(55) = 7/92 ≈ 0,08
+- F(42) = incalculable
+
+**Graphique** : F(a) — Polygone des fréquences cumulées de Poids (courbe croissante de 0 à 1, axe des a : 45, 55, 65, 70, 75, 85, 95)
+
+*Interprétation : par interpolation linéaire*
+
+## Page 2 — stats_2026-12-07T18-07-00-422Z.jpg : Exercice 2 — notes des élèves (mode, moyenne, variance)
+
+**Exercice 2 :**
+
+- X = note
+- individus = élèves
+- m = 28
+- p = 3
+
+1. **Variable quantitative discrète**
+
+2. **Le mode** de X vaut 11 car c'est la note la plus fréquente
+   - *(marge : le mode = modalité associée au + grand effectif, noté x̃)*
+
+3. **Moyenne** : x̄ = (1/m) Σᵢ₌₁ᵐ aᵢmᵢ = (1/m)(3×8 + 5×10 + ... + 3×16) = **12,04**
+
+4. **Variance de X** = S²ₓ = (1/m) Σ (aᵢ − x̄)²
+   - = (1/m) Σ aᵢ² − x̄²
+   - = (1/m)(Σ aᵢmᵢ²) − x̄²
+   - = (1/28)(3×8² + 5×10² + ... + 2×16²) − (12,04)²
+   - S²ₓ = **5,82**
+   - Sₓ = √5,82 (**écart-type**)
+
+## Page 3 — stats_2026-12-07T18-07-05-247Z.jpg : Fonction de répartition empirique, moyenne, variance, écart-type
+
+# Statistiques
+
+## Fonction de répartition empirique
+
+**Def** : ∀a ∈ ℝ, F(a) = (nb d'observations ≤ a) / m
+
+**Représentation graphique :**
+- → X **quantitative discrète** : fonction en escalier
+- → X **quantitative continue**
+
+## Moyenne, variance, écart-type empirique d'une variable quantitative
+
+- **Moyenne empirique** :
+  - X = variable quanti
+  - → à partir de données brutes (a₁, ..., aₘ)
+  - x̄ = (1/m) Σ aᵢ, ou ā = (a₁ + a₂ + ... + aₘ)/m
+  - *(surligné : Pour les continues, ex ]45 ; 55[, on prend 50 — le centre de la classe)*
+
+- **Variance et écart-type** :
+  - S²ₐ = (1/m) Σ aᵢ² − ā²
+  - Sₐ = √(S²ₐ)
+  - **écart-type**
+
+## Page 4 — stats_2026-12-07T18-10-35-591Z.jpg : Exemple âge (variance), tableau F(ai) et fonction en escalier
+
+**Ex : X = âge, ā = 18,8 ans**
+
+- S²ₐ = (1/10)[(20−18,8)² + ... + (18−18,8)²]
+- = (1/10)(20² + ... + 18²) − (18,8)²
+- = **1,96**
+- Sₐ = √1,96 = **1,4**
+
+**⑤** Tableau :
+
+| ai | mi | Ni | Fi = Ni/m = F(ai) |
+|---|---|---|---|
+| 8 | 3 | 3 | 3/28 ≈ 0,1 = F(8) |
+| 10 | 5 | 8 | 8/28 ≈ 0,29 = F(10) |
+| 11 | 6 | 14 | 14/28 = 0,5 = F(11) |
+| 12 | 4 | 18 | 18/28 ≈ 0,64 = F(12) |
+| 14 | 3 | 21 | 21/28 = 0,75 = F(14) |
+| 15 | 5 | 26 | 26/28 ≈ 0,93 = F(15) |
+| 16 | 2 | 28 | 1 = F(16) |
+
+**m = 28**
+
+**⑥** F(a) = (nb d'observations < a) / m, ∀a ∈ ℝ
+
+F(8) = 3/28
+
+*(graphique : fonction en escalier de F(a) en fonction de a — 8, 10, 11, 12, 14, 15, 16)*
+## Page 1 — stats_2026-12-07T18-10-40-010Z.jpg : Exercice 3 — Poids des œufs, histogramme et tableau des classes
+
+**Exercice 3 :**
+
+- **X** = « Poids des œufs (g) »
+- **Individus** : œufs
+- **n = 200**
+
+**③ Histogramme** (distribution des fréquences) :
+
+- Axe horizontal : **peso** (poids), classes : 28, 48, 53, 58, 63, 73
+- Axe vertical : effectifs (25, 50, 75)
+
+**Formule de correction des hauteurs (histogramme à classes inégales) :**
+
+- **h₁ = (m₁ × a) / (a₂ − a₁)**
+- h₁ = (27 × 5) / 20 = **6,75**
+- h₅ = (34 × 5) / 10 = **13,5** *(fin du calcul partiellement masquée par l'ombre)*
+
+**Tableau des classes :**
+
+| Ci | mi | hi |
+|----|----|----|
+| 38 (centre de ]28 ; 48]) | 27 | 6,75 |
+| 48–53 | 37 | 32 |
+| 53–58 | 56 | 56 |
+| 58–63 | 48 | 48 |
+| 63–73 | 34 | 27 |
+
+*(partie droite du tableau partiellement masquée par l'ombre)*
+
+## Page 2 — stats_2026-12-07T18-10-44-505Z.jpg : Moyenne, médiane, quantiles
+
+**4) La moyenne est notée x̄.**
+
+- **x̄ = (1/n) Σᵢ₌₁ⁿ (ci · mi)**  avec  **Ci = (aᵢ₋₁ + aᵢ) / 2**
+- x̄ = (38×27 + 50×37 + … + 68×34) / 200 ≈ **49**
+
+**6) Définition :** la **médiane Me** d'une variable quantitative X est la valeur de X telle que la moitié des valeurs lui sont inférieures ou égales, et par conséquent l'autre moitié lui est supérieure.
+
+- **Me = (xₖ + xₖ₊₁) / 2** quand n est pair
+- **Me = xₖ₊₁** quand n est impair
+- Me est la modalité aᵢ telle que **F(aᵢ₋₁) < 0,5** et **F(aᵢ) > 0,5**
+
+**Quantiles usuels :**
+
+- q₀,₂₅ = **Q₁**
+- q₀,₅ = **médiane** = Q₂ = 2ᵉ **quartile**
+- q₀,₇₅ = **Q₃** = 3ᵉ **quartile**
+- q₀,₁ = 1ᵉʳ **décile**
+- q₀,₉ = 9ᵉ **décile**
+- q₀,₀₁ = 1ᵉʳ **centile**
+
+## Page 3 — stats_2026-12-07T18-10-48-988Z.jpg : Variance, fréquences cumulées et lecture de la médiane
+
+**Exercice 3 :**
+
+**⑤ Variance et écart-type :**
+
+- **σ²ₓ = (1/n) Σᵢ₌₁ⁿ mi · ci² − (x̄)² = variance**
+- **σₓ = écart-type**
+- σ²ₓ ≈ (1/200) (27×38² + 37×50² + 50×55² + …) − (x̄)² *(valeur de x̄ peu lisible sur la photo)*
+
+**⑥ Tableau des effectifs et fréquences cumulées :** Ci = ]aᵢ₋₁ ; aᵢ], **Fi = Ni / n**
+
+| Ci | mi | Ni | Fi = Ni/n |
+|----|----|----|-----------|
+| ]28 ; 48] | 27 | 27 | F(48) = 0,135 |
+| ]48 ; 53] | 37 | 64 | F(53) = 0,32 |
+| ]53 ; 58] | 56 | 120 | F(58) = 0,6 |
+| ]58 ; 63] | 48 | 168 | F(63) = 0,83 |
+| ]63 ; 73] | 34 | 200 | F(73) = 1 |
+
+- **F(55) ≈ 0,5**
+
+**Polygone des fréquences cumulées** : courbe en S de F(x), de 0 à 1, passant par 0,5 entre 53 et 58.
+
+- **La médiane divise l'échantillon en 2 parties égales** (en nombre de valeurs)
+- x̃ = 0,5 ; F(53) < 0,5 et F(58) > 0,5 → par **TVI** (théorème des valeurs intermédiaires) : **53 < Me < 58**
+
+## Page 4 — stats_2026-12-07T18-10-53-415Z.jpg : Interpolation linéaire (TVI) et intervalle interquartile
+
+**Droite d'interpolation :** **y = αx + β**
+
+- A(65 ; 27/92) et B(75 ; 67/92)
+- Système :
+  - (1) 27/92 = α × 65 + β
+  - (2) 67/92 = α × 75 + β
+- (2) − (1) → 10α = 40/92 → **α = 1/23**
+- (1) → β = 27/92 − 65 × (1/23) → **β = −233/92**
+
+> « Dans cet exercice c'est pareil avec **A(53 ; 0,32)** et **B(58 ; 0,6)** »
+
+**Intervalle interquartile :**
+
+- **Q₁ < x̃ ≤ Q₃**
+## Page 1 — stats_2026-12-07T18-10-57-871Z.jpg : Stats descriptives à 2 variables
+
+# Stats descriptives à 2 variables
+
+**Objectif** : étudier la **liaison entre X et Y**
+
+- Ex : liaison entre **taille (X)** et **poids (Y)** ?
+  - Calcul **corrélation linéaire**
+  - le **sexe (X)** et le **poids (Y)** d'un enfant de maternelle :
+    - ⇒ 1 variable **quanti** et 1 **quali**
+    - ⇒ mesure du **rapport de corrélation**
+
+## ① Liaison entre 2 variables quali
+
+Soit **X** : variable **qualitative** à **p modalités**
+
+### 1.1) Tableau de contingence
+
+- Le **tableau de contingence** est le tableau des **effectifs croisés** entre X et Y
+
+| X\Y | b1 | b2 | … | bq | Total |
+|---|---|---|---|---|---|
+| a1 | … | | | | |
+| … | | | | | |
+| ai | … | … | mij | | |
+| … | | | | | |
+| aq | | | | | |
+
+- **mij** = n − individus qui ont les modalités ai et bj [partiellement illisible — ombre]
+
+## Page 2 — stats_2026-12-07T18-11-02-323Z.jpg : Exemple — tableau de contingence, fréquences et indice du χ²
+
+- **Exemple p.24** : X = **statut tabagique**, Y = **poids naissance bébé**
+
+**Tableau de contingence (effectifs)** :
+
+| X\Y | b1 : poids faible | b2 : poids normal | Total |
+|---|---|---|---|
+| a1 = fumeuse | 35 = m11 | 39 = m12 | m1• = 74 |
+| a2 = non fumeuse | 30 = m21 | 85 = m22 | m2• = 115 |
+| Total | m•1 = 65 | m•2 = 124 | m•• = 189 |
+
+**Tableau des fréquences lignes** :
+
+| X\Y | poids faible | poids normal | Total |
+|---|---|---|---|
+| Fumeuse | 0,47 | 0,53 | 1 |
+| Non fumeuse | 0,26 | 0,74 | 1 |
+
+- Chaque **ligne** donne la **distribution de Y**
+- Idem pour **tableau fréquences colonne**
+
+### 1.3) Indice du χ²
+
+- C'est un **indice qui mesure le lien entre 2 variables qualitatives**
+- Idée : si X et Y donnaient un lien, on aurait [illisible — ombre]
+- où **m̂ij = (mi• × m•j) / m** = **effectif théorique**
+- **mij** = **effectif observé** (dans le tableau de contingence)
+
+## Page 3 — stats_2026-12-07T18-11-06-720Z.jpg : Formule du χ²
+
+$$\chi^2 = \sum_{i=1}^{p} \sum_{j=1}^{q} (m_{ij} - \hat{m}_{ij})^2 \quad \text{avec} \quad \hat{m}_{ij}$$
+
+- **χ² ≠ 0** lorsque les **effectifs observés** sont **≠ des effectifs théoriques**
+
+## Page 4 — stats_2026-12-07T18-11-11-156Z.jpg : Exercice 4 — tableau de contingence et fréquences
+
+# Exercice 4
+
+## Partie 1 : Tableau de contingence
+
+| | 1 | 2 | total |
+|---|---|---|---|
+| Ouvrier quali | 10 | 5 | 15 |
+| Ouvrier non quali | 3 | 11 | 14 |
+| Employé | 9 | 9 | 18 |
+| Prof° intermédiaire | 18 | 2 | 20 |
+| Cadre | 7 | 3 | 10 |
+| **Total** | **69** | **31** | **100** |
+
+**Effectifs** (histogramme en bâtons, légende **H** / **F**)
+
+## Partie 2 :
+
+- **fij = mij / m**
+- **mij = mijH + mijF**
+- **fij = (mijH + mijF) / m**
+## Page 1 — stats_2026-12-07T18-11-15-578Z.jpg : Moyenne, variance et histogramme (Partie 2–3)
+
+**2.b) Moyenne**
+
+$$\bar{z} = \frac{1}{n}\sum_{i=1}^{p} m_i n_i \quad \text{avec} \quad (0\times64 + 1\times60 + 2\times15 + \ldots + 9\times1) = 3{,}93$$
+
+$$\bar{z} = \frac{1}{100}(0\times64 + 1\times60 + 2\times15 + \ldots + 9\times1) = 3{,}93$$
+
+- $\bar{z}_M = 3{,}39$
+- $\bar{z}_F = 5{,}13$
+
+$$\bar{z} = \frac{69 \times \frac{234}{66} + 31 \times \frac{159}{31}}{100} \quad (\text{car } \bar{z} = \frac{m_A \bar{z}_A + m_F \bar{z}_F}{m})$$
+
+**2.d) Variance**
+
+$$s_a^2 = \left(\frac{1}{n}\sum_{i=1}^{p} m_i n_i a_i^2\right) - \bar{z}^2$$
+
+$$= \frac{1}{69}\left(4403 + 9212 + 23\times2^2 + \ldots + 0\times9^2\right) - \left(\frac{38}{23}\right)^2 = \frac{17832}{4761} \approx 3{,}7455$$
+
+$$s_p^2 = \frac{4014}{961} \approx 4{,}112$$
+
+- $s^2$ = **moyenne des variances de groupe** :
+$$s^2 = \frac{1}{n}\left(m_A s_A^2 + m_F s_F^2\right) + \frac{1}{n}\left(m_A(\bar{y}_A - \bar{y})^2 + m_F(\bar{y}_F - \bar{y})^2\right)$$
+- $s^2 = 11{,}5251$
+- $s \approx 2{,}127$
+
+*(marge gauche, en rouge : « À reprendre »)*
+
+**Partie 3 — Densité d'effectif — 3)a) Histogramme**
+
+Histogramme dessiné à la main : axe vertical gradué de 5 à 30, axe horizontal avec les classes [50 000 ; 70 000[ jusqu'à [300 000 ; 350 000[.
+
+*(mot « Interprétation » en marge droite)*
+
+---
+
+## Page 2 — stats_2026-12-07T18-11-20-012Z.jpg : Tableau des effectifs, hauteurs et fonction de répartition empirique
+
+| Classe $]a_{i-1}\,;\,a_i]$ | $n_i$ | $h_i$ | $N_i$ (cumul) | $F_i$ (cumul) |
+|---|---|---|---|---|
+| ]50 000 ; 70 000] | 6 | 6 | 6 | 6 |
+| ]70 000 ; 80 000] | 16 | 16 | 22 | 22 |
+| ]80 000 ; 90 000] | 20 | 20 | 42 | 42 |
+| ]90 000 ; 100 000] | 20 | 20 | 62 | 62 |
+| ]100 000 ; 125 000] | 9 | 3,6 | 71 | 71 |
+| ]125 000 ; 150 000] | 16 | 6,4 | 87 | 87 |
+| ]150 000 ; 200 000] | 5 | 1 | 92 | 92 |
+| ]200 000 ; 250 000] | 4 | 0,8 | 96 | 96 |
+| ]250 000 ; 300 000] | 4 | 0,4 | 100 | 100 |
+
+**Hauteur de classe :**
+$$h_i = \frac{n_i \times 10\,000}{a_i - a_{i-1}} \qquad h_1 = \frac{6 \times 10\,000}{12\,000} = 5$$
+
+**Fonction répartition empirique :**
+$$\forall a \in \mathbb{R}, \quad F(a) = \text{nb d'observations} \leq a$$
+
+Polygone des fréquences cumulées (courbe en S tracée à la main, seuil 0,5 en pointillés ; axe des abscisses : 50, 70, 80, 90, 100, 150, 200, 250, 300, 360 en milliers).
+
+- **Médiane** : $\tilde{a} = Q_2 = 90\,000$
+- $\tilde{a}$ signifie $F(\tilde{a}) = 0{,}5$
+- Interprétation graphique : $\tilde{a}$ est dans l'intervalle $]90\,000\,;\,100\,000[$
+- Par le tableau :
+  - $F(90\,000) = 0{,}42 < 0{,}5 \Rightarrow \tilde{a} \in ]90\,000\,;\,100\,000[$
+  - $F(100\,000) = 0{,}62 > 0{,}5$
+
+## Page 3 — stats_2026-12-07T18-11-24-414Z.jpg : Interpolation linéaire de la médiane et moyenne par le tableau
+
+**Par interpolation linéaire** : trouver l'équation de la droite
+$A(90\,000\,;\,0{,}42)$ et $B(100\,000\,;\,0{,}62)$
+
+$$a = \frac{y_B - y_A}{x_B - x_A} = \frac{0{,}62 - 0{,}42}{100\,000 - 90\,000} = \frac{0{,}2}{10\,000}$$
+
+$$y = ax + B \quad \begin{cases} 0{,}42 = a \times 90\,000 + B \\ 0{,}62 = a \times 100\,000 + B \end{cases}$$
+
+On remplace $a$ par $\frac{0{,}2}{10\,000}$ :
+$$B = 0{,}42 - 90\,000a = -1{,}38$$
+$$y = \frac{0{,}2}{10\,000}x - 1{,}38$$
+
+- $\tilde{a} = 0{,}5$ : $\quad 2\times10^{-4} \times x - 1{,}38 = 0{,}5$
+- $x = \dfrac{0{,}5 + 1{,}38}{2} \times 10^5 \approx 94\,000$
+
+**Par le tableau 3 — moyenne :**
+$$\bar{x} = \frac{1}{m}\sum_{i=1}^{m} m_i x_i \quad \text{où } G_i \text{ est le centre de l'intervalle } ]a_{i-1}\,;\,a_i]$$
+
+$$\bar{x} = \frac{15\times75\,000 + 2\times95\,000 + \ldots + 225\,000\times4}{100} \approx 112\,815$$
+
+**Tableau 1 :**
+$$\sum_{i=1}^{100} y_i = 11\,328{,}4 \qquad y_i = \frac{n_i x_i}{100}$$
+$$\bar{x} = \frac{1}{100}\sum y_i = 113{,}284 = \bar{x}$$
+
+## Page 4 — stats_2026-12-07T18-11-28-869Z.jpg : Déciles et quartiles (3)c
+
+**3)c — Déciles et quartiles**
+- $Q_1 = 0{,}25$
+- $Q_2 = \tilde{a} = 0{,}5$
+- $Q_3 = 0{,}75$
+
+- 1er décile $= q_{0,1}$
+- Dernier décile $= q_{0,9}$
+
+**Formule :**
+$$q_d = (1-d)\,a_i + d\,a_{i+1}$$
+
+- $q_{0,1} = F(73\,000)$
+  - $q_{0,1} = (1-0{,}1)\times73\,000 + 0{,}1\times73\,500$
+  - $q_{0,1} = 0{,}9\times73\,000 + 0{,}1\times73\,500$
+  - $q_{0,1} = 73\,050$
+
+- $q_{0,9} = (1-0{,}9)\times160\,000 + 0{,}9\times170\,000$
+  - $q_{0,9} = 0{,}1\times160\,000 + 0{,}9\times170\,000$
+  - $q_{0,9} = 16\,000 + 153\,000$
+  - $q_{0,9} = 170\,000$
+## Page 1 — stats_2026-12-07T18-11-33-291Z.jpg : Liaison entre 2 variables quantitatives
+
+# 2) Liaison entre 2 variables quantitatives
+
+**Soit**
+- **X** une variable quanti dont on connaît m valeurs (a₁, …, aₘ) (1 colonne)
+- **Y** ……… (y₁, …, yₘ) (1 colonne)
+
+## a) Diagramme de dispersion
+
+**Représentation graphique du nuage de points** (a₁, y₁), …, (aₘ, yₘ)
+
+**Exemple :** X = taille, Y = poids
+
+- Axe vertical : Y (poids) — graduations 50, 60, 70, 80
+- Axe horizontal : X (taille) — graduations 150, 160, 170, 180
+- Nuage de points en croix, avec deux points encerclés ① et ② dans la partie haute (poids ≈ 75–80)
+
+> (Pour faire des stats sur mon ordinateur, on utilise **R** et **RStudio**)
+
+## b) Indice de corrélation linéaire entre X et Y
+
+- s²ₓ = (1/m) Σᵢ₌₁ (aᵢ − āₘ)² = (1/m) Σ aᵢ² − ā²  [partiellement masqué — ombre]
+- **Cov** : (1/m) Σ (aᵢ − ā)(yᵢ − ȳ)  [illisible — ombre]
+- r = …  [illisible — ombre]
+
+---
+
+## Page 2 — stats_2026-12-07T18-11-37-719Z.jpg : Remarques sur covariance et corrélation, régression linéaire simple
+
+## Remarques sur la covariance :
+
+- **Cov(X, X)** = (1/m) Σᵢ₌₁ (aᵢ − āₘ)² = **s²ₓ** (variance)
+- La **covariance est sensible aux échelles de mesure**.
+
+**Exemple :** X = taille (cm)
+- → X′ = 10X
+- → Cov(X′, Y) = Cov(10X, Y) = **10 Cov(X, Y)**
+
+## Remarques sur la corrélation empirique
+
+- Cet indice est **invariant par changement d'échelle**
+
+**Exemple :**
+- ρ(X′, Y) = ρ(10X, Y)
+- = Cov(10X, Y) / (s₁₀ₓ · sᵧ)
+- = **Cov(X, Y) / (sₓ · sᵧ)**
+
+## c) Régression linéaire simple
+
+Si les variables **X** et **Y** sont « suffisamment » corrélées, on peut ajuster une **droite de régression** au nuage de points.
+
+**Idée :** y = ax + b  [schéma d'un nuage de points avec une droite ajustée — en partie masqué par l'ombre]
+
+---
+
+## Page 3 — stats_2026-12-07T18-12-04-420Z.jpg : Droite des moindres carrés et interprétation des coefficients
+
+On cherche la droite **y = ax + b** qui « ajoute » au mieux le nuage de points, c'est-à-dire qui **minimise la somme des carrés des résidus** : on cherche donc **a** et **b** tels que
+
+$$\sum_{i=1}^{m} \left(y_i - [ax_i + b]\right)^2 = \text{Somme des carrés des résidus soit minimum}$$
+
+On peut montrer que les solutions de ce problème d'optimisation sont :
+
+$$\hat{a} = \frac{\text{Cov}(X, Y)}{s_x^2}$$
+
+$$\hat{b} = \bar{y} - \frac{\text{Cov}(X, Y)}{s_x^2} \cdot \bar{x}$$
+
+## Interprétation des coefficients
+
+- **pente â** : quand x augmente d'une unité, en moyenne y augmente de **â** unités
+- **ordonnée à l'origine b̂** : c'est la **valeur moyenne de y** lorsque **x = 0**

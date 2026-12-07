@@ -2557,3 +2557,569 @@
 - [ ] Elle augmente
 - [ ] Elle est inchangée
 - [ ] Elle devient nulle
+
+---
+
+## Session 2026-12-07 — nouvelles photos (paquets probas-p1 à probas-p6)
+
+## Page 1 — probas_2026-12-07T18-13-39-025Z.jpg : Probabilités — définitions générales
+
+# Probabilités
+
+- **Théorie proba** = phénomènes aléatoires
+  - ex : une chance sur 6 d'avoir un 6 → Phénomènes aléatoires → **Probas**
+- **Stat** : traitement d'observations
+  - **2 branches** :
+    - **descriptive** (calcul moyenne, %, graphiques)
+    - **inférentielle** (tirer des conclusions sur une pop à partir d'un échantillon)
+  - Ex : on lance 10 fois un dé et on a 8 fois 6 → « le dé est-il truqué ? »
+
+## Cours :
+
+- **Probabilités discrètes** :
+  - on lance un dé équilibré
+  - on lance une pièce jusqu'à pile
+- **Probabilités continues** : un générateur renvoie un réel dans ]0 ; 1[
+
+- Ω₁ = {1, 2, 3, 4, 5, 6} ; card(Ω₁) = 6
+- Ω₂ = {(P,P), (P,F), (F,P), … , (P,…,P,F)} ∪ {(P,…,P,P)}
+- Proba de jamais avoir Pile = 0
+
+## Page 2 — probas_2026-12-07T18-13-43-439Z.jpg : Dénombrable vs discret
+
+- Ω₃ = ]0 ; 1[
+- **Ω₂ est dénombrable** alors que **Ω₃ ne l'est pas**
+- Un ensemble est **dénombrable** si on peut le compter c'est-à-dire **représenter tous ses éléments sous la forme d'une suite**
+- Un ensemble E est **discret** s'il est dénombrable
+
+## Page 3 — probas_2026-12-07T18-13-47-813Z.jpg : Exercice 1.1 — parties d'un ensemble
+
+### Exercice 1.1
+
+**a)** Ω = ensemble des résultats possibles
+
+- Ω = {R, V, B, RVB}
+- nb d'éléments = **Card(Ω)** = 4
+- partie de Ω = sous-ensemble
+- Exemples : {R,V}, {R,V,B}
+- **L'ensemble** de toutes les **parties** de Ω se note **P(Ω)**
+- On peut former **2^m** parties à partir d'un ensemble à m éléments
+
+  card(**P(Ω)**) = 2⁴ = **16**
+
+- Le nombre de parties à k éléments d'un ensemble à m éléments vaut le nb de façons de choisir k éléments parmi m = $\binom{m}{k}$
+
+  $\binom{m}{k} = \dfrac{m!}{k!(m-k)!}$
+
+  Ici $\binom{4}{2} = \dfrac{4!}{2! \cdot 2!} = 6$
+
+  Card P(Ω) = $\binom{m}{0} + \binom{m}{1} + \dots + \binom{m}{m}$
+
+## Page 4 — probas_2026-12-07T18-13-52-216Z.jpg : Binôme de Newton & exemple du dé à 4 issues
+
+### Binôme de Newton :
+
+$$(a+b)^m = \sum_{k=0}^{m} \binom{m}{k} a^k b^{m-k}$$
+
+- Ω = {R, V, B, RVB}
+- P(Ω) = {∅, {R}, {V}, {B}, {RV}, {RB}, {VB}, {RVB}, …}
+- On suppose que le dé est équilibré :
+
+  P({R}) = P({V}) = P({B}) = P({RVB})
+
+- **E₁** : « on obtient la couleur rouge » = {R, RVB}
+
+  P(E₁) = 2/4
+
+- **E₂** : « on obtient la couleur rouge et verte » = {RVB}
+- **E₃** : « au moins 2 couleurs » = {R, V, B}
+- **E₄** : « 2 couleurs » = ∅
+
+**e)** Arbre de probabilités (2 tirages) :
+
+```
+        ┌── 1/2 ──> F
+   P₁ ──┤
+        ├── 1/4 ──> F        1er tirage
+   P₂ ──┤
+        ├── 1/8 ──> F        2ème tirage
+   P₃ ──┘
+```
+## Page 1 — probas_2026-12-07T18-13-56-595Z.jpg : Probabilités conditionnelles (3 pièces)
+
+- **Card(Ω) = 9**
+
+- **P₁** : « On a sélectionné la première pièce »
+  - = {(P₁,F,F), (P,F,P), (P₁,P,F), (P₁,P,P)}
+
+- **E** : « On a obtenu 2 faces d'affilée »
+  - = {(P₁,F,F), (P₂,F,F), (P₃,F,F)}
+
+- **P(E)** = 1/3 × 1/2 × 1/2 + 1/3 × 2/3 × 2/3 + 1/3 = **61/108**
+
+- **F₁ et F₂ indépendants** : P_F₁(F₂) = P(F₂)
+  - F₁ = face 1ᵉʳ lancé
+  - F₂ = face 2ᵉ lancée
+
+- **P(F₁ ∩ F₂)** = 61/108
+
+- **P(F₁)** = 1/3 × 1/2 + 1/3 × 2/3 + 1/3 = **13/18**
+
+- **P_F₁(F₂)** = P(F₁∩F₂) / P(F₁) = (61/108) / (13/18)
+
+- F₁ et F₂ **pas indépendants**
+
+---
+
+## Page 2 — probas_2026-12-07T18-14-00-972Z.jpg : Exercice 1.2 — Lancer de 2 dés
+
+### Exercice 1.2
+On jette 2 dés.
+
+**a)** Ω = ensemble des 36 couples (1,1), (1,2), …, (6,6) — tableau 6×6
+
+- **Card(Ω) = 36**
+
+**b)**
+- ~~A = « au moins 1 des résultats est > 3 »~~ (barré)
+- **A** = « les 2 résultats ≤ 3 »
+- **B** = « Somme impaire »
+
+**c)**
+- Card A = 27
+- Card B = 18
+- Card(A∩B) = 14
+- Card(A∪B) = 31
+
+- **P(A∪B)** = P(A) + P(B) − P(A∩B)
+
+- Est-ce que les événements A et B sont indépendants ?
+  - P(A∩B) = P(A) × P(B)
+  - ou P_A(B) = P(B)
+  - ou P_B(A) = P(A)
+
+---
+
+## Page 3 — probas_2026-12-07T18-14-05-399Z.jpg : Exercice 1.2 (suite) — Indépendance et loi de la somme
+
+- **P(A∩B)** = 14/36 ≈ **0,389**
+- **P(A)** = **0,75**
+- **P(B)** = **0,5**
+- **P(A) × P(B)** = **0,375**
+- **P(A∩B) ≠ P(A) × P(B)**
+
+→ **A et B ne sont pas indépendants** alors
+
+**d)** Loi de probabilité de la somme :
+
+| p (somme) | Card Aᵢ | P(Aᵢ) |
+|:---:|:---:|:---:|
+| 2 | 1 | 1/36 |
+| 3 | 2 | 2/36 |
+| 4 | 3 | 3/36 |
+| 5 | 4 | 4/36 |
+| 6 | 5 | 5/36 |
+| 7 | 6 | 6/36 |
+| 8 | 5 | 5/36 |
+| 9 | 4 | 4/36 |
+| 10 | 3 | 3/36 |
+| 11 | 2 | 2/36 |
+| 12 | 1 | 1/36 |
+
+- **B₁** = « la somme est ≤ i »
+- **B₂** = A₂
+- **B₃** = A₂ ∪ A₃
+- **B₁₂** = Ω
+
+---
+
+## Page 4 — probas_2026-12-07T18-14-09-795Z.jpg : Exercices 1.3 et 1.4 — Réunion de 3 événements et « privé de »
+
+### Exercice 1.3
+
+**P(A∪B∪C)** = P(A) + P(B) + P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C)
+
+- Schéma de Venn (Ω, A, B, C)
+- P(A∪B∪C) = P(A)+P(B)+P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C) car on l'a mis 3 fois et enlevé 3 fois
+
+### Exercice 1.4
+
+- **E₁** : A et B sont réalisés
+  - Schéma : Ω contenant A, B, C, avec A∩B hachuré
+
+- **Rappel** : « A privé de B » = A − B ou A\B
+  - = **A ∩ B̄**
+  - Schéma de Venn (A et B, partie A seule hachurée)
+  - **P(A\B)** = P(A) − P(A∩B)
+
+- **E₁ = (A∩B) \ C**
+- **P(E₁)** = P(A∩B) − P(A∩B∩C)
+## Page 1 — probas_2026-12-07T18-16-48-082Z.jpg : Formulaire de probabilités (notes manuscrites)
+
+# Probas
+
+**Opérations sur les ensembles** (schémas de Venn) :
+
+- **A \ B** (différence) : partie de A privée de B (hachurée)
+- **A Δ B** (différence symétrique) : parties de A et B hors intersection (hachurées)
+- **A ∪ B** (union) : intersection seule représentée
+
+**Propriétés** :
+
+- A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)
+- Lois de **De Morgan** :
+  - $\overline{A \cup B} = \bar{A} \cap \bar{B}$
+  - $\overline{A \cap B} = \bar{A} \cup \bar{B}$
+
+**Formules de probabilités** :
+
+- P(Ā) = 1 − P(A)
+- P(A ∪ B) = P(A) + P(B \ A)
+- **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**
+- Si P(A ∩ B) = P(A) × P(B) alors **c'est indépendant**
+- **Indépendance mutuelle** : P(A ∩ B ∩ C) = P(A) × P(B) × P(C) [exemple noté : = 1/8]
+
+## Page 2 — probas_2026-12-07T18-17-01-895Z.jpg : Formule de la probabilité d'une union (note manuscrite)
+
+$$P(V_1 \cup V_2 \cup V_3 \cup V_4) = P(V_1) + P(V_2 | V_1)\cdot P(V_3)\cdot P(V_4 | V_2)\cdot P(V_4)\cdot(V_1 \cup V_2 \cup V_3)$$
+
+[formule écrite telle quelle sur la page — notation manuscrite]
+
+## Page 3 — probas_2026-12-07T18-17-06-572Z.jpg : TD Probabilités n°1 (page 1, exercices 1.1 à 1.5)
+
+# PROBABILITÉS : TD N° 1
+
+**Exercice 1.1.** — Décrire l'espace Ω des événements élémentaires pour les expériences aléatoires suivantes :
+
+a) On lance un dé à quatre faces, l'une étant rouge, la seconde verte, la troisième bleue, et la quatrième présentant les trois couleurs. On demande de plus de décrire l'ensemble des parties de Ω. Quelle est la probabilité associée à cette expérience. Calculer les probabilités d'obtenir la couleur rouge, la couleur rouge et la couleur verte, deux couleurs au moins, deux couleurs exactement ?
+
+b) Une urne contient 3 boules numérotées 1 à 3. On tire des boules de cette urne, une à une, en remettant à chaque fois la boule tirée dans l'urne, jusqu'à ce qu'on tire une boule qu'on avait déjà tirée auparavant. Décrire l'ensemble Ω de tous les tirages possibles. Quel est le cardinal de cet ensemble ? Combien cet ensemble comporte-t-il de parties ?
+
+c) On considère l'urne du (b). On tire des boules de cette urne une à une avec remise, jusqu'à obtenir 1 ou 2 (on arrête alors les tirages). Décrire l'ensemble de tous les résultats possibles de cette expérience. Ecrire l'événement A = "il faut au plus sept tirages pour obtenir 1 ou 2", B = "on obtient 1 ou 2 au plus tôt au quatrième coup".
+
+d) On considère l'urne du (b). On tire des boules de cette urne une à une avec remise, jusqu'à obtenir une boule portant un numéro supérieur ou égal à la précédente. Décrire l'ensemble de tous les résultats possibles de cette expérience. Ecrire l'événement A = "l'expérience s'arrête au bout de deux tirages", B = "la dernière boule tirée est la boule n°1".
+
+e) On dispose de trois pièces de monnaies. L'une est équilibrée, la deuxième a deux fois plus de chances de tomber sur face que sur pile, et la troisième pièce a deux côtés face. Décrire Ω (et les événements demandés) pour :
+- On sélectionne une des trois pièces et on la lance deux fois de suite. Décrire les événements "on a obtenu face deux fois de suite", "on a sélectionné la première pièce", "on a sélectionné la troisième pièce".
+- On sélectionne une des trois pièces et on la lance (une seule fois), puis on recommence la même opération depuis le début. Décrire les événements "on a obtenu face deux fois de suite", "on a lancé la même pièce les deux fois".
+
+**Exercice 1.2.** — On jette deux dés.
+
+a) Quel est l'ensemble Ω des événements élémentaires associé à cette expérience ?
+
+b) Quelles sont les parties de cet ensemble correspondant aux événements suivants :
+- A : "Au moins l'une des marques est supérieure à 3"
+- B : "La somme des deux marques est impaire"
+
+c) Calculer le cardinal des événements A, B, A ∩ B et A ∪ B.
+
+d) Soit Aᵢ, 2 ≤ i ≤ 12 l'événement "la somme est égale à i". Calculer #Aᵢ, ∀i. On remarquera que #Aᵢ = #A₁₄₋ᵢ. Même question avec Bᵢ = "la somme est inférieure ou égale à i".
+
+**Exercice 1.3.** — Démontrer que
+
+$$P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(A \cap C) - P(B \cap C) + P(A \cap B \cap C)$$
+
+**Exercice 1.4.** — Soient A, B, C trois événements.
+
+a) Exprimer les événements suivants en fonction de A, B, C :
+- E₁ : seuls A et B sont réalisés.
+- E₂ : deux événements au plus sont réalisés.
+- E₃ : au moins un événement est réalisé.
+- E₄ : aucun des trois événements n'est réalisé.
+- E₅ : deux événements exactement sont réalisés.
+- E₆ : seul A est réalisé.
+- E₇ : deux événements au moins sont réalisés.
+- E₈ : un seul des événements A et B est réalisé.
+- E₉ : un seul des événements est réalisé.
+- E₁₀ : les trois événements sont réalisés.
+
+b) Exprimer en fonction de P(A), P(B), P(C), P(A∩B), P(A∩C), P(B∩C) et P(A∩B∩C) la probabilité des événements précédents.
+
+**Exercice 1.5.** — On souhaite disposer quatre ouvrages, dont deux sont constitués de trois volumes, et deux autres de quatre volumes chacun, (soit au total 14 livres) sur une étagère. De combien de manières peut-on le faire pour que les volumes d'un même ouvrage restent groupés (mais pas forcément dans l'ordre) ?
+
+## Page 4 — probas_2026-12-07T18-17-10-999Z.jpg : TD Probabilités n°1 (page 2, exercices 1.6 à 1.14)
+
+**Exercice 1.6.** — Une urne contient n boules discernables. On effectue p tirages avec remise. Quelle est la probabilité pour qu'une boule donnée apparaisse au moins une fois ? Même question pour des tirages sans remise.
+
+**Exercice 1.7.** — On répartit p boules discernables entre n boîtes discernables. Quelle est la probabilité pour qu'il n'y ait pas de boîte contenant plus d'une boule ? Quelle est la probabilité pour que r personnes aient leur anniversaire des jours différents de l'année ? Quelle est la probabilité pour que 7 personnes prenant un ascenseur qui dessert 10 étages se rendent à des étages différents ?
+
+**Exercice 1.8.** — Au poker, une main se compose de 5 cartes tirées parmi 52. Calculer la probabilité d'obtenir : 1) une paire de roi, 2) une paire de roi et une paire d'as, 3) un full (i.e. un brelan plus une paire), 4) au moins une carte de chaque couleur.
+
+**Exercice 1.9.** — Une urne contient n boules discernables entre elles. On effectue r tirages avec remise. On demande la probabilité pₖ pour qu'une boule donnée sorte exactement k fois.
+
+**Exercice 1.10.** — On dispose de a lettres A et de b lettres B ; avec ces n = a + b lettres, on écrit un mot, par exemple *AAABAABBAB…B*. Combien de mots distincts peut-on former ? Généraliser au cas où on dispose de k lettres avec des fréquences rᵢ. Combien d'anagrammes peut-on former avec les lettres du mot ARRANGEMENT ? De combien de manières peut-on répartir 18 personnes en 3 équipes de 6 ? Deux personnes souhaitent se retrouver dans la même équipe. Quelle est la probabilité que leur souhait se réalise ?
+
+**Exercice 1.11.** — On revient au problème des anniversaires. On a donc un groupe de r personnes et on cherche la probabilité pour que deux d'entre elles aient leur anniversaire le même jour. On décide de procéder de manière anonyme : les personnes ne sont pas discernables entre elles. Déterminer le nombre de façons de répartir les dates anniversaires de ces personnes de sorte que deux personnes n'aient jamais leur anniversaire le même jour et calculer la probabilité.
+
+**Exercice 1.12.** — Soient A₁, …, Aₙ des parties finies d'un ensemble Ω. Démontrer (par récurrence) que
+
+$$\#[A_1 \cup \ldots \cup A_n] = \sum_i \#A_i - \sum_{i<j} \#[A_i \cap A_j] + \ldots + (-1)^{n-1}\,\#[A_1 \cap \ldots \cap A_n]$$
+
+(égalité de **Poincaré** ou **principe d'inclusion/exclusion**).
+
+**Exercice 1.13.** — On trace des "chemins" sur une feuille de papier quadrillé de la manière suivante : on part du point (0,0) ; on dispose d'une pièce qu'on lance : si on obtient "pile", on relie le point (0,0) au point (1,−1) (diagonale descendante) et si on obtient "face", on relie le point (0,0) au point (1,1) (diagonale montante). On procède ainsi 12 fois de suite, reliant le point (n,p) au point (n+1, p−1) en cas de "pile", et reliant le point (n,p) au point (n+1, p+1) en cas de "face".
+
+Tracer un exemple d'un tel chemin. Quel chemin se situe au dessus de tous les autres ? Quel chemin se situe en dessous de tous les autres ?
+Quel est le nombre total de chemins distincts qui peuvent être tracés de cette façon ?
+Quel est le nombre de chemins qui arrivent à une ordonnée de +8 ? Quelle est la probabilité qu'un chemin arrive à une ordonnée de +8 ?
+Mêmes questions si on part du point (0,2) au lieu du point (0,0).
+
+**Exercice 1.14.** — On tire sans remise 16 boules d'une urne en contenant 24, numérotées de 1 à 24. Quelle est la probabilité que la dernière boule tirée porte un numéro supérieur à celle tirée en premier ? Quelle est la probabilité qu'on tire les 16 boules selon un ordre croissant ? Mêmes questions dans le cas de tirages avec remise. On distinguera les cas "numéro strictement supérieur" et "supérieur ou égal" ainsi que "strictement croissant" et "croissant au sens large".
+## Page 1 — probas_2026-12-07T18-17-15-456Z.jpg : Événements sur 3 ensembles (diagrammes de Venn)
+
+- **E₂** : $\overline{A \cap B \cap C}$ (hachuré : tout sauf le centre)
+- **E₃** : $A \cap B \cap C$ (petite zone centrale hachurée)
+- **E₄** : $\overline{A \cup B \cup C}$, avec $P(\overline{E_4}) = 1 - P(E_3)$ — hmm, noté tel quel : **E₄ = 1 − P(E₃)** (zone extérieure hachurée)
+- **E₅** : $(A \cap B) \setminus C \;\cup\; (A \cap C) \setminus B \;\cup\; (B \cap C) \setminus A$
+
+  $$P(E_5) = P(A \cap B) + P(A \cap C) + P(B \cap C) - 3\,P(A \cap B \cap C)$$
+
+- **E₆** : « seulement A » (seule la zone A hors des autres ensembles)
+
+## Page 2 — probas_2026-12-07T18-17-19-901Z.jpg : Événements élémentaires sur A, B, C (suite)
+
+Zone hachurée = $A \cap B$ privé de $C$ :
+
+$$= A \cap \overline{B} \cap \overline{C} = A \setminus (B \cup C)$$
+$$= P(A) - P(A \cap B) - P(A \cap C) + P(A \cap B \cap C)$$
+
+- **E₇** : $A \cap B \cap C$ (centre uniquement)
+- **E₈** : $A \cap B \setminus C$ (intersection A∩B sans C, hachurée)
+- **E₉** : $\big[A \setminus (B \cup C)\big] \;\cup\; \big[B \setminus (A \cup C)\big]$ (A et B hachurés sauf leurs intersections avec C)
+
+## Page 3 — probas_2026-12-07T18-17-24-334Z.jpg : Dénombrement — tirages parmi n boules
+
+### Exercice 1.5
+Tirage parmi **n boules** :
+- avec remise / sans remise
+- simultanément ou non
+
+- **Arrangement avec répétition** = $n^p$
+- **Arrangement sans remise** = $\dfrac{m!}{(m-p)!}$
+- **Combinaison sans remise, sans ordre** = $\dfrac{m!}{p!\,(m-p)!}$
+- **Combinaison avec remise** = $\binom{m+p-1}{p}$
+
+### Exercice 1.6
+- Dénombrement : arrangement avec répétition, $\#\Omega = m^p$
+- **A** = « la boule n°1 apparaît au moins une fois »
+- **Ā** = « la boule n°1 n'apparaît pas »
+
+$$P(\overline{A}) = \frac{(m-1)^p}{m^p} = \left(1 - \frac{1}{m}\right)^p$$
+$$P(A) = 1 - P(\overline{A})$$
+
+## Page 4 — probas_2026-12-07T18-17-28-771Z.jpg : Application — répartition de boules dans des boîtes
+
+On place **p boules numérotées** parmi **m boîtes**, dans un meuble à tiroirs : **au plus une boule/boîte**.
+
+- $\#\Omega = m^p$, avec $p \leq m$
+- **A** = « les boules sont dans des boîtes différentes » ≡ « il y a au plus 1 boule/boîte »
+
+$$\#A = A_m^p = \frac{m!}{(m-p)!}$$
+$$P(A) = \frac{\#A}{\#\Omega} = \frac{A_m^p}{m^p}$$
+
+### 1ʳᵉ application : problème des anniversaires
+- **365 boîtes** (jours), **n personnes** = m
+
+- **A** = « pas 2 anniversaires le même jour »
+
+$$P(A) = \frac{\#A}{\#\Omega} = \frac{A_{365}^n}{365^n} = \frac{365}{365} \times \frac{364}{365} \times \cdots \times \frac{(365 - n + 1)}{365}$$
+## Page 1 — probas_2026-12-07T18-17-33-260Z.jpg : Exercice 10 — Dénombrement (arrangements avec répétition)
+
+**Exercice 10 :**
+
+On dispose de **a** lettres Ⓐ et **b** lettres Ⓑ, avec **m = a + b** :
+
+- { a (A)
+- { b (B)
+
+Schéma : m boîtes (1, 2, …, m), 1 boule / boîte
+
+- **#Ω** : nb de façons de placer les Ⓐ = C(m, a) = (m choose a)
+- × nb de façons de placer les Ⓑ = C(m−a, b) = ((m−a) choose b)
+- Ⓒ : C(m−a−b, c) = C(0, c) = 1 = C(b, b) = 1
+
+Formules :
+
+- #Ω = C(m, a) = m! / (a! (m−a)!)
+- **#Ω = m! / (a! b! c! … n₁! n₂! … nₖ!)**  ← **coefficient multinomial**
+
+Vérification :
+
+- #Ω = C(m, a) × C(m−a, b) = m! / (a! b! c!)
+
+**Application — ARRANGEMENT** avec m = 11 lettres : 2A 2R 2N 2E 1G 1M 1T
+
+- #Ω = 11! / (2! 2! 2! 2! 1! 1! 1! 1!) = 11!/16 = **2 494 800**
+
+**3) a.** avec m = 18 lettres : 6V 6B 6S
+
+- #Ω = 18! / (6! 6! 6!) ≈ **17 M**
+
+---
+
+## Page 2 — probas_2026-12-07T18-17-37-709Z.jpg : Exercice (suite) — Probabilité que 2 personnes soient dans la même équipe
+
+**b)** 2 personnes souhaitent être dans la même équipe
+
+- Personne 1 / Personne 2
+
+Événements :
+
+- V₁ : personne 1 → équipe verte ; B₁ : … ; S₁ : …
+- V₂ : personne 2 → équipe verte ; B₂ : … ; S₂ : …
+
+**A** : les 2 personnes sont dans la même équipe
+
+$$P(A) = P(V_1 \cap V_2) + P(B_1 \cap B_2) + P(S_1 \cap S_2)$$
+
+$$= P(V_2/V_1) \cdot P(V_1) + P(B_2/B_1) \cdot P(B_1) + P(S_2/S_1) \cdot P(S_1)$$
+
+avec P(V₂/V₁) = P(B₂/B₁) = P(S₂/S₁) = **1/3**
+
+$$= \frac{5}{17}$$
+
+---
+
+## Page 3 — probas_2026-12-07T18-17-42-135Z.jpg : Exercice 8 — Probabilités conditionnelles (vaccination / maladie)
+
+**Exercice 8 :**
+
+- **V** : la personne est vaccinée
+- **V̄** : la personne n'est pas vaccinée
+- **M** : la personne est malade
+- **M̄** : la personne n'est pas malade
+
+Rappel notation : P(A/B) = P_B(A)
+
+Données :
+
+- P(V) = 1/4,  P(V̄) = 3/4
+- P_V(M) = 2/5
+- P_V(M) = 1/12,  P_V̄(M) = 11/12
+
+**Arbre de probabilités :**
+
+- V (1/4) → M (1/12), M̄ (11/12)
+- V̄ (3/4) → M, M̄
+
+Calculs :
+
+- P(M ∩ V) = 1/4 × 1/12 = **1/48**
+- 1/4 × 7/12 = P(M) × 1/5 ⇔ P(M) = 4/8  [illisible partiellement]
+- 13/4 × P(M|V̄) = P(M) × 4/15 = 4/48 ⇔ 4/3
+- **P(M|V̄) = 1/9**
+
+Deuxième arbre (formule des probabilités totales sur M / M̄ avec branches V à 1/5 et V̄ à 2/5, P_V(M), P_V̄(M)).
+
+**Exercice 9 :**
+
+- **F** : la personne est une Femme
+- **H** : la personne est un Homme
+- **A** : la personne a pris le traitement A
+- **B** : la personne a pris le traitement B
+
+---
+
+## Page 4 — probas_2026-12-07T18-17-46-528Z.jpg : Exercice 9 (suite) — Probabilités conditionnelles (guérison)
+
+- **G** : la personne guérit
+- **Ḡ** : la personne ne guérit pas
+
+**Formule des probabilités conditionnelles :**
+
+$$P_B(A|C) = \frac{P_B(A \cap C)}{P_B(C)}$$
+
+$$\frac{P(A \cap B \cap C)}{P(B \cap C)} = P(A | B \cap C)$$
+
+**Formule des probabilités totales :**
+
+- P(G ∩ A) = P(G ∩ A ∩ F) + P(G ∩ A ∩ H) = **0,3**
+
+**Application :**
+
+- P(G|A) = P(G ∩ A) / P(A) = 0,3 / 0,5 = **0,6**
+- P(G|B) = **0,25**
+## Page 1 — probas_2026-12-07T18-17-42-135Z.jpg : Probabilités conditionnelles — Exercices 8 et 9
+
+### Exercice 8
+
+- **V** : la personne est vaccinée
+- **V̄** : la personne n'est pas vaccinée
+- **M** : la personne est malade
+- **M̄** : la personne n'est pas malade
+
+$$P(A|B) = P_B(A)$$
+
+Données :
+- P(V) = 1/4 ; P(V̄) = 3/4
+- P_M(V) = 2/5
+- P_V̄(M) = 1/12 ; P_V̄(M̄) = 11/12
+
+Calcul de **P(M | V̄)** :
+
+Arbre de probabilités :
+- 1/4 → V → M (1/12), M̄ (11/12)
+- 3/4 → V̄ → M, M̄
+- P(M̄) branch : P_V̄(M), P_V(M)
+
+$$P(M \cap V) = \frac{1}{4} \times \frac{1}{12} = \frac{1}{48}$$
+
+$$\frac{1}{4} \times \frac{7}{12} = P(M) \times \frac{1}{5} \Rightarrow P(M) = \frac{7}{48}$$
+
+$$\frac{13}{48} \times P(M|\bar{V}) = P(M) \times \frac{4}{5} \Rightarrow \frac{4}{48} \cdot \frac{4}{5}$$
+
+$$P(M|\bar{V}) = \frac{1}{9}$$
+
+### Exercice 9 (début)
+
+- **F** : la personne est une Femme
+- **H** : la personne est un Homme
+- **A** : la personne a pris le traitement A
+- **B** : la personne a pris le traitement B
+
+## Page 2 — probas_2026-12-07T18-17-46-528Z.jpg : Exercice 9 (suite) — Probabilités conditionnelles
+
+- **G** : la personne guérit
+- **Ḡ** : la personne ne guérit pas
+
+$$P_B(A|C) = \frac{P_B(A \cap C)}{P_B(C)}$$
+
+$$\frac{P(A \cap B \cap C)}{P(B \cap C)} = P(A | B \cap C)$$
+
+$$P(G \cap A) = P(G \cap F) + P(G \cap H) = 0{,}3$$
+
+$$P(G|A) = \frac{P(G \cap A)}{P(A)} = \frac{0{,}3}{0{,}5} = 0{,}6$$
+
+$$P(G|B) = 0{,}25$$
+
+## Page 3 — probas_2026-12-07T18-17-50-954Z.jpg : Loi binomiale et fonction de répartition
+
+### Loi binomiale
+
+$$P_1 = P(X = m_1)$$
+
+**Partition d'un dé** : Ω = {1, 2, 3, 4, 5, 6}
+
+- X(ω) = 0 si ω ∈ {2, 4, 6}
+- X(ω) = 1 si ω ∈ {1, 3, 5}
+- X suit une **loi de Bernoulli**
+
+### Fonction de répartition
+
+$$F(m) = \frac{\text{nb obs} \leq a}{m}$$
+
+**Exemple** : nombre de faces en 3 lancers
+
+| k | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| P(S₃ = k) | 1/8 | 3/8 | 3/8 | 1/8 |
+
+$$F_{S_3}(x) = \begin{cases} 0 & \text{si } x < 0 \\ 1/8 & 0 \leq x < 1 \\ 3/8 & 1 \leq x < 2 \\ 4/8 & 2 \leq x < 3 \\ 3/8 + 3/8 = 1 & 3 \leq x \end{cases}$$
+
+Graphe en escalier de F_S₃(x) ( paliers à 1/8, 4/8, 7/8, 1 sur l'axe des x de 0 à 3 ).
+
+## Page 4 — probas_2026-12-07T18-17-55-367Z.jpg : Espérance d'une variable aléatoire
+
+$$E(X) = \sum_{x \in X(\Omega)} x \, P(X = x)$$
+
+**Espérance** : valeur moyenne de la loi de probabilité.

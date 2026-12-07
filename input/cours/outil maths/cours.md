@@ -3341,3 +3341,1263 @@
 - [ ] f atteint L en 0
 - [ ] f est constante égale à L
 - [ ] f coupe toujours y = L
+
+---
+
+## Session 2026-12-07 — nouvelles photos (paquets om-p1 à om-p10)
+
+## Page 1 — outil-maths_2026-12-07T17-53-02-172Z.jpg : Outil maths — Géométrie dans le plan (vecteurs)
+
+# Outil maths
+
+## Géométrie dans le plan :
+
+- **Vecteur** : direction, sens, norme
+
+  - vecteur $\vec{u}$
+  - vecteur $\vec{AB}$ (de A vers B)
+  - **norme** : longueur du segment AB
+
+- $\vec{AA} = \vec{0}$
+- $\vec{AB}$ et $\vec{BA}$ sont **opposés**
+
+- Parallélogramme ABCD : pour dire que ABCD est un parallélogramme, on dit $\vec{AB} = \vec{CB}$ (schéma du quadrilatère A, B, C, D)
+
+- $\vec{u} + \vec{0} = \vec{u}$
+- $\vec{u} \cdot \vec{0} = \vec{0}$
+
+- **Plan** $(O; \vec{i}; \vec{j})$
+- $A(x_A; y_A)$ et $\vec{OA} = x_A\vec{i} + y_A\vec{j}$
+
+- **Longueur** : $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$
+
+*(Intercalaire : STATS / PROBAS)*
+
+## Page 2 — outil-maths_2026-12-07T17-53-06-507Z.jpg : Colinéarité et équation cartésienne d'une droite
+
+- $\vec{u}\begin{pmatrix} u_x \\ u_y \end{pmatrix}$  $\vec{v}\begin{pmatrix} v_x \\ v_y \end{pmatrix}$
+
+- **Colinéarité** : $u_x v_y - u_y v_x = 0$
+
+- **Équation cartésienne** :
+  - $2x - y + 4 = 0$
+  - $ax + by + c = 0$
+
+- Un point $M(x_M; y_M)$ appartient à la droite : $a x_M + b y_M + c = 0$
+
+- **Exemple** : Soient $A(1; 1)$, $B(-2; 3)$, $M(x; y)$
+
+  *(schéma : droite (AB) dans le repère)*
+
+  - $M \in (AB)$ **ssi** $\vec{AB}$ et $\vec{AM}$ sont **colinéaires**
+  - $\vec{AM} = \begin{pmatrix} x-1 \\ y-1 \end{pmatrix}$
+  - $\vec{AB} = \begin{pmatrix} -3 \\ 2 \end{pmatrix}$
+  - $2(x-1) - (-3)(y-1) = 0$
+  - $2x - 3y - 5 = 0$
+
+## Page 3 — outil-maths_2026-12-07T17-53-10-914Z.jpg : Droites — cas particuliers, forme réduite, vecteur directeur
+
+- Si $(AB)$ est **parallèle à l'axe des ordonnées**, alors $\vec{AB}$ est colinéaire à $\vec{j}$, où $(O; \vec{i}; \vec{j})$ est le repère
+  - $\vec{AB} = \begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix}$  $\vec{j} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$
+  - $ax + c = 0$
+
+- <u>**Équation d'une droite parallèle à l'axe des ordonnées**</u>
+
+- Forme réduite :
+  - $y = mx + p$
+  - $y = -\dfrac{a}{b}x - \dfrac{c}{b}$
+  - $m = -\dfrac{a}{b}$  et  $p = -\dfrac{c}{b}$
+
+- **Eoc** (exemple) :
+  - $5y + 2x + 1 = 0$
+  - $5y = -2x - 1$
+  - $y = -\dfrac{2}{5}x - \dfrac{1}{5}$
+
+- $m = \dfrac{y_B - y_A}{x_B - x_A}$  et  $m = -\dfrac{a}{b}$
+
+- **Vecteur directeur** : $\vec{u}\begin{pmatrix} 1 \\ m \end{pmatrix}$ de $y = mx + p$
+
+## Page 4 — outil-maths_2026-12-07T17-53-15-251Z.jpg : Vecteur directeur d'une droite cartésienne + Fonctions (parité)
+
+- $5y + 2x + 1 = 0$
+- dans $D : ax + by + c = 0$
+- **vecteur directeur** $\vec{u} = \begin{pmatrix} -b \\ a \end{pmatrix}$
+- $5y + 2x + 1 = 0$  →  $\vec{u} = \begin{pmatrix} -5 \\ 2 \end{pmatrix}$
+
+- <u>**Fonction : parité, variations, limites, continuité**</u>
+
+- *(schéma : parabole)* $f(x) = x^2$
+
+- **Domaine de déf** : $D_f$
+- $\forall x$ quel que soit ; $\exists$ il existe
+- **Fonction paire** est centrée en 0
+- Ex : $f(x) = x^2$ *(parabole symétrique par rapport à l'axe des ordonnées)*
+## Page 1 — `outil-maths_2026-12-07T17-53-19-573Z.jpg` : Rappels — valeur absolue et asymptotes
+
+- **Valeur absolue** : ça morde aussi
+- **Asymptote verticale, horizontale**
+
+[Le reste de la page est vierge / masqué par une ombre]
+
+## Page 2 — `outil-maths_2026-12-07T17-53-23-951Z.jpg` : Exercices 21 à 23 — vecteurs et équations de droites
+
+### Exercice 21
+- A(4 ; −2)  B(−3 ; −3)
+- $\vec{AB} = \begin{pmatrix} -7 \\ -1 \end{pmatrix}$, soit $(x, y)$
+- A$\left(\frac{x-4}{y+2}\right)$ : −x + 4 = −7y − 14
+- 7y − x + 18 = 0  →  $\begin{pmatrix} x-4 \\ y+2 \end{pmatrix}$ (barré)
+
+### Exercice 22
+- 4y − x + 10 = 0
+- $\vec{u} = \left(-\frac{b}{a}\right)$,  $\vec{u}\begin{pmatrix} -4 \\ -1 \end{pmatrix}$
+
+### Exercice 23
+- 3x − 2y + 1 = 0
+- 2y = −3x − 1
+- $y = -\frac{3}{2}x - \frac{1}{2}$
+
+## Page 3 — `outil-maths_2026-12-07T17-53-28-346Z.jpg` : Exercices 39 et 41 — parité et limites
+
+### Exercice 39
+- **a)** $f(x) = \dfrac{3x^2+1}{|x|}$
+  - $f(-a) = \dfrac{3(-a)^2+1}{|-a|} = \dfrac{3a^2+1}{|a|} = f(a)$  → **f est paire**
+- **b)** $f(a) = a(7 - x^2)$
+  - $f(-a) = -a(7 - (-a)^2) = -a(7 - a^2) = -f(a)$  → **impaire**
+- **c)** $ax^3 - ax^2$
+
+**f est paire** :
+1. $D_f$ est centré en 0 : $\forall a \in D_f,\ -a \in D_f$
+2. $f(a) = f(-a)$
+
+**f est impaire** :
+1. $f(a) = -f(-a)$
+
+### Exercice 41
+- **b)** $\lim\limits_{x \to +\infty} (x - \sqrt{x})$
+- **c)** $\sqrt{x}$ : par **croissance comparée**, $\lim\limits_{x \to +\infty} (x - \sqrt{x}) = +\infty$ [partiellement lisible — ombre]
+- **e)** $\lim\limits_{x \to -\infty} \left(\dfrac{x}{x+5}\right)$ ; $\lim \left(\dfrac{1}{x}\right) = -\infty$
+- **i)** $\lim\limits_{x \to -2} \dfrac{x+1}{x+2}$ (avec $x \to -2^-$ et $x \to -2^+$) ; $\lim\limits_{x \to 0^+} \dfrac{1}{x} = +\infty$
+
+## Page 4 — `outil-maths_2026-12-07T17-53-32-741Z.jpg` : Exercices 43 et 44 — limites et fonction
+
+- **b)** $\lim\limits_{\substack{x \to 3 \\ x < 3}} \dfrac{2x}{x^2 - 2x - 3}$
+
+### Exercice 43
+1. **a)** $f(x) = \dfrac{x^2 + 2x + 5}{x + 1}$
+   - $\lim\limits_{x \to +\infty} f(x) = +\infty$
+   - **b)** $\lim\limits_{\substack{x \to -1 \\ x \to -1}} \ldots$ ; $\lim\limits_{x \to 0^+} \dfrac{1}{x} = +\infty$
+2. $f$ tend vers $+\infty$ sur l'intervalle $]-\infty ; +\infty[$ [partiellement lisible — ombre]
+
+### Exercice 44 [en grande partie masqué par une ombre]
+1. d(0) = 0 ; d(2) = 40 [illisible — ombre]
+2. $d\left(\frac{1}{3}\right) = 20 \times \frac{1}{3} \approx 6{,}666$ ; $d\left(\frac{4}{6}\right) = 20 \times \frac{4}{6} \approx 13{,}334$ [illisible — ombre]
+## Page 1 — outil-maths_2026-12-07T17-53-37-027Z.jpg : Exercices 59 et 60 (trigonométrie, cercle unité)
+
+### Exercice 59
+
+**1)**
+- a) 5·3π/6
+- a) 5π/6
+- b) 35π/6
+- b) 11π/6
+- b) = −π/6
+
+**2)** Cercle trigonométrique avec les points **A** et **B**, angles indiqués : **150°** et **30°**
+
+**3)**
+- cos(53π/6) = cos(5π/6) = −√3/2
+- cos(35π/6) = cos(−π/6) = √3/2
+
+### Exercice 60
+
+**1)** On a un élément de l'intervalle ]−π/2 ; 0[ tel que cos α = 1/4. Déterminer sin α.
+- cos α = 1/4
+- sin²α + 1/16 = 1
+- sin²α = 15/16
+- sin α = +√15/4 [illisible — ombre] ou sin α = −√15/4
+
+**2)** Soit α un élément de l'intervalle ]π/2 ; π[ tel que sin α = 1/3 [illisible — ombre]
+- sin α = 1/3
+- cos²α + 1/9 = 1
+- cos²α = 8/9
+- cos α = ±2√2/3 [illisible — ombre] cos α = −2√2/3
+
+## Page 2 — outil-maths_2026-12-07T17-53-41-310Z.jpg : Exercices 61 et 62 (équations trigonométriques)
+
+### Exercice 61
+
+**a)** sin α = √3/2
+- Méthode 2 : sin α = sin β
+- α = β + 2kπ  ou  α + β = (2k+1)π
+- α = π/3 + 2kπ
+
+Cercle trigonométrique avec points A, B
+
+**b)** cos α = 1/2
+- α = π/3 + 2kπ  ou  α = 5π/3 + 2kπ
+
+**c)** 2 cos α + √3 = 0
+- cos α = −√3/2
+- α = 7π/6 + 2kπ
+- α = 5π/6 + kπ
+
+**d)** cos(2α) = cos(α + π/4)
+- 2α = α + π/4 + 2kπ
+- α = π/4 + 2kπ
+
+### Exercice 62
+
+**1)** A = 2 sin α + cos(α + π) + cos α + sin(−α)
+- cos(α + π) = −cos α
+- sin(−α) = −sin α
+- A = sin α
+
+## Page 3 — outil-maths_2026-12-07T17-55-02-050Z.jpg : Exercice 62 (fin) et Exercice 64 (équation cos α + √3 sin α = 1)
+
+**B** = sin(α + π) + sin(α − π) − 2 sin(−α)
+- sin(α + π) = sin(α − π) = −sin α
+- α + π − 2π = α − π
+- sin(α + π) = −sin α
+- cos(α + π) = −cos α
+
+### Exercice 64
+
+**(E) : cos α + √3 sin α = 1**
+
+**1)** Si on ajoute x 1/2 partout, ça donnerait :
+- 1/2 cos α + √3/2 sin α = 1/2
+
+**2)**
+- 1/2 = cos(π/3)
+- −√3/2 = sin(−π/3)
+- cos(α − π/3) = cos(π/3)
+- α − π/3 = π/3 + 2kπ
+- α = 2π/3 + 2kπ
+
+**3)** Résoudre cos α + √3 sin α = √2 [illisible — ombre]
+- = 1/2 cos α + √3/2 cos α = √2/2 [illisible — ombre]
+- = cos(α − π/3)
+- α − π/3 = π/4 + 2kπ
+
+**4)** cos α + sin α = 1 [illisible — ombre]
+
+## Page 4 — outil-maths_2026-12-07T17-55-06-385Z.jpg : Exercices 63, 48 et 67 (inéquation, dérivées, domaine)
+
+### Exercice 63
+
+**a)** 2 sin α + √2 < 0
+- sin α < −√2/2
+
+### Exercice 48 — Dérivées
+
+Rappels de formules :
+- (xⁿ)′ = n·xⁿ⁻¹
+- (1/x)′ = −1/x²
+- (√x)′ = 1/(2√x)
+- (cos α)′ = −sin α
+- (sin α)′ = cos α
+- (eˣ)′ = eˣ
+
+**a)** f(α) = 2x + 1 → f′(x) = 2
+
+**b)** f(α) = x³(x − √x)
+- Df = ]0 ; +∞[
+- Df′ = ]0 ; +∞[
+- Formule **uv** : U = x³, V = x − √x
+- U′ = 3x², V′ = 1 − 1/(2√x)
+- f′ = U′V + UV′ = 4x³ − (3/2)x²√x
+
+**e)** f(α) = x⁹/3x³ + 5x² + 2x + 1 [illisible — ombre]
+- = 30x⁸ + 5x⁴ + 2x⁸ + x⁴ [illisible — ombre]
+- f′(x) = 30x⁸ + 15x⁸ + 16x³ + 17x⁸ [illisible — ombre]
+
+### Exercice 67
+
+**1)** f(α) = 2/(2 + cos α)
+- Df : 2 + cos α ≠ 0
+- cos α > −1
+- 2 + cos α > 0
+- **Df = ℝ**
+
+**2)** f(1 − α) = 2/(2 + cos(1 − α))
+- = 2/(2 + cos α)
+- = f(α)
+## Page 1 — outil-maths_2026-12-07T17-55-10-778Z.jpg : Périodicité, dérivée et tableau de variation ; exercice 69 (orthogonalité)
+
+- **Période** : T = 2π
+  - ∀ α ∈ Df ⊂ ℝ, α + 2π ∈ ℝ
+  - f(α + 2π) = 2 / (2 + cos(α + 2π)) = f(α)
+  - T = 2π, 4π, 6π
+
+- **3)** f(α) = 2 / u(α) avec :
+  - u(x) = 2 + cos α
+  - u′(α) = − sin α
+  - **f′(α) = −2 sin α / (2 + cos α)²**
+
+- Sur ]0, π[ :
+  - sin α > 0
+  - (2 + cos α)² > 0
+  - f′(α) > 0
+
+- **4) Tableau de variations** sur [−π, π] :
+
+| α | −π | | −π < α < 0 | | 0 | | 0 < α < π | | π |
+|---|----|---|-----------|---|---|---|-----------|---|---|
+| f′(α) | 0 | | − | | 0 | | + | | 0 |
+| f(α) | 2 | ↘ | | | 2/3 | | ↗ | | 2 |
+
+*(partie droite du tableau partiellement masquée par l'ombre)*
+
+- **Exercice 69**
+  - u⃗ (−2 ; …) et v⃗ (4 ; 2) [coordonnées partiellement lisibles]
+  - u⃗ · v⃗ = −4 + 4 = 0
+  - donc **u⃗ et v⃗ sont orthogonaux**
+  - [illisible — ombre] : « Tous les autres ne sont pas orthogonaux car … ≠ 0 »
+
+## Page 2 — outil-maths_2026-12-07T17-55-15-175Z.jpg : Vecteurs directeurs / normaux (exercices 70 et 71)
+
+- **Exercice 70**
+  - **1)** vecteur normal : (a ; b), vecteur directeur : (−b ; a)
+
+| droite | vecteur directeur | vecteur normal |
+|---|---|---|
+| d1 | (−3 ; 2) | (2 ; 3) |
+| d2 | (−3 ; 2) | (2 ; 3) |
+| d3 | (1 ; 5) | (−5 ; 1) |
+| d4 | (−3 ; 2) | (2 ; 3) |
+| d5 | (−5 ; 1) | (1 ; 5) |
+
+  - **5)** Schéma : A(xa, ya), droite D, H(x, y) projeté orthogonal
+    - AH⃗ = (x − xa ; y − ya)
+    - **AH⃗ · v⃗ = 0**
+
+- **Exercice 71**
+  - Schéma : droite D, vecteur normal v⃗ (a ; b), M(x, y) ∈ D
+    - AM⃗ = (x − xa ; y − ya)
+    - **AM⃗ · v⃗ = 0**
+  - **1)** Trouver une équation cartésienne avec A et v⃗ :
+    - −x + 2y − 1 = 0
+    - [illisible — ombre] (−y …)
+
+## Page 3 — outil-maths_2026-12-07T17-55-19-526Z.jpg : Produit scalaire et formules de dérivation
+
+- **Produit scalaire**
+  - **u⃗ · v⃗ = xx′ + yy′** avec u⃗(x ; y) et v⃗(x′ ; y′)
+  - Schéma : angle entre u⃗ et v⃗
+  - p⃗ = a·u⃗, donc :
+    - u⃗ · p⃗ = p⃗ · u⃗ = (a u⃗) · u⃗ = a(u⃗ · u⃗) = a‖u⃗‖²
+    - **a = (u⃗ · p⃗) / ‖u⃗‖²**
+  - **u⃗ · v⃗ = cos θ · ‖u⃗‖ · ‖v⃗‖**, avec θ = (u⃗, v⃗)
+  - **cos θ = (u⃗ · v⃗) / (‖u⃗‖ ‖v⃗‖)**
+  - Le **vecteur normal** n⃗ est **orthogonal**, donc **perpendiculaire** à sa droite D
+
+- **Formules de dérivation / propriétés**
+  - f′ₘ(a) = −m·a^(m−1) / a^(2m)
+  - exp′(a) = exp(a) ; exp(0) = 1 ; exp(a + y) = exp(a) × exp(y)
+  - exp(−a) = 1 / exp(a)
+  - exp(a − y) = exp(a) / exp(y)
+  - exp(ma) = e^(ma) = (e^a)^m
+
+## Page 4 — outil-maths_2026-12-07T17-55-23-951Z.jpg : Exemple de calcul avec exp (page en grande partie masquée)
+
+- **ex :** exp(−5)^(−3) × exp(4)^(−2)
+  - = exp(15) × exp(−8)
+  - = exp(15 − 8)
+  - = **exp(7)**
+
+*(le reste de la page est masqué par une ombre — non exploitable ; numéro « 17/2 » noté en marge)*
+## Page 1 — `outil-maths_2026-12-07T17-55-28-343Z.jpg` : Exercice 72 — Produit scalaire et angle (corrigé manuscrit)
+
+**Exercice 72**
+
+1) Triangle ABC dans un repère (voir schéma).
+
+- $\vec{AB}\binom{0+2}{-2+1} = \vec{AB}\binom{2}{-1}$
+- $\vec{AC}\binom{1+2}{1+1} = \vec{AC}\binom{3}{2}$
+
+- $\vec{AB} \cdot \vec{AC} = 2 \times 3 + 2 \times (-1)$
+- $\vec{AB} \cdot \vec{AC} = 6 - 2$
+- $\vec{AB} \cdot \vec{AC} = 4$
+- $\vec{AB} \cdot \vec{AC} = \|\vec{AB}\| \times \|\vec{AC}\| \times \cos\widehat{BAC}$
+
+- $\|\vec{AB}\| = \sqrt{2^2 + (-1)^2} = \sqrt{5}$
+- $\|\vec{AC}\| = \sqrt{3^2 + 2^2} = \sqrt{13}$
+
+- $\cos\widehat{BAC} = \dfrac{4}{\sqrt{5} \times \sqrt{13}} \approx 60{,}3°$
+
+## Page 2 — `outil-maths_2026-12-07T17-57-41-579Z.jpg` : Chapitre 1 « Révisions » — Exercices 1 et 2 (manuel p. 75 + réponses manuscrites)
+
+**CHAPITRE 1 — RÉVISIONS** (p. 75)
+
+**Exercice 1. Opposé - Inverse**
+- Soit $x$ un réel. L'opposé de $x$ est … **−x**
+- Soit $x$ un réel non nul. L'inverse de $x$ est … **1/x**
+
+Donner, lorsque c'est possible, l'opposé puis l'inverse de chacun de ces nombres :
+
+| nombre | opposé | inverse |
+|---|---|---|
+| $a = 2$ | $-2$ | $1/2$ |
+| $b = \dfrac{3}{7}$ | $-\dfrac{3}{7}$ | $\dfrac{7}{3}$ |
+| $c = \dfrac{11}{3}$ | $-\dfrac{11}{3}$ | $\dfrac{3}{11}$ |
+| $d = 0$ | $0$ | [impossible] |
+| $e = \dfrac{1}{4}$ | $-\dfrac{1}{4}$ | $4$ |
+| $f = -\sqrt{5}$ | $=\sqrt{5}$ | $-\dfrac{1}{\sqrt{5}}$ |
+
+**Exercice 2. Fractions et opérations**
+- Soit $(a,c) \in \mathbb{R}^2$ et $(b,d) \in (\mathbb{R}^*)^2$.
+  - $\dfrac{a}{b} + \dfrac{c}{d} = \dfrac{ad + bc}{bd}$
+  - $\dfrac{a}{b} \times \dfrac{c}{d} = \dfrac{ac}{bd}$
+  - si $c \neq 0$ : $\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{ad}{bc}$
+
+Calculer, sans calculatrice, les nombres suivants :
+- a) $-5 - 2$ → **−7**
+- b) $3 - 7$
+- c) $3 + 5 \div 5$
+- d) $3 + \dfrac{1}{3}$
+- e) $-\dfrac{3}{2} + \dfrac{5}{4}$ → $\dfrac{2}{3} - \dfrac{3}{5}$ [illisible — ombre]
+- f) $\dfrac{2}{3} - \dfrac{3}{5}$
+- g) $9 \times \dfrac{35}{9}$
+- h) $\dfrac{5}{4} \times \dfrac{2}{5}$
+- i) $\dfrac{7}{5} \div \dfrac{3}{10}$
+- j) $-\dfrac{1}{6}$ → $\dfrac{3}{7} + \dfrac{5}{7}$ [illisible — ombre]
+- k) $\dfrac{1}{2}$ → $-\dfrac{9}{6} = -\dfrac{3}{2}$ [partiellement lisible]
+- l) $\dfrac{1}{3} + \dfrac{7}{6} \times \left(\dfrac{3}{7} + \dfrac{3}{4}\right)$ → $\dfrac{4}{9} - \dfrac{4}{9} \times \dfrac{2}{3}$, $\dfrac{17}{18}$, $\dfrac{8}{3}$ [illisible — ombre]
+
+## Page 3 — `outil-maths_2026-12-07T17-57-46-062Z.jpg` : Révisions — Exercices 3 (Puissances) et 4 (Racines) (manuel p. 8)
+
+**Exercice 3. Puissances**
+
+Soit $a \in \mathbb{R}^*$, $b \in \mathbb{R}^*$ et $(n,m) \in \mathbb{Z}^2$.
+- $a^n = \underbrace{a \times \ldots \times a}_{n \text{ fois}}$
+- $a^{-n} = \dfrac{1}{a^n}$
+- $a^n \times a^m = a^{n+m}$
+- $\dfrac{a^m}{a^n} = a^{m-n}$
+- $(ab)^n = a^n b^n$
+- $\left(\dfrac{a}{b}\right)^n = \dfrac{a^n}{b^n}$
+- $(a^m)^n = a^{mn}$
+
+Simplifier :
+- a) $(-2)^3 = -8$
+- b) $5^2$
+- c) $3 \times 2^5$
+- d) $4^2 \times 4^5 \times (4^3)^2$
+- e) $(9^3)^7$
+- f) $\dfrac{2^{12}}{2^6}$
+- g) $7^9 \times 2^9$
+- h) $\dfrac{(5^3)^4}{(5^4)^5}$
+- i) $\dfrac{3^8 \times 7^4 \times (3^2)^3}{3^8 \times (7^2)^2}$
+- j) $\dfrac{30 \times 10^{-7} \times 2 \times 10^{12} \times 4 \times 10^{-2}}{6 \times 10^{11} \times 200 \times 10^{13}}$ → **2**
+- k) $\left(-\dfrac{5}{8}\right)^8 \left(-\dfrac{25}{9}\right)^{-4}$
+- l) $(3a^4b^3) \times (8ab^2)$ → **24a⁵b⁵**
+
+**Exercice 4. Racines**
+- Soit $a \in \mathbb{R}_+$, $b \in \mathbb{R}_+^*$. $\sqrt{a}\sqrt{b} = \sqrt{ab}$ ; $\dfrac{\sqrt{a}}{\sqrt{b}} = \sqrt{\dfrac{a}{b}}$
+- **Attention**, en général $\sqrt{a+b} \neq \sqrt{a} + \sqrt{b}$
+- Représenter rapidement, dans un repère orthonormé, la courbe de la fonction qui a pour expression sur $\mathbb{R}$, $f(x) = x^2$. Déterminer les coordonnées du point de la courbe de $f$ d'abscisse $x_1 = -1{,}5$, puis celles du point d'abscisse $x_2 = 1{,}5$. Que remarque-t-on pour les ordonnées ?
+- Représenter ensuite la courbe de la fonction qui a pour expression sur $\mathbb{R}_+$, $g(x) = \sqrt{x}$. Déterminer les coordonnées du point de la courbe de $g$ d'abscisse $f(x_1)$ qui est égale à l'ordonnée obtenue précédemment. En déduire :
+  - $\sqrt{(-1{,}5)^2}$ puis $\sqrt{1{,}5^2}$
+  - Plus généralement : $\sqrt{a^2} = |a|$
+
+Simplifier sans la calculatrice :
+- a) $\sqrt{136}$ → **136** (écrit au stylo)
+- b) $\sqrt{\dfrac{81}{36}}$
+- c) $\sqrt{121 \times 7^2}$
+- d) $2\sqrt{5} + 2\sqrt{125} - 7\sqrt{45}$
+- e) $-2\sqrt{72} + 4\sqrt{98}$
+- f) $\sqrt{75} + 7\sqrt{3} - 2\sqrt{27}$
+- g) $\sqrt{144 \times 36 \times 12}$
+- h) $\sqrt{\dfrac{16}{27}} \times \dfrac{\sqrt{3}}{\sqrt{50}}$
+- i) $\sqrt{8} \times \sqrt{72} \times \sqrt{125}$
+
+## Page 4 — `outil-maths_2026-12-07T17-57-50-448Z.jpg` : Révisions — Exercices 5 à 8 (manuel p. 9)
+
+**Exercice 5. Développement et réduction**
+
+Développer et réduire les expressions suivantes / Simplifier sans la calculatrice :
+- a) $x(2x+1)$
+- b) $3x(-2x+2)$
+- c) $5x^2(x+7)$
+- d) $\dfrac{-4x}{3}(-6x+9)$
+- e) $3(2x+1)(-x)$
+- f) $(5x-2)(2x+3)$
+- g) $2x^2(x^2+5x+9) - 2x^2 - 15x$
+- h) $5(2x-8)(1+3x)$
+- i) $(5-2x)(2x+1) + (10-4x)(x-3)$
+
+**Exercice 6. Identités remarquables**
+
+Soit $(a,b) \in \mathbb{R}^2$.
+- $(a+b)^2 = a^2 + 2ab + b^2$ (complété au stylo)
+- $(a-b)^2 = \ldots$
+- $(a-b)(a+b) = \ldots$
+
+Développer ou calculer sans la calculatrice :
+- a) $(x+5)^2$
+- b) $(5x-3)^2$
+- c) $(3x+7)(3x-7)$
+- d) $(3-\sqrt{5})(3+\sqrt{5})$
+- e) $(2-\sqrt{3})^2$ → $4 - 4\sqrt{3} + 3 = 7 - 4\sqrt{3}$ (corrigé au stylo)
+- f) $(\sqrt{3}+\sqrt{7})^2$
+- g) $(99)^2$
+- h) $\left(-3x - \dfrac{1}{3}\right)^2$
+- i) $\left(\dfrac{1}{2} - 3x\right)\left(3x - \dfrac{1}{2}\right)$
+
+**Exercice 7. Factorisations**
+
+Factoriser les expressions suivantes :
+- a) $2a + 2b - 2c$
+- b) $3x + xy$
+- c) $xy^2 + x^2y$
+- d) $2x + x^2 + 1$
+- e) $a^2 + 36 - 12a$
+- f) $x^2 - 100$
+- g) $9x^2 - 16 + (3x+4)(3x-2)$
+- h) $(2x+3)(2x-1) - 4x^2 - 12x - 9$\n- i) $(x+1)^2 + x^2 - 1$
+
+**Exercice 8. Équations**
+
+Résoudre dans $\mathbb{R}$ les équations suivantes :
+- a) $x + 27{,}8 = -19{,}3$
+- b) $x + \dfrac{7}{6} = 521$
+- c) $\dfrac{-4x}{9} = 53$
+- d) $4x - 5 + 3 = x - 9 + x - 13$
+- e) $(2x-1) - (2+x) - 7 = 3 + 7x$
+- f) $\dfrac{x-3}{4} = \dfrac{2x}{3} + 2$
+- g) $(2x+4)(3x-1) = 0$
+- h) $(x+1)(x-1)(2x-3) = 0$
+- i) $(5x-2)(x+7) = -(5x-2)^2$
+## Page 1 — outil-maths_2026-12-07T17-57-54-813Z.jpg : Révisions — exercices 9 à 13 (équations & inéquations)
+
+**Exercice 9. Inéquations**
+Résoudre dans ℝ les inéquations suivantes. On donnera les solutions à l'aide d'**intervalles**.
+
+- a) x + 3 > −5
+- b) x + 3 ≤ 2
+- c) 6x > −4
+- d) 2(x − 3) + 3(x − 6) + 6(x − 4) ≤ 0
+- e) (x + 5)² + (x + 5)(2x + 10) < 0
+- f) −x/2 + 3 > 0
+- g) (2x − 4)(x + 3) > 0
+- h) (x + 9)(−2x − 4)(3x − 2) < 0
+- i) (x − 5)/(4 − x) ≥ 0
+
+**Exercice 10. Equations du second degré (1)**
+Résoudre dans ℝ les équations suivantes, **sans utiliser le discriminant** :
+
+- a) x² − 25 = 0
+- b) 3x² + 4x = 0
+- c) x² + 7 = 0
+- d) x² − 2x + 1 = 0
+- e) 9x² − 4 = 0
+
+**Exercice 11. Equations du second degré (2)**
+Dans chacun des cas, résoudre dans ℝ l'équation f(x) = 0 et, si possible, **factoriser** f(x).
+
+- a) f(x) = 2x² − 5x − 3
+- b) f(x) = x² + x + 1
+- c) f(x) = 9x² − 12x + 4
+- d) f(x) = −2x² + 12x − 18
+- e) f(x) = −0,5x² + 3x − 9,5
+- f) f(x) = 5x² + 12x + 3
+
+**Exercice 12. Equations du second degré (3)**
+Dans chacun des cas, résoudre dans ℝ l'équation f(x) = g(x).
+
+- a) f(x) = 3x² + 5x et g(x) = 2x² − 2x + 4
+- b) f(x) = (2x + 4)² et g(x) = 3x + 5
+
+**Exercice 13. Inéquations du second degré**
+Dans chacun des cas, résoudre dans ℝ les inéquations suivantes en faisant un **tableau de signes**.
+
+- a) 2x² − 3x + 4 ≥ 0
+- b) −3x² + 30x − 75 < 0
+- c) 7x² + 28x + 4 < 0
+- d) 2x² − 3x + 4 ≥ 5x + 6
+- e) −x² + 4x − 7 > 3x² + 1
+
+*(bas de la page partiellement masqué par une ombre)*
+
+## Page 2 — outil-maths_2026-12-07T17-57-59-197Z.jpg : Exercices 14 à 17 (proportionnalité, débits, échelles)
+
+**Exercice 14. Proportionnalité**
+
+1. Compléter les deux tableaux suivants
+
+| Côté d'un carré | 1 | 2 | | 7 | 8 | | a | b | a + b |
+|---|---|---|---|---|---|---|---|---|---|
+| **Périmètre du carré** | | | 20 | 28 | | 40 | | | |
+
+| Côté d'un carré | 1 | | 5 | 7 | 8 | | a | b | a + b |
+|---|---|---|---|---|---|---|---|---|---|
+| **Aire du carré** | | 4 | | 49 | | 100 | | | |
+
+2. Dire lequel des deux tableaux est un **tableau de proportionnalité**. Quel est le **coefficient de proportionnalité** ? Vérifier qu'il existe aussi un coefficient qui permet de passer de la ligne inférieure à la ligne supérieure dans le tableau de proportionnalité.
+3. On considère maintenant que les valeurs des tableaux sont les coordonnées de différents points. Représenter ces points dans un **repère orthonormé**. Vérifier que dans le cas du tableau de proportionnalité, la courbe obtenue est une **droite passant par l'origine**. Quelle est la **pente** de cette droite ?
+
+**Exercice 15. Calculs de débit**
+
+1. On sauvegarde une banque de films. On constate que l'on parvient à sauvegarder un fichier de 300 Mo en 20 s. Combien d'**heures** met-on à sauvegarder toute la banque qui pèse 500 Go en tout ?
+2. On souhaite effectuer une sauvegarde chaque jour. Quelle **taille maximum** la banque peut-elle peser pour que la sauvegarde puisse se faire en moins de 24 h ?
+
+**Exercice 16.**
+On remplit un coffre-fort de 1 m³ de disques durs, chacun contenant **10 To** pour des dimensions 50 mm × 30 mm × 4 mm. Combien de **stockage** cela représente-t-il ?
+
+**Exercice 17.**
+
+1. Nous souhaitons représenter un projet de bâtiment sur une carte de **1/25000**. Quelle est l'allure de la représentation graphique de la fonction qui donne les dimensions sur la carte en fonction de la dimension réelle. Tracer le graphe de cette fonction et donner les dimensions sur la carte d'un bâtiment rectangulaire de 30 m sur 50 m.
+2. Sur une carte du Mali, la distance en ligne droite entre Bamako et Ségou est de 17,5 cm. En réalité, elle est de 206 km. Quelle est l'**échelle** de la carte ? Déterminer la fonction qui exprime la dimension réelle en cm en fonction de la dimension sur la carte en km.
+
+## Page 3 — outil-maths_2026-12-07T17-58-03-694Z.jpg : Chapitre 2 — Géométrie plane (exercices 19 à 23)
+
+# CHAPITRE 2 — GÉOMÉTRIE PLANE
+
+**Exercice 19. Vecteurs**
+Dans le repère (O, i⃗, j⃗), les points A et B ont pour coordonnées (4, −2) et (−3, −3).
+
+1. Donner les coordonnées du vecteur **AB⃗** dans le repère (O, i⃗, j⃗) puis le représenter.
+2. Représenter le vecteur u⃗ de coordonnées (−5, 2) dans le repère (O, i⃗, j⃗).
+
+**Exercice 20. Vecteurs (2)**
+Dans le repère (O, i⃗, j⃗), les points A, B et C ont pour coordonnées (1, −2), (4, −2) et (−1, −1). Trouver les coordonnées d'un point D tel que les vecteurs **AB⃗** et **CD⃗** soient **colinéaires**.
+
+**Exercice 21. Equation cartésienne**
+Donner une **équation cartésienne** pour la droite passant par les points (4, −2) et (−3, −3).
+
+**Exercice 22. Vecteur directeur**
+Soit d la droite d'équation cartésienne 4y − x + 10 = 0. Déterminer un **vecteur directeur** de d.
+
+**Exercice 23. Droites**
+
+1. Compléter le tableau ci-dessous *(tableau en page suivante)*
+
+## Page 4 — outil-maths_2026-12-07T17-58-08-093Z.jpg : Géométrie plane — exercices 23 (suite) à 27
+
+**Exercice 23 (suite).** Tableau à compléter (corrections manuscrites notées) :
+
+| Droite | Équation | Coeff. directeur | Ordonnée à l'origine | Point A sur la droite | Point B sur la droite |
+|---|---|---|---|---|---|
+| (D₁) | y = −4x + 1 | −4 | 1 | (−1 ; 5) | [illisible — ombre] |
+| (D₂) | 3x − 2y + 1 = 0 | 3/2 *(manuscrit)* | 1/2 *(manuscrit)* | | [partiellement lisible] |
+| (D₃) | y = −(1/2)x + 1 *(manuscrit)* | −1/2 | 1 *(manuscrit)* | (0 ; 1) | (2 ; 0) *(manuscrit)* |
+| (D₄) | y = (5/2)x *(manuscrit)* | | | (1 ; −1) | [illisible — ombre] |
+| (D₅) | y = −6 *(manuscrit)* | | | (4 ; 5) | (2 ; 2,5) / (−1 ; −2) *(manuscrit, partiellement lisible)* |
+
+2. Justifier que **(D₁)** et **(D₃)** ne sont pas **parallèles**.
+3. Tracer (D₁) et (D₃) dans un **repère orthonormé**.
+4. Déterminer le **point d'intersection** de (D₁) et (D₃).
+
+**Exercice 24.**
+On considère un repère orthonormé du plan (O, i⃗, j⃗).
+
+1. Parmi les triplets suivants, dire lesquels forment un **repère** et préciser s'il est **orthonormé** :
+   (O, i⃗, j⃗), (O, i⃗, −j⃗), (O, j⃗, −i⃗), (O, i⃗, i⃗ + j⃗)
+2. Soient A de coordonnées (1, 1) dans le repère (O, i⃗, j⃗), B de coordonnées (0, 1) dans le repère (O, i⃗, i⃗ + j⃗) et C de coordonnées (1, 1) dans le repère (O, −i⃗, −j⃗). Que peut-on dire des points A, B et C ?
+
+**Exercice 25.**
+Dans un repère du plan, on considère les points E(−7, 6), F(3, 3), G(−8, −1) et H(4, −5).
+
+1. Les droites (EF) et (GH) sont-elles **parallèles** ?
+2. Soit L(x, −5) avec x ∈ ℝ. Déterminer x pour que (EF) et (GL) soient parallèles.
+
+**Exercice 26.**
+Dans un repère du plan, on considère les points A(−2, 3), B(3, −1) et C(4, 4).
+
+1. Calculer les coordonnées de K tel que AK⃗ = −(1/3) AC⃗.
+2. Calculer les coordonnées de L tel que AL⃗ = (1/3) AB⃗.
+3. Calculer les coordonnées de M tel que BM⃗ = (1/3) BC⃗.
+4. Démontrer que **K, L et M sont alignés**.
+
+**Exercice 27.**
+Dans un repère orthonormé du plan, on considère les points A(2, 2), B(−3, −6) et C(10, −3). [suite de l'énoncé illisible — ombre]
+## Page 1 — outil-maths_2026-12-07T17-58-12-474Z.jpg : Exercices de géométrie plane (vecteurs, droites) — page 15
+
+Questions 1 à 7 (suite d'un exercice dont l'énoncé est en page précédente) :
+
+1. Déterminer les coordonnées de $D$ pour que $ABCD$ soit un **parallélogramme**.
+2. Calculer $AB$, $AC$ et $BC$. Que peut-on en déduire pour le **triangle $ABC$** ?
+3. Calculer les coordonnées du **milieu $I$** de $[BC]$.
+4. Calculer les coordonnées de $J$ tel que $\overrightarrow{BJ} = \overrightarrow{CD} + \overrightarrow{IA}$.
+5. Démontrer que $A$ est le **milieu de $[IJ]$**.
+6. Calculer les coordonnées de $K$ tel que $2\overrightarrow{JK} + 3\overrightarrow{CK} - 2\overrightarrow{AK} = 2\overrightarrow{CA} + \overrightarrow{CD}$.
+7. Démontrer que $D$, $J$ et $K$ sont **alignés**.
+
+**Exercice 28.**
+Dans un repère du plan, on considère les points $A(-1, 2)$, $B(5, -4)$ et le vecteur $\vec{u}\begin{pmatrix}1 \\ -\frac{2}{3}\end{pmatrix}$.
+
+1. Tracer la droite $d$ passant par $A$ et de **vecteur directeur** $\vec{u}$.
+2. Le point $B$ appartient-il à $d$ ?
+
+**Exercice 29.**
+On considère la droite $d$ d'**équation cartésienne** $3y + 2x - 4 = 0$.
+
+1. Donner la **forme réduite** de l'équation de $d$.
+2. Déterminer un vecteur directeur de $d$ à **coordonnées entières**.
+
+**Exercice 30.**
+Quel est le **coefficient directeur** d'une droite de vecteur directeur $\vec{u}\begin{pmatrix}3 \\ -2\end{pmatrix}$ ?
+
+**Exercice 31.**
+Dans chacun des cas suivants, déterminer une équation de la droite passant par $A$ et de vecteur directeur $\vec{u}$.
+
+1. $A(-3, 2)$, et $\vec{u}\begin{pmatrix}2 \\ -1\end{pmatrix}$.
+2. $A(-2, 2)$, et $\vec{u}\begin{pmatrix}0 \\ -15\end{pmatrix}$.
+3. $A(0, -4)$, et $\vec{u}\begin{pmatrix}28 \\ 35\end{pmatrix}$.
+
+**Exercice 32.**
+Dans chacun des cas suivants, déterminer une équation cartésienne de la droite passant par $A$ et **parallèle** à $d$.
+
+1. $A(2, -3)$, et $d : 2x - y + 2 = 0$.
+2. $A(0, -3)$, et $d : -3x + 4y - 5 = 0$.
+
+## Page 2 — outil-maths_2026-12-07T17-58-16-962Z.jpg : Géométrie plane — exercices 33 à 35 — page 16
+
+**Exercice 33.**
+Dans un repère du plan, on considère les points $A(-2, 4)$, $B(2, 2)$, $C(-5, 0)$ et $D$ tel que $\overrightarrow{CD} = 2\overrightarrow{AB}$.
+
+1. Placer les points $A$, $B$, $C$ et $D$.
+2. Quel est la **nature du quadrilatère $ABCD$** ?
+3. Déterminer les coordonnées de $D$.
+4. On considère la droite $d$ d'équation $6x + y - 14 = 0$. Vérifier que $B$ et $D$ **appartiennent à $d$**.
+5. Déterminer une équation cartésienne de la droite $(AC)$.
+6. Démontrer que $(BD)$ et $(AC)$ sont **sécantes** en un point $E$ dont on déterminera les coordonnées.
+7. Calculer les coordonnées de $K$ **milieu de $[AB]$** et de $L$, milieu de $[CD]$.
+8. Démontrer que $E$, $K$ et $L$ sont **alignés**.
+
+**Exercice 34. Coordonnées — produit scalaire**
+Soient $A$, $B$ et $C$ trois points non alignés dans le plan. Soit $G$ le **centre de gravité** du triangle $ABC$, défini par :
+
+$$\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \quad (1)$$
+
+1. En utilisant la **relation de Chasles** montrer que $G$ vérifie :
+
+$$\overrightarrow{AG} = \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+
+2. On se place dans un repère **orthonormé** $(O, \vec{i}, \vec{j})$. Déterminer les coordonnées de $G$ pour $A(0, 3)$, $B(2, 2)$ et $C(1, 1)$.
+3. Faire une **représentation graphique** et vérifier géométriquement la relation (1).
+
+**Exercice 35.**
+On considère un repère orthonormal du plan $(O, \vec{i}, \vec{j})$ et un triangle de sommets $A(1; 1)$, $B(2; 3)$, $C(3; 0)$.
+
+Pour $t \geqslant 0$, nous considérons les points $A_t(1 + 2t; 1 + 6t)$, $B_t(2 + 2t; 3 + 6t)$, $C_t(3 + 2t; 6t)$.
+
+1. Décrire l'**opération géométrique** qui transforme le triangle $(ABC)$ en le triangle $(A_t B_t C_t)$.
+2. Quelles sont les coordonnées de $A_t$, $B_t$ et $C_t$ dans le repère $(O_t, \vec{i}, \vec{j})$, où $O_t$ est le point de coordonnées $(2t, 6t)$ dans $(O, \vec{i}, \vec{j})$ ?
+
+## Page 3 — outil-maths_2026-12-07T17-58-21-239Z.jpg : Chapitre 3 — Notion de fonctions (exercices 36-37)
+
+# CHAPITRE 3 — NOTION DE FONCTIONS
+
+**Exercice 36. Fonction affine**
+On considère la fonction définie sur $\mathbb{R}$ par $f(x) = 2x - 3$, dont la **représentation graphique** est donnée ci-dessous (droite tracée dans un repère $(O, x, y)$).
+
+1. Déterminer **graphiquement** l'**image** de 2 par $f$.
+2. Retrouver ce résultat **par le calcul**.
+3. Déterminer **graphiquement** l'**antécédent** par $f$ de $-0{,}5$.
+4. Retrouver ce résultat **par le calcul**.
+
+**Exercice 37. Parabole**
+On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = x^2 - 6x - 7$, dont la représentation graphique est donnée ci-dessous. [suite en page suivante]
+
+## Page 4 — outil-maths_2026-12-07T17-58-25-606Z.jpg : Notion de fonctions — exercices 37 (suite) à 40 — page 18
+
+**Exercice 37 (suite).**
+
+1. Déterminer **graphiquement** l'image de 5 par $f$.
+2. Retrouver ce résultat **par le calcul**.
+3. Déterminer **graphiquement** les antécédents par $f$ de 0.
+4. Montrer que, pour tout $x \in \mathbb{R}$, $f(x) = (x - 3)^2 - 16$.
+5. Retrouver les antécédents par $f$ de 0, **par le calcul**.
+6. Donner le **tableau de variation** de la fonction $f$.
+7. Déterminer le **tableau de signes** de la fonction $f$.
+8. Résoudre **graphiquement** l'équation $f(x) = -7$.
+9. Résoudre cette équation **par le calcul**.
+
+(Représentation graphique : parabole de sommet $(3, -16)$ coupant l'axe des abscisses en $-1$ et $7$.)
+
+**Exercice 38. Fonctions paires — impaires — périodiques**
+Tracer la représentation graphique de $\tilde{f}$, **prolongement à $[-1, 1]$** de la fonction :
+
+$$f : [0, 1] \to \mathbb{R}, \quad x \mapsto \begin{cases} -\frac{5}{2}x + 1 & \text{si } x \neq 0 \\ 0 & \text{si } x = 0 \end{cases}$$
+
+1. Si $\tilde{f}$ est **paire**.
+2. Si $\tilde{f}$ est **impaire**.
+
+**Exercice 39. Fonctions paires et impaires**
+Déterminer lesquelles des fonctions suivantes sont **paires**, lesquelles sont **impaires** et lesquelles sont **ni paires, ni impaires** :
+
+- a) $f(x) = \dfrac{3x^2 + 1}{|x|}$
+- b) $f(x) = x(7 - x^2)$
+- c) $f(x) = x^3 - x^2$
+- d) $f(x) = \dfrac{x^3}{2 - x^2}$
+- e) $f(x) = \dfrac{1 + x^2}{1 - x^2}$
+- f) $f(x) = \dfrac{1 + x^3}{1 - x^3}$
+
+**Exercice 40. Limites et fonctions usuelles**
+Dans chaque cas, donner un exemple de fonction satisfaisant [illisible — ombre]
+## Page 1 — outil-maths_2026-12-07T17-58-30-017Z.jpg : Page 19 — Limites (Exercices 41 à 43)
+
+**Exemples de limites (notations) :**
+
+1. $\lim\limits_{x \to -1} f(x) = 3,$
+2. $\lim\limits_{x \to -1} f(x) = -\infty,$
+3. $\lim\limits_{x \to -\infty} f(x) = -1,$
+4. $\lim\limits_{x \to +\infty} f(x) = -\infty,$
+5. $\lim\limits_{x \to -1} f(x) = -\infty$ et $\lim\limits_{x \to +\infty} f(x) = +\infty.$
+
+---
+
+**Exercice 41.** *Démarches pour rechercher une limite (1)*
+
+Calculer les limites suivantes :
+
+- a) $\lim\limits_{x \to +\infty} (2x^2 + 3x - 5)$
+- b) $\lim\limits_{x \to +\infty} (x - \sqrt{x})$
+- c) $\lim\limits_{x \to -\infty} (x^3 - 1025x + 4)$
+- d) $\lim\limits_{x \to +\infty} x^2\sqrt{x}$
+- e) $\lim\limits_{x \to -\infty} \dfrac{7}{x+5}$
+- f) $\lim\limits_{x \to +\infty} \dfrac{x^2}{x-1}$
+- g) $\lim\limits_{x \to 2} \dfrac{x^2+1}{x^2-1}$
+- h) $\lim\limits_{x \to 1,\ x>1} \sqrt{x^2-1}$
+- i) $\lim\limits_{x \to -2} \dfrac{x+1}{x+2}$
+- j) $\lim\limits_{x \to 1,\ x<1} \dfrac{1}{x^2-1}$
+- k) $\lim\limits_{x \to 3,\ x<3} \dfrac{2x}{x^2-2x-3}$
+- l) $\lim\limits_{x \to 5} \dfrac{x^3+1}{|5-x|}$
+- m) $\lim\limits_{x \to -\infty} \dfrac{x^2-1}{x-1}$
+- n) $\lim\limits_{x \to 1} \dfrac{x^2-1}{x-1}$
+
+---
+
+**Exercice 42.** *Démarches pour rechercher une limite (2)*
+
+Dans chacun des cas, déterminer la limite de $f$ en $a$ :
+
+- a) $f(x) = \dfrac{5x^2+3}{x^3-2x^2}$ en $a = -\infty$
+- b) $f(x) = \dfrac{2x+1}{x^3-2x^2}$ en $a = 0$
+- c) $f(x) = \dfrac{1}{\sqrt{x^2+1}}$ en $a = -\infty$
+- d) $f(x) = x + 2\sin x$ en $a = +\infty$
+- e) $f(x) = \dfrac{\cos x}{x + 2\sin x}$ en $a = +\infty$
+
+---
+
+**Exercice 43.** *Limites et interprétation graphique*
+
+On considère la fonction $f$ définie sur $]-1, +\infty[$ par :
+
+$$f(x) = \frac{x^2 + 2x + 5}{x+1}.$$
+
+On note $\mathcal{C}$ sa courbe représentative.
+
+1. (a) Déterminer la limite de $f$ en $+\infty$.
+   (b) Déterminer $\lim\limits_{x \to -1} f(x)$.
+   (c) Que peut-on en déduire pour $f$ ? On pourra s'aider d'une représentation graphique approximative de $\mathcal{C}$ lorsque $x$ est proche de $-1$.
+
+## Page 2 — outil-maths_2026-12-07T17-58-34-397Z.jpg : Page 20 — Suite Ex. 43, Exercice 44 (Notion de fonctions)
+
+**Exercice 43 (suite) :**
+
+2. Soit $\mathcal{D}$ la droite d'équation $y = x + 1$. On pose pour tout réel $x > -1$ :
+
+$$d(x) = f(x) - (x+1).$$
+
+- (a) Déterminer la limite de $d$ en $+\infty$.
+- (b) Que peut-on en déduire pour les courbes $\mathcal{C}$ et $\mathcal{D}$ ? On pourra s'aider d'une représentation graphique approximative de $\mathcal{C}$ et de $\mathcal{D}$ lorsque $x$ devient grand.
+- (c) Étudier le signe de $d$ sur $]-1, +\infty[$. Que peut-on en déduire quant à la position des courbes $\mathcal{C}$ et $\mathcal{D}$ ?
+
+---
+
+**Exercice 44.** *Continuité — Théorème des valeurs intermédiaires*
+
+Une personne parcourt en vélo **40 km** en **2 heures**, on veut montrer qu'il existe un intervalle d'une heure pendant lequel elle parcourt **20 km**.
+
+On note $d(t)$ la distance parcourue en *km* en fonction du temps $t$ écoulé, depuis son départ, exprimé en heures. On peut supposer que $d$ est continue sur $[0, 2]$.
+
+1. Que valent $d(0)$ et $d(2)$ ?
+2. Exprimer à l'aide de la fonction $d$ la distance parcourue au bout de 20 minutes ? au bout de 1h20mn ? durant 1h après avoir déjà roulé durant 20mn ?
+3. On définit sur $[0, 1]$ la fonction $f$ par $f(t) = d(t+1) - d(t)$. Traduire à l'aide de $f$ le problème initial.
+4. Calculer $f(0) + f(1)$ puis justifier que $f(0)$ et $f(1)$ ne peuvent pas être simultanément strictement inférieurs à 20 (respectivement simultanément strictement supérieurs à 20).
+5. Conclure.
+
+## Page 3 — outil-maths_2026-12-07T17-58-38-794Z.jpg : Chapitre 4 — Dérivée d'une fonction (Exercices 45 à 47)
+
+# CHAPITRE 4 — DÉRIVÉE D'UNE FONCTION
+
+---
+
+**Exercice 45.** *Allure d'une courbe*
+
+On considère le tableau suivant :
+
+| $a$ | -4 | -2 | 0 | 2 | 6 |
+|---|---|---|---|---|---|
+| $f(a)$ | 2 | -1 | 3,5 | 5 | 5 |
+| $f'(a)$ | -1 | 0 | 1 | 0,5 | -1 |
+
+1. Dans un repère orthonormé, placer les points de la courbe $\mathcal{C}$ de $f$, donnés par le tableau.
+2. Tracer les tangentes à $\mathcal{C}$ en ces points.
+3. Tracer une allure possible de la courbe $\mathcal{C}$.
+
+---
+
+**Exercice 46.** *Taux de variations (1)*
+
+Un véhicule décrit un mouvement rectiligne. La distance parcourue, en mètres, entre le temps 0 et le temps $t$ est $d(t) = t^2 + 5t$.
+
+1. Calculer $\dfrac{d(h) - d(0)}{h}$ pour $h > 0$.
+2. Déterminer la **vitesse instantanée** $d'(0)$ de ce véhicule au temps $t = 0$.
+3. Déterminer sa vitesse instantanée à $t = 10$ s.
+
+---
+
+**Exercice 47.** *Taux de variations (2)*
+
+On considère la **fonction racine carrée** $f$ définie sur $]0; +\infty[$.
+
+1. Vérifier que
+
+$$\frac{f(1+h) - f(1)}{h} = \frac{1}{\sqrt{1+h} + 1}$$
+
+## Page 4 — outil-maths_2026-12-07T17-58-43-093Z.jpg : Page 22 — Exercices 47 à 51 (Dérivée d'une fonction)
+
+**Exercice 47 (suite) :**
+
+2. En déduire l'existence et la valeur de $f'(1)$.
+
+---
+
+**Exercice 48.** *Calculs de dérivée*
+
+Dans chaque cas dire sur quel domaine $f$ est dérivable puis calculer $f'(x)$.
+
+- a) $f : x \mapsto 2x + 1$
+- b) $f : x \mapsto -4x^2 + \sqrt{2x}$
+- c) $f : x \mapsto 2\sqrt{x} + 4x$
+- d) $f : x \mapsto x\sqrt{x}$
+- e) $f : x \mapsto x^7(3x^3 + 5x^2 + 2x + 1)$
+- f) $f : x \mapsto x^3(x - \sqrt{x})$
+- g) $f : x \mapsto \dfrac{1}{x^2 - 1}$
+- h) $f : x \mapsto \dfrac{2x^2 + 5x + 1}{x^2 + 1}$
+- i) $f : x \mapsto \dfrac{2\sqrt{x+1}}{x^2+1}$
+
+---
+
+**Exercice 49.** *Vitesse et dérivée*
+
+Trouver la **vitesse instantanée** à l'instant $t_0$ d'un point matériel qui se déplace selon la loi $x(t)$ ($x$ est en mètres, $t$ est en secondes).
+
+- a) $x(t) = v_0 t + x_0$
+- b) $x(t) = v_0 t - \dfrac{gt^2}{2}$
+- c) $x(t) = at - b$
+- d) $x(t) = -at + b$
+- e) $x(t) = -2t^2 + 5t$, $t_0 = 1$ s
+- f) $x(t) = -\dfrac{1}{3}t^3 + 4t^2 + 6t$, $t_0 = 2$ s
+- g) $x(t) = 5t^3 + 2$, $t_0 = 4$ s
+
+---
+
+**Exercice 50.** *Vitesse et accélération*
+
+La vitesse d'un point matériel qui se déplace de façon rectiligne varie selon la loi $v(t) = 2t^3 - 3t$ ($v$ s'exprime en mètres par seconde, $t$ est en secondes). À quel instant du temps entre $t = 5$ s et $t = 10$ s l'**accélération** sera-t-elle maximale ?
+
+*Rappel : l'accélération à l'instant $t$ est $a(t) = v'(t)$.*
+
+---
+
+> **Contexte 🔬 : Charge hydraulique**
+>
+> Pour un écoulement de vitesse $v$, à une altitude $z$ et une pression $p$, on définit la **charge hydraulique** :
+>
+> $$B(v, p, z) = \frac{v^2}{2} + gz + \frac{p}{\rho}$$
+>
+> — On se place dans le cas particulier où $B(v, p, z)$ est constant. Que peut-on en déduire sur la différentielle de $B$ ?
+> — Dans le cas particulier où l'on considère un écoulement à altitude constante, en déduire que $\dfrac{dp}{dv} = -\rho v$.
+
+---
+
+**Exercice 51.** *Le problème de mathématiques*
+
+Lorsque l'altitude $z$, la vitesse $v$ puis montrer que la pression $p$ est une fonction de la vitesse $v$ puis montrer que la dérivée $p'(v)$ est proportionnelle à $v$.
+## Page 1 — `outil-maths_2026-12-07T18-00-43-068Z.jpg` : Chapitre 5 — Étude de fonctions (Exercices 52–53)
+
+# CHAPITRE 5 — ÉTUDE DE FONCTIONS
+
+### Exercice 52.
+
+Soient les trois fonctions définies sur ℝ :
+- f₁ : x ↦ −3x² + 6x
+- f₂ : x ↦ |−3x² + 6x|
+- f₃ : x ↦ −3x² + 6|x|
+
+1. Étudier les **variations** de f₁ et donner sa **représentation graphique**.
+2. En déduire les variations de f₂ et f₃.
+3. Donner la représentation graphique de f₂ et f₃ à l'aide de celle de f₁.
+
+et construire les représentations graphiques des fonctions f₁, f₂ et f₃.
+
+### Exercice 53.
+
+1. On considère la fonction f définie sur ]0 ; +∞[ par :
+
+$$f(x) = 8x + \frac{57800}{x}$$
+
+On note C la courbe représentative de f dans le plan rapporté à un repère orthogonal.
+
+- (a) Calculer f′(x).
+- (b) Établir le **tableau de variation** de f.
+- (c) Déterminer la **position relative** de la droite D d'équation y = 8x et de C.
+- (d) Construire C et la droite D.
+
+---
+
+## Page 2 — `outil-maths_2026-12-07T18-00-47-668Z.jpg` : Exercices 55–58 (page 25)
+
+- (a) Montrer que h² = 4 − l².
+- (b) En déduire que l × h² = −l³ + 4l = f(l)
+- (c) Comment choisir l et h pour que la **poutre résiste au mieux à la flexion** ?
+- (d) Quel est l'**angle α** correspondant à 0,1° près ?
+
+[Schéma : cercle de centre O, corde AB en haut, corde CD en bas passant par O, angle α entre OA et l'horizontale]
+
+### Exercice 56. Étude d'une fonction (2)
+
+1. On considère la fonction **f(x) = x√(1 − x)**. Donner son **domaine de définition** et de **dérivabilité**.
+2. Calculer f′(x) puis étudier les **variations** de f.
+3. Déterminer son **maximum** et la valeur pour laquelle il est atteint.
+4. Avec un disque de rayon R, on souhaite confectionner un **cône de révolution** ouvert (sans la base). Pour cela, on enlève un secteur angulaire du disque, puis on colle l'un à l'autre les côtés du secteur angulaire enlevé. La base du cône a pour rayon r. Faire un schéma.
+5. Justifier que r < R et que la **hauteur** du cône obtenu est h = √(R² − r²).
+6. Montrer le **volume** du cône est :
+
+$$V(r) = \frac{\pi}{3} r^2 \sqrt{R^2 - r^2} = \frac{\pi R^3}{3} f\left(\left(\frac{r}{R}\right)^2\right)$$
+
+7. En déduire la valeur du rapport **r/R** pour lequel le volume du cône soit maximal.
+
+### Exercice 57. Moyenne arithmétique – Moyenne géométrique
+
+1. Justifier que √(1 + x) ≈ 1 + x/2 lorsque x est proche de 0.
+2. Soit a un réel strictement positif. Déduire de la question 1 que √(a(a + ε)) ≈ a + ε/2 lorsque ε est proche de 0 et que √ab ≈ (a + b)/2 lorsque b est proche de a.
+
+### Exercice 58. Étude d'une fonction (3)
+
+On considère la fonction définie par :
+
+$$f(x) = \frac{9}{x^2 - 4}$$
+
+1. Quel est le **domaine de définition** D_f de f ?
+2. Montrer que f est **paire**.
+3. Donner le **signe** de x² − 4 selon les valeurs de x.
+
+[illisible — ombre sur la suite]
+
+---
+
+## Page 3 — `outil-maths_2026-12-07T18-00-52-038Z.jpg` : Exercice 58 (suite, page 26)
+
+4. Calculer les **limites** :
+
+$$\lim_{x \to +\infty} f(x), \quad \lim_{x \to 2^-} f(x), \quad \lim_{x \to 2^+} f(x)$$
+
+5. Déterminer f′ et D_f′.
+6. Dresser le **tableau de variation** de f en vous limitant à ℝ₊.
+7. Calculer f(1) et f′(1).
+8. Soit C la courbe représentative de f. Déterminer l'équation de la **tangente T** à C au point (1, f(1)).
+9. Sur le graphique ci-dessous, tracer l'**allure** de la courbe représentative de f et la tangente T.
+
+[Repère orthonormé vide, gradué de −6 à 6 en abscisse et de −6 à 6 en ordonnée]
+
+---
+
+## Page 4 — `outil-maths_2026-12-07T18-00-56-424Z.jpg` : Chapitre 6 — Fonctions circulaires (Exercices 59–61)
+
+# CHAPITRE 6 — FONCTIONS CIRCULAIRES
+
+### Exercice 59. Mesure principale
+
+1. Calculer la **mesure principale** des angles dont une mesure est donnée ci-dessous.
+   - a) 53π/6
+   - b) 35π/6
+2. Placer les points correspondants sur le **cercle trigonométrique**.
+3. Déterminer la **valeur exacte** de chacun des cosinus suivants.
+   - a) cos(53π/6)
+   - b) cos(35π/6)
+
+### Exercice 60. Relation entre sinus et cosinus
+
+1. Soit x un élément de l'intervalle [−π/2, 0] tel que cos x = 1/4. Déterminer sin x.
+2. Soit x un élément de l'intervalle [π/2, π] tel que sin x = 1/3. Déterminer cos x.
+
+### Exercice 61. Équations et fonctions circulaires
+
+Résoudre dans ℝ les équations suivantes et représenter les solutions sur le **cercle unité**.
+
+- a) sin x = √3/2
+- b) cos x = 1/2
+- c) sin(3x) = 1/√2
+- d) 2 sin x + 1 = 0
+- e) 2 cos x + √3 = 0
+- f) cos(2x) = cos(x + π/4)
+- g) sin(3x + π/3) = sin(x − π/6)
+- h) 4 cos²x − 1 = 0
+- i) 2 cos²x + cos x − 1 = 0
+## Page 1 — outil-maths_2026-12-07T18-01-00-794Z.jpg : Fonctions circulaires (p. 28) — Exercices 62 à 64
+
+**Exercice 62. Simplifications**
+
+1. Simplifier au maximum les expressions suivantes.
+
+   - A = 2 sin x + cos(x + π) + cos x + sin(−x)
+   - B = sin(x + π) + sin(x − π) − 2 sin(−x)
+   - C = sin(π/2 − x) + cos(x + π)
+
+2. Sans utiliser de calculatrice, calculer la somme
+
+   S = sin(π/3) + sin(2π/3) + sin(4π/3) + sin(5π/3)
+
+**Exercice 63. Formules trigonométriques**
+
+1. Développer les expressions suivantes.
+
+   - a) cos(x + π/4)
+   - b) sin(x + 5π/6)
+
+2. Soit A = cos x + √3 sin x. Exprimer A sous chacune des deux formes suivantes.
+
+   - a) A = r cos(x − α)
+   - b) A = r sin(x + β)
+
+   où r > 0, α et β sont des réels à déterminer.
+
+   *Indication.* Pour le a), trouver r et α tels que r cos α = 1 et r sin α = √3.
+
+**Exercice 64. Encore des équations avec fonctions circulaires**
+
+Soit l'équation (E) : cos x + √3 sin x = 1.
+
+1. Vérifier que l'équation (E) est équivalente à l'équation
+
+   (1/2) cos x + (√3/2) sin x = 1/2
+
+2. En déduire qu'elle est équivalente à l'équation
+
+   cos(x − π/3) = cos(π/3)
+
+   En déduire les solutions sur ℝ de (E).
+3. Résoudre sur ℝ l'équation cos x + √3 sin x = √2
+4. Résoudre sur ℝ l'équation cos x + sin x = 1
+
+## Page 2 — outil-maths_2026-12-07T18-01-05-177Z.jpg : Fonctions circulaires (p. 29) — Exercices 65 à 68
+
+**Exercice 65. Inéquations et fonctions circulaires**
+
+En vous appuyant sur le cercle trigonométrique ci-dessous, résoudre graphiquement les inéquations suivantes sur I = [0 ; 2π[, puis sur J = ]−π ; π].
+
+- a) 2 sin x + √2 < 0
+- b) 2 sin x + 1 ≥ 0
+- c) 2 cos x + √3 ≤ 0
+- d) √2 cos x > 1
+
+[Cercle trigonométrique gradué avec les valeurs remarquables : ±1, ±1/2, ±√2/2, ±√3/2 sur les deux axes]
+
+**Exercice 66. Fonctions circulaires et périodicité**
+
+Démontrer que les fonctions de ℝ dans ℝ ci-dessous sont périodiques et trouver une période positive.
+
+- a) f(x) = sin(2x)
+- b) f(x) = 3 − sin²x
+- c) f(x) = 2 − cos(x/2)
+- d) f(x) = tan(2x)
+- e) f(x) = sin x cos x
+- f) f(x) = sin⁴x − cos⁴x
+
+**Exercice 67. Étude d'une fonction avec des fonctions circulaires**
+
+On considère la fonction f définie par
+
+f(x) = 2 / (2 + cos x)
+
+1. Déterminer l'ensemble de définition de f
+2. Montrer que la fonction f est paire et déterminer une période positive.
+3. Déterminer la fonction dérivée f′ et déterminer son signe sur l'intervalle ]0 ; π[.
+4. Dresser le tableau de variation de f sur ]−π ; π[ et tracer l'allure de la courbe sur ]−π ; 3π[.
+
+**Exercice 68. Période.** Soit f la fonction de [0, 2π[ dans ℝ définie par f(x) = cos(4x). Expliquer pourquoi f n'est pas π-périodique.
+
+## Page 3 — outil-maths_2026-12-07T18-01-09-566Z.jpg : Chapitre 7 — Produit scalaire (p. 31) — Exercices 69 à 71
+
+# CHAPITRE 7 — PRODUIT SCALAIRE
+
+**Exercice 69.**
+
+Dans un repère orthonormé, on considère les vecteurs
+
+- u⃗ = (−1, 2)
+- v⃗ = (4, 2)
+- w⃗ = (12, −1)
+- p⃗ = (3, 7)
+
+Étudier la **colinéarité** et l'**orthogonalité** entre ces vecteurs.
+
+**Exercice 70.**
+
+On considère un plan muni d'un repère orthonormé (O, i⃗, j⃗). Soient cinq droites :
+
+- d₁ : 6x + 9y + 18 = 0
+- d₂ : 4x + 6y − 5 = 0
+- d₃ : 5x − y + 15 = 0
+- d₄ : (2/√3)x + √3 y + 2√3 = 0
+- d₅ : x + 5y = 0
+
+1. Donner des **vecteurs directeurs** et des **vecteurs normaux** (i.e. orthogonaux) à chacune de ces droites.
+2. Lesquelles de ces droites sont parallèles entre elles ?
+3. Lesquelles de ces droites sont perpendiculaires entre elles ?
+4. Lesquelles de ces droites sont confondues ?
+5. Déterminer les coordonnées de la **projection orthogonale** du point A(−2, 5) sur chaque droite.
+
+   *Rappel :* Lorsque A n'est pas sur une droite d, H, le projeté orthogonal de A sur d est le point de la droite d tel que (AH⃗) ⊥ d.
+
+**Exercice 71.** Dans le plan muni d'un repère orthonormé R, soient le vecteur u⃗ = (−1, 2) et les points A(1, 1) et B(2, 1).
+
+[illisible — ombre sur la suite de l'énoncé]
+
+## Page 4 — outil-maths_2026-12-07T18-01-13-978Z.jpg : Produit scalaire (p. 32) — Exercices 71 (suite) à 75
+
+1. Déterminer une **équation cartésienne** de la droite passant par A et dont u⃗ est un vecteur normal.
+2. Déterminer une équation cartésienne de la droite passant par B et dont u⃗ est un vecteur normal.
+
+**Exercice 72. Calcul d'angle**
+
+Dans un plan muni d'un repère orthonormé (O, i⃗, j⃗), soient les points A(−2, −1), B(0, −2), C(1, 1). Nous allons calculer l'angle BÂC.
+
+1. Dessiner le triangle ABC sur une figure.
+2. Calculer les coordonnées des vecteurs AB⃗ et AC⃗ puis calculer le **produit scalaire** AB⃗ · AC⃗.
+3. Exprimer AB⃗ · AC⃗ en fonction de cos BÂC.
+4. En déduire la valeur exacte de cos BÂC, puis une valeur approchée de la mesure principale de BÂC (on mesure l'angle dans le même sens que pour aller au plus court de i⃗ à j⃗ : la mesure cherchée appartient à [0, π]).
+
+**Exercice 73. Calcul d'angle (2)**
+
+Cet exercice est à faire après l'exercice 72. Dans un plan muni d'un repère orthonormé, soient les points A(1, −1), B(2, 2), C(−1, 1).
+
+1. Tracer le triangle ABC.
+2. En calculant le produit scalaire AB⃗ · AC⃗ de deux manières, calculer la valeur exacte de cos BÂC, puis une valeur approchée de la mesure principale de BÂC.
+
+**Exercice 74. Calcul d'angle (3)**
+
+Dans un plan, soit ABC un triangle qui vérifie les propriétés suivantes.
+
+- AB = 5, BC = 4, AC = 7.
+- La mesure principale de l'angle BÂC appartient à [0, π].
+
+1. Faire une figure.
+2. Calculer la valeur exacte de cos BÂC, puis une valeur approchée de la mesure principale de BÂC.
+
+   *Rappel (théorème d'Al Kashi, ou de Pythagore généralisé).* Soit α = BÂC et soient les longueurs a = BC, b = AC, c = AB.
+
+   a² = b² + c² − 2bc cos α
+
+**Exercice 75. Calcul d'angle (4)**
+
+Même exercice avec les conditions suivantes.
+
+- AB = 5, BC = 8, AC = 6.
+- La mesure principale de l'angle BÂC appartient à [0, π].
+
+[illisible — ombre sur la suite de la page]
